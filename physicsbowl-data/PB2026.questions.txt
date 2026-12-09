@@ -1,0 +1,703 @@
+===== 2026 Q1 (page 1) =====
+1. How many millimeters are in a centimeter? 
+a. 1000  
+b. 100  
+c. 10 
+ 
+d. 0.1  
+e. 0.001
+
+===== 2026 Q2 (page 1) =====
+2. A point mass moving only along the x-axis increases its speed uniformly from 10 
+𝑚
+𝑠 to 20 
+𝑚
+𝑠 
+over a distance of 30.0 𝑚. How much time does this change in motion take? 
+a.  5.0 𝑠  
+b. 4.0 𝑠 
+c. 3.0 𝑠 
+d. 2.0 𝑠 
+e. 1.0 𝑠
+
+===== 2026 Q3 (page 1) =====
+3. The period of a simple pendulum is doubled. Which change could cause this? 
+a. doubling mass 
+b. quadrupling mass 
+c. quadrupling the length 
+d. decreasing length by 50% 
+e. doubling gravity
+
+===== 2026 Q4 (page 1) =====
+4. A constant force 𝐹 acts on an object of mass 𝑚 that is moving with an initial velocity 𝑣0. 
+The force acts in the same direction as the motion for a time interval Δ𝑡. What is the 
+magnitude of the change in the object’s linear momentum during this time? 
+a.  𝐹Δ𝑥  
+b. 𝐹Δ𝑡   
+c. 
+𝐹Δ𝑡
+𝑚   
+d. 𝑚𝐹Δ𝑡 
+e. 
+𝐹Δ𝑥
+𝑚
+
+===== 2026 Q5 (page 1) =====
+5. After a 60 kg boulder has begun its vertical fall toward the Earth, it is found that its speed 
+is 20 
+𝑚
+𝑠. What is the speed of the Earth toward the boulder at this time? 
+a. 2.4 x 10−22 𝑚
+𝑠 
+b. 3.5 x 10−33 𝑚
+𝑠 
+c. 2.0 x 10−22 𝑚
+𝑠 
+d. 3.0 x 10−33 𝑚
+𝑠 
+e. 4.0 x 10−33 𝑚
+𝑠
+
+===== 2026 Q6 (page 1) =====
+6. The graph at right shows the time at which an object has certain 
+velocities.  The slope of the graph best represents… 
+a. Δ𝑥 
+ 
+ 
+d. 
+1
+𝑎 
+b. v  
+ 
+ 
+e. 
+1
+𝑣 
+c. a
+
+===== 2026 Q7 (page 2) =====
+7. The Bremen Drop Tower allows experimenters to simulate microgravity by dropping 
+capsules containing the experiment. To maximize the microgravity experiment time to 
+9.3 s, experimenters can launch the capsule and catch it when it returns to the launching 
+point. If the tower were transplanted to a planet where g = 4.9 
+𝑚
+𝑠2 with the same capsule 
+and the same maximum achievable height, determine the maximum microgravity 
+experiment time experimenters could achieve on that planet.  Assume air resistance is 
+negligible in both towers. 
+a. 4.7 s 
+ 
+b. 9.3 s  
+c. 13 s  
+d. 19 s  
+e. 27 s
+
+===== 2026 Q8 (page 2) =====
+8. A 70 kg student is standing on a scale inside an elevator. At time 𝑡1, the elevator is 
+accelerating upward with a magnitude of 1.5 
+𝑚
+𝑠2. A short time later, at time 𝑡2, the elevator 
+is accelerating downward with a magnitude of 1.5 
+𝑚
+𝑠2. The ratio of the scale reading 
+(normal force) at time 𝑡1, to the scale reading (normal force) at time 𝑡2, is most nearly: 
+a. 13: 10  
+b. 1: 1  
+c. 7: 5  
+d. 23: 17 
+e. 28:11
+
+===== 2026 Q9 (page 2) =====
+9. Two ice skaters push off from each other. Skater A has mass of 50 kg, skater B has mass 
+of 75 kg. If skater A moves away at 2 m/s, what is the speed of skater B? 
+a. 0.67 
+𝑚
+𝑠  
+b. 1.33 
+𝑚
+𝑠 
+c. 2.0 
+𝑚
+𝑠 
+d. 2.5 
+𝑚
+𝑠 
+e. 3.0 
+𝑚
+𝑠
+
+===== 2026 Q10 (page 2) =====
+10. Which of the following explains why water freezes on the 
+top first?  
+a. Water freezes at 0℃ 
+b. Water has a molecular weight of 18 
+𝑔
+𝑚𝑜𝑙  
+c. Water reaches maximum density at 4 ℃  
+d. Water has a density of 1 
+𝑔
+𝑐𝑚3 
+e. Water has impurities at the top
+
+===== 2026 Q11 (page 3) =====
+11. A ball is launched up into the air from the ground, reaches a maximum height, then falls 
+back down to the ground; air resistance is present and non-negligible.  How does the time 
+it takes the ball to rise compare to the time it takes the ball to fall? 
+a. The ball takes the same amount of time to rise as it does to fall. 
+b. The ball takes more time to fall than it does to rise. 
+c. The ball takes more time to rise than it does to fall. 
+d. The answer depends on the initial launch speed. 
+e. This question cannot be answered with the information given.
+
+===== 2026 Q12 (page 3) =====
+12. Two blocks of masses 𝑚 and 3𝑚 are connected by a light rope and pulled across a 
+frictionless surface by a force 𝐹 applied to the smaller block. What is the tension in the 
+rope? 
+a. 
+𝐹
+4 
+ 
+b. 
+𝐹
+3 
+ 
+c. 
+3𝐹
+4 
+ 
+d. 𝐹 
+ 
+e. 
+3𝐹
+2
+
+===== 2026 Q13 (page 3) =====
+13. As a star cools, the peak wavelength of the radiation it emits will… 
+a. shift to shorter wavelengths 
+b. shift to longer wavelengths 
+c. remain constant 
+d. oscillate between long and short wavelengths 
+e. increase only if luminosity also decreases
+
+===== 2026 Q14 (page 3) =====
+14. A 1200-kg car coasts down a 15° incline that is 150 m long, starting at 30 
+𝑚
+𝑠 and reaches 
+the bottom moving at 40 
+𝑚
+𝑠. Assume constant air resistance. What is the magnitude of the 
+average resistive force? 
+a. 305 N  
+b. 370 N 
+c. 420 N 
+d. 480 N 
+e. 610 N
+
+===== 2026 Q15 (page 3) =====
+15. A rod of length 2 m and mass 4 kg rotates about one end at 3.0 
+𝑟𝑎𝑑
+𝑠. What is its rotational 
+kinetic energy? 
+a. 6 J 
+ 
+b. 12 J  
+c. 18 J  
+d. 24 J  
+e. 36 J
+
+===== 2026 Q16 (page 4) =====
+16. On November 28, 1967, Jocelyn Bell, a postgraduate student at Cambridge University, 
+discovered a new astronomical body. What did she discover? 
+a. A black hole 
+b. A pulsar 
+c. Pluto 
+d. Comet Hale-Bopp 
+e. A supernova
+
+===== 2026 Q17 (page 4) =====
+17. A light ray passes from glass (n = 1.5) into air (n = 1.0). Which is true? 
+a. It bends toward the normal 
+b. It bends away from the normal 
+c. It does not bend 
+d. It stops at the boundary 
+e. It reflects completely at any angle
+
+===== 2026 Q18 (page 4) =====
+18. An ideal gas is compressed so that its volume decreases by half while pressure doubles. 
+What happens to its temperature? 
+a. Decreases 
+b. Stays the same 
+c. Doubles 
+d. Quadruples 
+e. Impossible to determine without more data
+
+===== 2026 Q19 (page 4) =====
+19. A planet in elliptical orbit has speed 𝑣𝑎at aphelion and 𝑣𝑝at perihelion. Which is true? 
+a. 𝑣𝑎> 𝑣𝑝 
+b. 𝑣𝑎= 𝑣𝑝 
+c. 𝑣𝑎< 𝑣𝑝 
+d. ratio depends only on eccentricity 
+e. ratio depends only on semimajor axis
+
+===== 2026 Q20 (page 4) =====
+20. A mass m moves in a circle of radius R on a table, attached through a frictionless hole to 
+a hanging mass M. The hole is in the center of the circular path. The system rotates at 
+angular speed ω. What upward force does M experience? 
+a. Mg 
+b.  𝑀𝑔−𝑚𝑅𝜔2 
+c. 𝑀𝑔+ 𝑚𝑅𝜔2 
+d. 𝑚𝑅𝜔2 
+e. 𝑀𝜔2𝑅
+
+===== 2026 Q21 (page 4) =====
+21. An incompressible fluid is flowing in a pipe. It then enters a section of the pipe where the 
+radius is half of the original. What happens to its speed? 
+a. speed doubles 
+b. speed quadruples 
+c. speed halves 
+d. speed becomes ¼ 
+e. no change
+
+===== 2026 Q22 (page 5) =====
+22. A projectile of mass 𝑚 embeds in a block of mass 𝑀. The block slides a distance 𝑑 on 
+friction coefficient 𝜇. What was the projectile’s initial speed? 
+a. √
+2𝜇𝑔𝑑
+𝑚
+𝑀
+ 
+b. 
+(𝑀+𝑚)
+𝑚
+√2𝜇𝑔𝑑 
+c. 
+𝑚
+𝑀√2𝜇𝑔𝑑 
+d. √2𝜇𝑔𝑑(1 +
+𝑚
+𝑀) 
+e. 
+𝑀
+𝑀+𝑚√2𝜇𝑔𝑑
+
+===== 2026 Q23 (page 5) =====
+23. A mass moves from radius R to 2R from the center of a planet. Change in gravitational 
+potential energy? 
+a. −
+𝐺𝑀𝑚
+𝑅  
+b. +
+𝐺𝑀𝑚
+2𝑅 
+c. +
+𝐺𝑀𝑚
+2𝑅ln 2 d. 𝐺𝑀𝑚(
+1
+𝑅−
+1
+2𝑅) e. 𝐺𝑀𝑚(
+1
+2𝑅−
+1
+𝑅)
+
+===== 2026 Q24 (page 5) =====
+24. Two masses m and 3m connected by rod L. What is the distance of center-of-mass from 
+mass m? 
+a.  
+𝐿
+2 
+ 
+b. 
+𝐿
+3 
+ 
+c. 
+𝐿
+4 
+ 
+d. 
+3𝐿
+4 
+ 
+e. 
+2𝐿
+3
+
+===== 2026 Q25 (page 5) =====
+25. A spring with spring constant k is compressed a distance x from its equilibrium position. 
+What is the ratio of the elastic potential energy stored in the spring when it is compressed 
+a distance 2x to the energy stored when it is compressed a distance x?  
+a. 1:1  
+ 
+b. 2:1   
+c. 4:1   
+d.  √2: 1 
+e. 1:2
+
+===== 2026 Q26 (page 5) =====
+26. A transverse wave is traveling on a string. Which of the following characteristics of the 
+wave depends only on the medium (the string) and not on the frequency of the wave 
+source?  
+a. Wavelength 
+b. Frequency  c. Period 
+d. Amplitude  e. Speed
+
+===== 2026 Q27 (page 5) =====
+27. The area under a force-displacement graph represents which physical quantity?  
+a. Work   
+ 
+b. Impulse  
+ 
+c. Momentum 
+d. Power   
+ 
+e. Acceleration
+
+===== 2026 Q28 (page 5) =====
+28. Astrophysicists can identify the elements in the outer layers of a star by studying its…  
+a. Doppler effect. 
+b. molecular structure. 
+c. temperature. 
+d. spectrum. 
+e. luminosity.
+
+===== 2026 Q29 (page 5) =====
+29. For a reversible isothermal process on an ideal gas, which one of the following statements is 
+correct about it? 
+a. The heat exchanged with the gas is 0 𝐽. 
+b. The work done on the gas is 0 𝐽. 
+c. The volume change of the gas is 0 𝑚3. 
+d. The entropy change of the gas is 0
+𝐽
+𝐾. 
+e. The temperature change of the gas is 0 𝐾.
+
+===== 2026 Q30 (page 6) =====
+30. A figure skater spins with her arms extended has an angular speed of 2 
+𝑟𝑎𝑑
+𝑠 and moment 
+of inertia of 5 kg·m². She then pulls her arms in, reducing the moment of inertia to           
+2 kg·m². What is her new angular speed? 
+a. 4 
+𝑟𝑎𝑑
+𝑠  
+b. 5 
+𝑟𝑎𝑑
+𝑠 
+c. 5.5 
+𝑟𝑎𝑑
+𝑠 
+d. 6 
+𝑟𝑎𝑑
+𝑠 
+e. 8 
+𝑟𝑎𝑑
+𝑠
+
+===== 2026 Q31 (page 6) =====
+31. A block floats in a liquid. If the density of the liquid doubles, the fraction of the block 
+submerged: 
+a. Doubles 
+ 
+ 
+b. Halves  
+ 
+c. Stays the same 
+d. Quadruples 
+ 
+e. Becomes zero
+
+===== 2026 Q32 (page 6) =====
+32. As more lamps are connected in parallel in a circuit, the current in the power source… 
+a. increases. 
+b. decreases. 
+c. remains much the same. 
+d. changes unpredictably. 
+e. more information is needed.
+
+===== 2026 Q33 (page 6) =====
+33. A 2 kg block slides down a frictionless incline of height 5 m and then compresses a 
+horizontal spring (k = 800 
+𝑁
+𝑚) at the bottom. The spring is initially at its natural length. 
+Assuming all the block’s gravitational potential energy is converted into spring potential 
+energy at maximum compression, what is the maximum compression of the spring? 
+a. 0.25 m  
+b. 0.35 m 
+c. 0.50 m 
+d. 0.55 m 
+e. 0.75 m
+
+===== 2026 Q34 (page 6) =====
+34. The James Webb Space Telescope was launched on December 25, 2021, and arrived at 
+its destination, LaGrange Point 2, on January 24, 2022. This is approximately 1,500,000 
+km from the Earth where it will orbit the sun. How much time does it take for a 
+transmission from the JWST to reach a receiver on the Earth? 
+a. 5.0 s 
+ 
+b. 0.5 s  
+c. 0.05 s 
+d. 50 s  
+e. 500 s
+
+===== 2026 Q35 (page 6) =====
+35. Two charged particles are released from rest. Immediately after they are released, both 
+increase in speed. Therefore, the particles have 
+a. the same type of charge. 
+b. opposite types of charge. 
+c. either the same or opposite types of charge. 
+d. no charge. 
+e. more information is needed to determine the type of charge on the particles.
+
+===== 2026 Q36 (page 6) =====
+36. A 0.015 kg ball is shot from the plunger of a pinball machine. Because a centripetal force 
+of 0.028N is acting on the ball, it follows a circular arc whose radius is 0.25 m. 
+What is the speed of the ball? 
+a. 0.04 
+𝑚
+𝑠  
+b. 0.37 
+𝑚
+𝑠 
+c. 0.47 
+𝑚
+𝑠 
+d. 0.68 
+𝑚
+𝑠 
+e. 2.16 
+𝑚
+𝑠
+
+===== 2026 Q37 (page 7) =====
+37. The graph at right shows the relationship between 
+the temperature of 1.0 kg of a pure substance and 
+the heat energy added to the substance. What is the 
+heat of fusion of the substance? 
+a. 120 
+𝑘𝐽
+𝑘𝑔 
+b. 160  
+𝑘𝐽
+𝑘𝑔 
+c. 40  
+𝑘𝐽
+𝑘𝑔  
+ 
+d. 80  
+𝑘𝐽
+𝑘𝑔 
+e. 100  
+𝑘𝐽
+𝑘𝑔
+
+===== 2026 Q38 (page 7) =====
+38. A block of mass 𝑚 is pulled a distance 𝑑 up a rough incline of angle  𝜃 by a constant 
+horizontal force 𝐹. The coefficient of kinetic friction is 𝜇𝑘. What is the total work done 
+by the horizontal force? 
+a. 𝐹𝑑cos 𝜃 
+b. 𝐹𝑑cos (90∘−𝜃) 
+c. 𝐹𝑑cos 𝜃−𝜇𝑘𝑚𝑔𝑑cos 𝜃 
+d. 𝐹𝑑cos 𝜃+ 𝐹𝑑sin 𝜃 
+e. 𝐹𝑑cos 𝜃−𝑚𝑔𝑑sin 𝜃
+
+===== 2026 Q39 (page 7) =====
+39. As shown in the figure, from the top point 𝑃 of a sufficiently long 
+incline that makes an angle 𝜃 with the horizontal, a small ball 
+is thrown horizontally with speed 𝑣0. It lands at some point 
+𝑄 on the incline. The velocity of the ball when it lands on 
+the incline makes an angle 𝛼 with the surface of the incline. 
+If the initial speed is changed to 3𝑣0 and the ball still lands 
+on the incline, which of the following statements is correct? 
+a. The angle 𝛼 will become larger. 
+b. The time the ball spends in the air does not change. 
+c. The angle 𝛼 is independent of the magnitude of the initial speed. 
+d. The distance between 𝑃and 𝑄 becomes three times its original value. 
+e. When the initial speed is changed to 3𝑣0, the ball will no longer land on the  
+incline.
+
+===== 2026 Q40 (page 7) =====
+40. A pendulum is constructed with a 1.0 m long uniform rod whose mass is 12 kg. It is free 
+to move on a pivot at the top of the pendulum. It starts at rest in a stable equilibrium and 
+its swing is initiated by a small sticky ball m=2.0 kg moving horizontally towards the 
+bottom of the pendulum. With what minimum speed must the ball strike the rod so that it 
+can make a full revolution. 
+a. 42 
+𝑚
+𝑠 
+ 
+ b. 2 
+𝑚
+𝑠  
+c. 14 
+𝑚
+𝑠  
+d.10 
+𝑚
+𝑠  
+e. 22 
+𝑚
+𝑠
+
+===== 2026 Q41 (page 8) =====
+41. A focused, real image appears on a screen when a lens is 
+placed between an object and screen, 20.0 𝑐𝑚 from the object. 
+Using the same lens, another focused, real image appears on 
+the screen when the lens is 30.0 𝑐𝑚 from the object. What is 
+the focal length of the lens? 
+a. 50.0 𝑐𝑚 
+b. 25 𝑐𝑚 
+c. 16 𝑐𝑚 
+d. 12.0 𝑐𝑚 
+e. 10.0 𝑐𝑚
+
+===== 2026 Q42 (page 8) =====
+42. One end of a string of negligible mass is wrapped around a solid cylinder (serving as a 
+pulley) with radius R and rotational inertia I. The other end is attached to a hanging block 
+of mass M. A motor applies a torque 𝜏 on the 
+cylinder, causing it to rotate and lift the block with 
+an upward acceleration a. Assuming the string 
+does not slip, which of the following equations 
+accurately represents this scenario and could be 
+used to solve for the angular acceleration 𝛼 of the 
+cylinder? 
+a. 𝜏−𝑀(𝑔+ 𝑎)𝑅= 𝐼𝛼 
+b. 𝜏−𝑀𝑔𝑅= 𝐼𝛼 
+c. 𝜏−𝑀𝑎𝑅= 𝐼𝛼 
+d. 𝜏+ 𝑀𝑎𝑅2 = 𝐼𝛼 
+e. 𝜏+ 𝑀𝑔𝑅= 𝐼𝛼
+
+===== 2026 Q43 (page 8) =====
+43. A box of mass m is given an initial speed v and slides along a horizontal surface.  The coefficient 
+of kinetic friction between the box and the surface is μ.  The box stops after sliding a distance d.  
+The stopping distance, d, would be doubled if which of the following quantities were doubled? 
+a. only the mass of the box 
+b. only the initial speed of the box 
+c. only the coefficient of friction between the box and the surface 
+d. only the mass of the box and the coefficient of friction between the box and the surface 
+e. only the initial speed of the box and the coefficient of friction between the box and the  
+surface.
+
+===== 2026 Q44 (page 9) =====
+44. Identical balls oscillate with the same period T on Earth. Ball A is attached to an ideal 
+spring and ball B swings back and forth to form a simple pendulum. These systems are 
+now taken to the Moon, where 𝑔= 1.6
+𝑚
+𝑠2, and set into oscillation. Which of the following 
+statements about these systems are true? (There could be more than one correct choice.) 
+a. Both systems will have the same period on the Moon as on Earth. 
+b. On the Moon, ball A will take longer to complete one cycle than ball B. 
+c. On the Moon, ball B will take longer to complete one cycle than ball A. 
+d. On the Moon, ball A will execute more vibrations each minute than ball B. 
+e. On the Moon, ball B will execute more vibrations each minute than ball A.
+
+===== 2026 Q45 (page 9) =====
+45. An electromagnetic wave in free space has electric field amplitude 𝐸0. What is the ratio 
+of the average electric energy density to the average magnetic energy density? 
+a. 
+1
+2 
+ 
+b. 2 
+ 
+c. 1 
+ 
+d. c 
+ 
+e. 
+1
+𝑐
+
+===== 2026 Q46 (page 9) =====
+46. Resistors 𝑅1 and 𝑅2 with 𝑅1 < 𝑅2 have an equivalent resistance of 72.0 Ω when connected in 
+series. What is the value of 𝑅2 if the equivalent resistance is 16.0 Ω when 𝑅1 and 𝑅2 are 
+connected in parallel? 
+a. 63.0 Ω  
+b. 54.0 Ω 
+c. 48.0 Ω 
+d. 42.0 Ω 
+e. 39.0 Ω
+
+===== 2026 Q47 (page 9) =====
+47. A perfectly conducting rigid rod with a mass of 0.5 
+kg and a length of 1.2 m is free to slide without 
+friction down two parallel, perfectly conducting 
+rails inclined at an angle of 30o to the horizontal. 
+The rails are connected at the bottom by a resistor 
+with R=4.7 Ω, forming a closed circuit. The entire 
+assembly is immersed in a uniform, vertical 
+magnetic field of 2.0 T, as shown in the figure. If 
+the rod is released from rest and the incline is sufficiently long, calculate the terminal 
+velocity of the rod as it slides down the rails 
+a. 2.3 
+𝑚
+𝑠  
+b. 0.9 
+𝑚
+𝑠 
+c. 4.7 
+𝑚
+𝑠 
+d. 8.1 
+𝑚
+𝑠 
+e. 12.2 
+𝑚
+𝑠
+
+===== 2026 Q48 (page 9) =====
+48. What are the dimensions of voltage? 
+a. 
+𝑀𝐿2
+𝑄𝑆2 
+ 
+b) 
+𝑀𝐿2
+𝐼𝑆3  
+c) 
+𝑀𝐿2
+𝑆2  
+d) 
+𝑀𝐿2
+𝑆3  
+e) 
+𝑀2𝐿𝑄
+𝑆2
+
+===== 2026 Q49 (page 9) =====
+𝑄𝑆
+𝐼𝑆
+𝑆
+𝑆
+𝑆
+49. A horizontal tube narrows from cross-sectional area A1 to A2. The fluid is incompressible 
+with density ρ. The pressure difference ΔP = P1 – P2 is: 
+a. 
+1
+2 𝜌(𝐴2/𝐴1)2 
+b. 
+1
+2 𝜌𝑣1
+2(1 −𝐴1/𝐴2) 
+c. 
+1
+2 𝜌𝑣1
+2(1 −(𝐴1/𝐴2)2) 
+d. 
+1
+2 𝜌𝑣1
+2(1 −(𝐴2/𝐴1)2) 
+e. 𝜌𝑣1
+2(𝐴2/𝐴1)
+
+===== 2026 Q50 (page 10) =====
+50. An alpha particle (mass 6.64 × 10−27 kg) has kinetic energy 𝐾𝐸= 1.6 × 10−14 J. 
+What is its linear momentum (in 
+𝑘𝑔·𝑚
+𝑠)? 
+a. 1.5 × 10−20 
+b. 3.3 × 10−20 
+c. 4.6 × 10−20 
+d. 7.3 × 10−20 
+e. 1.0 × 10−19

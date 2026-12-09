@@ -1,0 +1,642 @@
+===== 2024 Q1 (page 1) =====
+1. The average speed of the object for the twenty-eight second interval is … 
+a. between 6.0 and 6.5 m/s. 
+b. between 6.5 and 7.0 m/s. 
+c. 7.0 m/s. 
+d. between 7.0 and 7.5 m/s. 
+e. between 7.5 and 8.0 m/s.
+
+===== 2024 Q2 (page 1) =====
+2. The average velocity of the object for the twenty-eight second interval is … 
+a. -2.0 m/s. 
+b. -1.0 m/s. 
+c. 0.0 m/s. 
+d. 1.0 m/s. 
+e. 2.0 m/s.
+
+===== 2024 Q3 (page 1) =====
+3. A door is hinged on one side, and a force of 15 N is applied perpendicular to the door at a 
+distance of 0.8 m from the hinge. How much torque is applied by this force to the door? 
+a. 12 N.m 
+ 
+b. 15 N.m 
+c. 18 N.m 
+d. 20 N.m 
+e. 24 N.m
+
+===== 2024 Q4 (page 2) =====
+4. A rock is dropped from a cliff in a canyon. Neglecting air resistance, as it falls, which of 
+the following statements about its energy is true, according to the law of conservation of 
+energy? 
+a. The total mechanical energy of the rock increases.  
+b. The total mechanical energy of the rock remains constant. 
+c. The kinetic energy of the rock decreases, but the potential energy remains 
+constant.  
+d. The potential energy of the rock decreases, but the kinetic energy remains 
+constant.  
+e. The kinetic energy of the rock increases, but the potential energy remains  
+constant.
+
+===== 2024 Q5 (page 2) =====
+5. Two people on ice skates are initially at rest while facing one another. One person has a 
+mass of 60 kg and the other 40 kg. They push off each other and move in opposite 
+directions. If the 60-kg skater moves with a speed of 2.0 m/s, what is the speed of the 40-
+kg skater, assuming no external forces are acting? 
+a. 1.0 
+𝑚
+𝑠  
+b. 2.0 
+𝑚
+𝑠 
+c. 3.0 
+𝑚
+𝑠 
+d. 4.0 
+𝑚
+𝑠 
+e. 5.0 
+𝑚
+𝑠
+
+===== 2024 Q6 (page 2) =====
+6. What is the conversion factor between km/hr2 and m/s2? 
+a. 7.72 x 10-6 
+b. 7.72 x 10-5 
+c. 0.278 
+d. 2.78 x 10-2 
+e. 2.78 x 10-4
+
+===== 2024 Q7 (page 2) =====
+7. The radius of the Earth is 3963 miles. What is the surface area of the Earth in square 
+meters?   
+a. 4.9 x 107 m2   
+b. 2.6 x 107 m2 
+c. 1.3 x 1014 m2 
+d. 2.6 x 1014 m2 
+e. 5.1 x 1014 m2
+
+===== 2024 Q8 (page 2) =====
+8. A hockey puck is given an initial speed of 10.0 m/s. It slides 50.0 m on the ice before it 
+stops.  What is the coefficient of kinetic friction between the puck and the ice?  
+a. 0.090  
+ 
+b. 0.10  
+c. 0.11  
+d. 0.12  
+e. 0.13
+
+===== 2024 Q9 (page 2) =====
+9. A wooden crate is placed on a flat surface, and three forces act on it: F1 is applied 
+horizontally to the right, F2 is applied horizontally to the left, and F3 is applied vertically 
+down. Consider the following statements for this situation: 
+ 
+Statement I: If F1>F2, the crate with move to the right. 
+ Statement II: The net force acting on the crate is the vector sum of F1, F2, & F3. 
+ Statement III: If F3> F1+ F2, the crate will move upward. 
+ 
+Which statement(s) accurately describe(s) the result of the forces acting on the crate?  
+a. I only 
+ 
+b. II only 
+c. I & II only d. III only 
+e. II & III only
+
+===== 2024 Q10 (page 2) =====
+10. A rock is thrown vertically upward with an initial velocity of 20.0 m/s. What is the 
+maximum height  the rock will reach, assuming no air resistance? 
+a. 10.0 m 
+ 
+b. 20.0 m 
+c. 40.0 m  
+d. 80.0 m 
+e. 100 m
+
+===== 2024 Q11 (page 3) =====
+11. Two sound waves have the same frequency. One of the sound waves is traveling in air at 
+331 
+𝑚
+𝑠 and the other is traveling in water at 1450 
+𝑚
+𝑠. What is the ratio of the wavelength of 
+the sound in water to the wavelength of sound in air? 
+a. 0.228  
+b. 0.478 
+c. 1.00  
+d. 2.09  
+e. 4.38
+
+===== 2024 Q12 (page 3) =====
+12. When they are fishing, pelicans tuck their wings and dive straight down. Assume a 
+pelican starts its dive from a height of 16.0 m above a fish at the surface of the water and 
+cannot change its path once committed. If it takes a fish 0.20 s to perform evasive action, 
+at what minimum height  
+must it spot the pelican to escape? Assume the fish is at the surface of the water. 
+a. 2.42 m  
+b. 2.94 m 
+c. 3.37 m 
+d. 9.12 m 
+e. 12.6 m
+
+===== 2024 Q13 (page 3) =====
+13. A small cart with a mass of 50 g is rolling on a frictionless track with a velocity of      
++10 
+𝑚
+𝑠. It then has a head-on, elastic collision with a stationary cart of mass 100 g. What 
+is the speed of each cart immediately after the collision? The 50-g cart speed is listed first 
+followed by the 100-g cart speed in all choices. 
+a. -3.3 
+𝑚
+𝑠 and +6.7 
+𝑚
+𝑠 
+ 
+b. +3.3 
+𝑚
+𝑠 and -6.7 
+𝑚
+𝑠  
+c. -6.7 
+𝑚
+𝑠 and +3.3 
+𝑚
+𝑠  
+  
+d. +6.7 
+𝑚
+𝑠 and -3.3 
+𝑚
+𝑠 
+ 
+e. +3.3 
+𝑚
+𝑠 and +6.7 
+𝑚
+𝑠
+
+===== 2024 Q14 (page 3) =====
+14. The work of which of the following scientists is most closely associated with the 
+discovery of the constancy of the speed of light? 
+a. Albert Michelson and Edward Morley 
+ 
+b. Christiaan Huygens and Augustin-Jean Fresnel 
+ 
+c. Ernest Rutherford, Hans Geiger and Ernest Marsden 
+d. Heinrich Hertz 
+e. Willebrord Snell
+
+===== 2024 Q15 (page 4) =====
+15. A pendulum is constructed from a uniform rod pivoted at 
+its top end and a circular disk attached near the free end 
+as shown in Figure 1. Figure 2 shows the same pendulum 
+with the disk now attached closer to the pivot. Use the 
+following statements to determine the resulting change in 
+the period of the pendulum. 
+ 
+ 
+Statement 1:  The moment of inertia of the pendulum about the pivot decreases. 
+Statement 2:  The torque exerted by gravity on the pendulum about the pivot decreases. 
+ 
+a. Only statement one is true, resulting in a decreased period of the pendulum. 
+b. Only statement two is true, resulting in an increased period of the pendulum. 
+c. Both statements are true, resulting in a decreased period of the pendulum. 
+d. Both statements are true, resulting in no change in the period of the pendulum. 
+e. Both statements are true, resulting in an increased period of the pendulum.
+
+===== 2024 Q16 (page 4) =====
+16. Which recent experiment in physics has provided further evidence supporting the 
+existence of dark matter? 
+a. Observation of gravitational lensing effects around a distant galaxy cluster. 
+b. Detection of high-energy neutrinos from a distant astrophysical source. 
+c. Measurement of the cosmic microwave background radiation with unprecedented 
+precision. 
+d. Discovery of a new particle with properties consistent with those predicted for 
+dark matter.  
+e. Detection of gamma-ray bursts from the collision of two neutron stars.
+
+===== 2024 Q17 (page 4) =====
+17. At a construction site, a bulldozer drags a log weighing 500 N along a rough, horizontal 
+surface.  The cable attached to the log makes an angle of 30.0° with the ground.  The 
+coefficient of static friction between the log and the ground is 0.500.  What minimum 
+tension is required in the cable for the log to begin to move?  
+a. 125 N 
+ 
+b. 224 N  
+c. 289 N  
+d. 500 N  
+e. 577 N
+
+===== 2024 Q18 (page 4) =====
+18. A 432-Hz tuning fork is the lowest frequency tuning fork that can produce resonance 
+when held over one end a certain plastic tube open at both ends.  When one end of this 
+tube is closed, which of the following tuning fork frequencies would produce resonance 
+when held over the open end? 
+a. 133 Hz 
+b. 288 Hz 
+c. 720 Hz 
+d. 1080 Hz 
+e. 1296 Hz
+
+===== 2024 Q19 (page 4) =====
+19. Halley's Comet was last visible on Earth in 1986 and will be visible again in 2061. As it 
+travels on its elliptical orbit around the sun, the speed of Halley’s Comet… 
+a. is constant.  
+b. increases as it nears the Sun.   
+c. decreases as it nears the Sun.  
+d. is zero at two points in the orbit. 
+e. can't be determined without more observations.
+
+===== 2024 Q20 (page 5) =====
+20. What total distance does the cyclist ride to climb this hill? 
+a. 1024 m 
+b. 1042 m 
+c. 1124 m 
+d. 1142 m 
+e. 1148 m
+
+===== 2024 Q21 (page 5) =====
+21. How much work against gravity must the cyclist do to climb this hill? 
+a. 800 J  
+b. 1200 J 
+c. 9600 J 
+d. 12,000 J 
+e. 96,000 J
+
+===== 2024 Q22 (page 5) =====
+22. If each complete revolution of the pedals moves the bike 4.9 m along its path uphill, 
+calculate the average force that must be exerted on the pedals, tangent to their circular path. 
+Neglect work done by friction and other losses. The pedals turn in a circle of diameter  
+34 cm. 
+a. 383 N  
+b. 410 N 
+c. 234 N 
+d. 518 N 
+e. 449 N
+
+===== 2024 Q23 (page 5) =====
+23. A solid, uniform disk and a solid, uniform sphere are placed on a ramp where they can 
+roll without slipping.  The disk is released a distance d from the bottom of the ramp and 
+achieves a center-of-mass speed v upon reaching the bottom.  From what distance (also 
+measured from the bottom of the ramp) should the sphere be released to attain the same 
+center-of-mass speed v at the bottom? 
+a. 
+1
+5 𝑑 
+ 
+b. 
+9
+10 𝑑  
+c. 
+14
+15 𝑑  
+d. 
+5
+4 𝑑  
+e. 
+5
+3 𝑑
+
+===== 2024 Q24 (page 5) =====
+24. An ideal gas undergoes an isothermal process. Which of the following statements about 
+the change in internal energy (U) for the gas and heat (Q) is true during this process?  
+a. U is zero, and Q is zero.  
+b. U is zero, and Q is not zero. 
+c. U is not zero, and Q is zero.  
+d. U is not zero, and Q is not zero, but they are not equal.  
+e. U is not zero, and Q is not zero, and they are equal.
+
+===== 2024 Q25 (page 5) =====
+25. An Atwood’s machine has two masses m1 and m2 connected by a light string passing over 
+a pulley. If m1=5kg and m2=7kg, and the pulley has a radius of 0.1m, what is the tension 
+in the string? 
+a. 20.2 N  
+b. 58.4 N 
+c. 81.7 N 
+d. 120.0 N 
+e. 140.0 N
+
+===== 2024 Q26 (page 5) =====
+26. A 2.0-kg mass suspended from a vertical spring stretches it a distance of 5.0 cm. The 
+mass is then pulled down a distance of 10 cm and released. What is the frequency of 
+oscillation? 
+a. 0.113 Hz 
+b. 2.25 Hz 
+c. 3.11 Hz 
+d. 0.159 Hz 
+e. 1.59 Hz
+
+===== 2024 Q27 (page 5) =====
+27. Mars has a mass of 6.46 x 1023 kg and a radius of 3.39 x 106 m. How much would a     
+65-kg person weigh on Mars? 
+a. 122 N  
+b. 198 N 
+c. 244 N 
+d. 416 N 
+e. 650 N
+
+===== 2024 Q28 (page 5) =====
+28. A person with a mass m, falls from a height of h onto a crash mat. The speed of the 
+person when they reach the mat is equal to: 
+a. √(2𝑔ℎ) 
+b. 
+1
+ℎ√2𝑔 
+c. 2𝑔ℎ  
+d. 2√𝑔ℎ 
+e. 
+1
+√2𝑔ℎ
+
+===== 2024 Q29 (page 6) =====
+29. When an inelastic collision occurs, the total kinetic energy of the colliding bodies… 
+a. increases. 
+b. decreases. 
+c. remains constant. 
+d. decreases then increases. 
+e. increases then decreases.
+
+===== 2024 Q30 (page 6) =====
+30. A submarine emits a sonar signal to detect the distance to, and velocity of, a second 
+nearby submarine.  Which pair of wave behaviors is most closely associated with these 
+two measurements? 
+a. Absorption and Interference 
+b. Diffraction and Refraction 
+c. Dispersion and Polarization 
+d. Reflection and Doppler Effect 
+e. Refraction and Resonance
+
+===== 2024 Q31 (page 6) =====
+31. A 2-cm thick wall separates two rooms with temperatures of 20 oC and 10 oC 
+respectively. The wall has a thermal conductivity of 0.1 
+𝑊
+(𝑚)(𝐾) and a surface area of  
+10 𝑚2. What is the rate of heat transfer through the wall? 
+a. 50 W  
+b. 250 W 
+c. 500 W 
+d. 1000 W 
+e. 5000 W
+
+===== 2024 Q32 (page 6) =====
+32.  It is determined that a 500 mF capacitor loses half its remaining charge every second. If, 
+after 5.0 s, its charge is q, what was its initial charge? 
+a. 2q 
+ 
+b. 4q  
+c. 8q 
+ 
+d. 16q  
+e. 32q
+
+===== 2024 Q33 (page 6) =====
+33. A top-fuel dragster starts from rest and accelerates at +17.0 
+𝑚
+𝑠2 for 402 m. A parachute 
+then opens behind the dragster to slow it down with an acceleration of -6.10 
+𝑚
+𝑠2. How fast 
+is the dragster moving 350 m after the parachute opens? 
+a. 86.9 
+𝑚
+𝑠  
+b. 88.9 
+𝑚
+𝑠 
+c. 96.9 
+𝑚
+𝑠 
+d. 98.9 
+𝑚
+𝑠 
+e. 102.9 
+𝑚
+𝑠
+
+===== 2024 Q34 (page 6) =====
+34. The relativistic equations for time dilation, length contraction, momentum, and energy 
+are accurate… 
+a. at typical low speeds only. 
+b. at speeds near the speed of light only. 
+c. at all speeds up to the speed of light. 
+d. at the speed of light only. 
+e. at speeds above the speed of light only.
+
+===== 2024 Q35 (page 7) =====
+35. An electrical circuit is constructed with a 
+battery and four resistors as shown in the 
+diagram at the right. What is the current 
+measured by the ammeter shown in the 
+diagram? 
+ 
+a. 2 A 
+ 
+b. 3 A  
+c. 4 A  
+d. 5 A  
+e. 6 A
+
+===== 2024 Q36 (page 7) =====
+36. A beaker is filled with 800 mL of water. A wooden cylinder will be placed into the 
+beaker. If the wood’s density is 800 
+𝑘𝑔
+𝑚3, what mass cylinder will raise the water level to 
+the beaker’s maximum volume of 1000 mL?  
+a. 100 g  
+b. 160 g 
+c. 200 g 
+d. 250 g 
+e. 360 g
+
+===== 2024 Q37 (page 7) =====
+37. A small sphere of mass m is attached to one end of a light string of length L with the 
+other end of the string attached to a fixed point. The ball is moving at a constant speed v 
+in a horizontal circle of radius r such that the string makes an angle  with the vertical. 
+Given that the tension in the string is T, what is the correct expression for the object's 
+speed v? 
+a. 𝑣= √𝑇𝐿𝑠𝑖𝑛𝜃
+𝑚
+       
+ 
+b. 𝑣= √𝑔𝑠𝑖𝑛𝜃
+𝐿
+  
+  
+c. 𝑣= √
+𝑇𝐿
+𝑚𝑔               
+d. 𝑣= √
+𝑚𝑔
+𝑇𝐿         
+ 
+e. 𝑣= √
+2𝑇𝐿
+𝑚𝑔
+
+===== 2024 Q38 (page 7) =====
+38. Two objects both move and uniformly accelerate to the right. At time t=0, the objects are 
+at the same initial position, but Object 1 has an initial speed twice that of Object 2.  
+Object 1 has one-half the acceleration of Object 2. After some time, T, the velocity of the 
+two objects is the same. What is the ratio of the distance traveled in this time, T, by 
+Object 2 to that traveled by Object 1?  
+a. 5:6  
+ 
+b. 4:5   
+c. 3:4   
+d. 2:3   
+e. 1:2
+
+===== 2024 Q39 (page 7) =====
+39. An increase in the average speed of the molecules of a gas confined in a rigid cylinder 
+will correspond to an…  
+a. increase in the temperature of the gas only. 
+b. increase in the pressure of the gas only. 
+c. increase in both the temperature and the pressure of the gas. 
+d. increase in the temperature of the gas and a decrease in its pressure. 
+e. increase in the pressure of the gas and a decrease in its temperature.
+
+===== 2024 Q40 (page 7) =====
+40. A metal spherical shell with a charge +Q surrounds a point charge 
+with a charge –Q.  Which of the following correctly ranks the 
+electric potentials at the lettered points (W, X, Y and Z). Assume 
+𝑉→0 as 𝑟→∞.   
+a. VW < VX < VY < VZ 
+b. VW = VX < VY = VZ 
+c. VW < VX < VZ < VY 
+d. VZ < VW = VY < VX 
+e. VW < VX = VY = VZ
+
+===== 2024 Q41 (page 8) =====
+41. A rope is used to connect two 
+boxes, one with a mass of m and 
+the other with a mass of 2m as 
+shown in the diagram at the 
+right. The boxes are resting on a 
+smooth surface. A force F is then 
+applied to the larger box. What is 
+the tension in the connecting 
+rope?  
+a. 3F  
+ 
+b. F  
+ 
+c. F/2   
+d. F/3   
+e. 2F
+
+===== 2024 Q42 (page 8) =====
+42. In the circuit shown, the voltage source, switch, 
+capacitor and connecting wires have no 
+resistance.  The switch is closed until the circuit 
+achieves steady state, at which point the switch is 
+opened.  Which of the following statements about 
+the potential differences after the switch is 
+opened is true. 
+a. The potential differences across the 
+resistor and capacitor instantly become zero. 
+b. The potential differences across the resistor and capacitor are equal at all times. 
+c. The potential difference across the resistor increases, while the potential 
+difference across the capacitor decreases. 
+d. The potential difference across the resistor instantly becomes zero, while the 
+potential difference across the capacitor remains unchanged. 
+e. The potential difference across the resistor remains unchanged, while the potential  
+difference across the capacitor instantly becomes zero.
+
+===== 2024 Q43 (page 9) =====
+43. The temperature of a black body is increased. The wavelength of electromagnetic 
+radiation that is emitted with the greatest intensity will… 
+a. shift toward longer wavelength. 
+b. shift toward short wavelength. 
+c. remains the same. 
+d. shift toward shorter then longer wavelength. 
+e. shift toward longer then shorter wavelength.
+
+===== 2024 Q44 (page 9) =====
+44. When NASA began conducting test flights for the space shuttle, they used a “glider” that 
+had a mass of 980 kg (including pilot). This glider was launched horizontally at 500 
+𝑘𝑚
+ℎ𝑟 
+from a height of 3500 m. The glider eventually landed at a speed of 200 
+𝑘𝑚
+ℎ𝑟. What was 
+the average force of air resistance exerted on the glider if it came in at a constant angle of 
+10º to the Earth? 
+a. 1956 N 
+b. 2010 N 
+c. 2056 N 
+d. 2090 N 
+e. 3016 N
+
+===== 2024 Q45 (page 9) =====
+45. The Moon orbits the Earth on a nearly circular orbit with a period, T, of 27.3 days. The 
+radius of orbit is 3.84 x 105 km. What is the acceleration of the Moon toward the Earth? 
+a. 1.72 x 10-3 
+𝑚
+𝑠2 
+b. 1.92 x 10-3 
+𝑚
+𝑠2 
+c. 2.22 x 10-3 
+𝑚
+𝑠2 
+d. 2.52 x 10-3 
+𝑚
+𝑠2 
+e. 2.72 x 10-3 
+𝑚
+𝑠2
+
+===== 2024 Q46 (page 9) =====
+46. A small object is placed in front of a concave mirror 
+and to the left of the center of curvature at point P in 
+the picture.  As the object is moved from point P to 
+point Q, the size of the image produced will … 
+a. always decrease.  
+b. always increase. 
+c. first decrease and then increase. 
+d. first increase and then decrease. 
+e. first increase, then decrease and then increase again.
+
+===== 2024 Q47 (page 9) =====
+47. Each of the two blades in the rotor of a helicopter is 6.4 m long, has a mass of 230 kg, 
+and is attached at one end to the rotor hub at the center. The blades are rotating with a 
+frequency of 401 
+𝑟𝑒𝑣
+𝑚𝑖𝑛 . What is the total rotational kinetic energy of the spinning blades?  
+a. 1.40 x 106 J 
+b. 2.77 x 106 J 
+c. 4.14 x 106 J 
+d. 5.54 x 106 J 
+e. 9.91 x 106 J
+
+===== 2024 Q48 (page 10) =====
+48. A drop of liquid is spherical and has a diameter of 2.0 mm. It is given a charge of         
+2.0 x 10-15 C. This charged drop then combines with an identical uncharged drop and the 
+two form one single drop. What is the electric potential at the surface of newly formed 
+drop? 
+a. 0.0143 V 
+b. 0.0244 V 
+c. 0.0286 V 
+d. 0.0418 
+e. 0.0506 V
+
+===== 2024 Q49 (page 10) =====
+49. Wire A has a length of 2.0 m, a mass of 4.0 g, and it carries 10 A of current. The wire, 
+which is parallel to the floor and can only move vertically, is placed above wire B that is 
+carrying 15 A of current in the opposite direction. What separation distance between the 
+two wires will allow the weight of wire A to be supported by magnetic force? 
+a. 1.25 mm 
+b. 1.50 mm 
+c. 1.75 mm 
+d. 2.00 mm 
+e. 2.25 mm
+
+===== 2024 Q50 (page 10) =====
+50. A gas undergoes radioactive decay with time constant τ. A sample of 10000 particles is 
+put into a container. After one time constant has passed, the experimenter adds another 
+10000 particles into the container. How much time passes from the addition of the 
+particles until the container of gas reaches 10000 total particles again?  
+a. (0.313) τ  
+b. (0.500) τ  
+c. (0.693) τ  
+d. τ  
+ 
+e. 2τ

@@ -1,0 +1,588 @@
+===== 2023 Q1 (page 1) =====
+1. Earth satellites such as the International Space Station orbit at altitudes that are mainly 
+above Earth’s atmosphere. A simple and accurate way to comprehend the orbit of these 
+satellites is to view them as 
+a. balanced between gravitational and centripetal forces. 
+b. beyond the main pull of Earth’s gravity. 
+c. in mechanical equilibrium with a net force of zero. 
+d. having sufficient tangential velocities to fall around rather than into Earth. 
+e. All of the above.
+
+===== 2023 Q2 (page 1) =====
+2. To break a board, a typical karate chop delivers 3000 N of force to the board. The force 
+that the board exerts on the hand during the chop is 
+a. less than 3000 N. 
+ 
+b. 3000 N. 
+c. greater than 3000 N. 
+ 
+ 
+d.   dependent upon the type of wood. 
+ 
+e.   dependent upon the speed of the karate chop.
+
+===== 2023 Q3 (page 1) =====
+3. All of the following are base units of the SI system except: 
+a. kilogram 
+b. kelvin 
+c. meter 
+d. volt  
+e. candela
+
+===== 2023 Q4 (page 1) =====
+4. The speed of sound in air depends upon 
+a. frequency 
+ 
+b. wavelength  
+c. amplitude 
+ 
+d.  speed of the sound source 
+ 
+ 
+e. temperature of the air
+
+===== 2023 Q5 (page 1) =====
+5. There are 6.02 X 1023 carbon atoms (Avogadro’s number) in 12.0 g of carbon. If you 
+could count one atom each second, how much time would it take to count the atoms in 
+1.0 g of carbon?  
+a. 1.59 X 1015 days 
+ 
+b. 1.59 X 1015 weeks  
+c. 1.59 X 1015 years 
+d.   1.59 X 1018 weeks 
+ 
+e. 1.59 X 1018 years
+
+===== 2023 Q6 (page 1) =====
+6. Consider one horizontal circular path that a ball makes on the inside surface of a cone. In 
+this situation, the normal force on the ball  
+a. is mg.  
+ 
+b. is always greater than mg. 
+ 
+ 
+c. may be greater or less than mg. 
+ 
+d. is always less than mg. 
+e. depends upon the speed of the ball.
+
+===== 2023 Q7 (page 2) =====
+7. A Boeing 737 jet is landing with a speed of 69 m/s. The jet touches down and has 750 m 
+of runway in which to reduce its speed to 6.1 m/s. What is the average acceleration, 
+assumed to be uniform, of the plane during landing? 
+a. −0.32 
+𝑚
+𝑠2 
+b. −3.2 
+𝑚
+𝑠2 
+c. −6.3 
+𝑚
+𝑠2 
+d. −32 
+𝑚
+𝑠2 
+e. −63 
+𝑚
+𝑠2
+
+===== 2023 Q8 (page 2) =====
+8. What does a Venturi meter measure? 
+a. fluid pressure  
+b. fluid density 
+c. fluid speed  
+d.   fluid flow 
+ 
+e. fluid temperature
+
+===== 2023 Q9 (page 2) =====
+9. A force applied to a rocket gives it an upward acceleration equal to 2 times the 
+acceleration of gravity. The magnitude of the force is equal to:  
+a. One-half the weight of the rocket 
+b. The weight of the rocket 
+c. Two times the weight of the rocket 
+d. Three times the weight of the rocket 
+e. Four times the weight of the rocket
+
+===== 2023 Q10 (page 2) =====
+10. A 0.200 kg mass attached to the end of a spring moves up and down through 10 cycles in 
+6.50 s. What is the force constant of the spring  
+a. 18.7 N/m 
+b. 4.67 N/m 
+c. 22.8 N/m 
+d. 5.95 N/m 
+e. 12.0 N
+
+===== 2023 Q11 (page 3) =====
+11. A block of wood is floating on water. If you push down on the block until it is completely 
+submerged, the buoyant force acting on it 
+a. increases. 
+ 
+ 
+b. decreases. 
+ 
+ 
+c. stays the same. 
+d. is dependent upon the type of wood.  
+ 
+e. is dependent upon the depth to which the block is pushed.
+
+===== 2023 Q12 (page 3) =====
+12. On December 21, 1968, NASA launched Apollo 8. This was the first manned mission to 
+the moon, and after 68 hours, went into orbit around the moon but never landed on the 
+surface. That was reserved for Apollo 11. During one five-minute portion of the launch, 
+Apollo 8 increased its speed from 7,600 to 10,800 meters per second. What was the 
+acceleration of Apollo 8 during this time period? 
+a. 8.92 
+𝑚
+𝑠2 
+b. 53.3 
+𝑚
+𝑠2 
+c. 64.0 
+𝑚
+𝑠2 
+d. 10.7 
+𝑚
+𝑠2 
+e. 18.7 
+𝑚
+𝑠2
+
+===== 2023 Q13 (page 3) =====
+13. An older and heavier sister can balance on a seesaw with her younger and lighter brother. 
+This can happen because of balanced 
+a. forces.  
+b. torques. 
+c. momenta. 
+d. energies. 
+e. inertia.
+
+===== 2023 Q14 (page 3) =====
+14. Any atom that emits an alpha particle or a beta particle   
+a. always becomes an atom of a different element.  
+b. may become an atom of a different element. 
+c. becomes a different isotope of the same element. 
+d. increases its mass. 
+e. becomes highly reactive.
+
+===== 2023 Q15 (page 3) =====
+15. If the sun collapsed suddenly to become a black hole, the Earth would 
+a. continue in its present orbit. 
+b. fly off tangential to the current orbital path. 
+c. likely be pulled into the black hole. 
+d. be pulled apart by tidal forces. 
+e. Both C & D.
+
+===== 2023 Q16 (page 4) =====
+16. On October 4, the 2022 Nobel Prize in Physics was awarded to three individuals, Alain 
+Aspect, John F. Clauser, and Anton Zeilinger, for experiments with entangled photons. In 
+how many other categories are Nobel Prizes awarded? 
+a. One 
+ 
+b. Two  
+c. Three 
+d. Four  
+e. Five
+
+===== 2023 Q17 (page 4) =====
+17. A person has a height 1.8 m. Beginning directly under a streetlight that is 6 m above the 
+ground, they walk away from their starting position at 7 m/s. Find the speed at which the 
+top of the person’s shadow moves. 
+a. 6 m/s.   
+b. 8 m/s 
+c. 10 m/s 
+d. 12 m/s 
+e. 14 m/s
+
+===== 2023 Q18 (page 4) =====
+18. A curious physics student drops a rock from a cliff that is 5.0 m above a pond. The rock 
+hits the water with velocity v and then sinks to the bottom with the constant velocity v. It 
+reaches the bottom of the pond 5.0 s after it is dropped. Find the depth of the lake 
+a. 10 m  
+b. 20 m 
+c. 30 m 
+d. 40 m 
+e. 50 m
+
+===== 2023 Q19 (page 4) =====
+19. A hot air balloon is moving up at 10 m/s. At a height of 100 m above the ground, a 
+package is released from the balloon. How much time does it take the package to reach 
+the ground after being released? 
+a. 4.58 s  
+b. 5.58 s 
+c. 4.24 s 
+d. 5.24 s 
+e. 4.64 s
+
+===== 2023 Q20 (page 4) =====
+20. Three vector forces F1, F2, and F3 act on a particle that has a 
+mass of 3.00 kg as shown in in the diagram at right. What is 
+the particle’s acceleration?  
+a. 9.49 m/s2 
+b. 9.59 m/s2 
+c. 9.69 m/s2 
+d.   9.79 m/s2 
+e. 9.89 m/s2
+
+===== 2023 Q21 (page 4) =====
+21. A crate slides down a ramp with a rough surface that is inclined to the horizontal at 30o. 
+If 70% of the initial potential energy is dissipated during the descent, find the coefficient 
+of sliding friction 
+a. 0.20 
+ 
+b. 0.30  
+c. 0.40  
+d. 0.50  
+e. 0.60
+
+===== 2023 Q22 (page 4) =====
+22. LaGrange Point 2 is a location in space where the gravitational attraction of the sun is 
+equal to the gravitational attraction of the Earth. The sun is 1.5 X 108 km from Earth, and 
+it has a mass that is 3.24 X 105 times that of Earth. How far from Earth, along a line to 
+the sun, must an object be located to be in this location? 
+a. 1.50 X 106 km  
+b. 1.83 X 106 km 
+c. 1.53 X 106 km 
+ 
+ 
+d.   3.26 X 106 km  
+e. 3.06 X 106 km
+
+===== 2023 Q23 (page 4) =====
+23. A pendulum clock has a period of 1.0 s and gives the correct time on the ground at a 
+certain location. It is then moved to the top of a building that is 320 m high. How much 
+time will the pendulum lose in 1 day at this height?  
+a. 2.25 s  
+b. 2.88 s 
+c. 3.42 s 
+d. 3.94 s 
+e. 4.32 s
+
+===== 2023 Q24 (page 4) =====
+24. An M-80 (BIG firecracker) is detonated in a valley formed between two parallel 
+mountains. The first echo is heard 2.0 s after the detonation and the second echo is heard 
+2.0 s after the first one. What is the width of the valley? 
+a. 340 m  
+b. 740 m 
+c. 1080 m 
+d. 1360m 
+e. 1700 m
+
+===== 2023 Q25 (page 5) =====
+25. A spark is produced between two insulated surfaces, maintained at a constant potential 
+difference of 5.0 X 106 V. The energy output is 10-5 J. How many electrons have been 
+transferred in the spark?  
+a. 1.25 X 107 
+b. 1.20 X 107 c. 1.35 X 107 d. 1.25 X 106 e. 1.25 X 108
+
+===== 2023 Q26 (page 5) =====
+26. Atoms in a solid are not stationary. They vibrate about their equilibrium positions. 
+Typically, the frequency of vibration is about 2.0 X 1012 Hz, and the amplitude is about 
+1.1 X 10-11 m. For a typical atom, what is its maximum speed?  
+a. 108 m/s  
+b. 10.8 m/s 
+c. 128 m/s 
+d. 12.8 m/s   
+e. 138 m/s
+
+===== 2023 Q27 (page 5) =====
+27. A pendulum has a length of 2.00 m and has a mass attached to its end. The mass is pulled 
+back 60.0o from the vertical before being released and allowed to swing downward. If the 
+string breaks under a tension of more than 20 N, what is the maximum amount of mass 
+that can be attached to string to allow the mass to swing without breaking the string? 
+a. 0.8 kg  
+b. 1.0 kg 
+c. 1.2 kg 
+d. 1.4 kg 
+e. 1.6 kg
+
+===== 2023 Q28 (page 5) =====
+28. On November 16, 2022, the Artemis 1 rocket lifted off from Launch Pad 39 at Cape 
+Canaveral, FL for its trip to the moon. To lift off, the engines supplied 8.8 million pounds 
+(4.0 x 107 N) of thrust. Which of the following does NOT express this thrust force?  
+a. 4.0 x 1010 mN  
+ 
+ 
+b. 4.0 x 104 kN  
+c. 4.0 x 101 MN 
+d. 4.0 x 10-3 GN 
+e. 4.0 x 10-5 TN
+
+===== 2023 Q29 (page 5) =====
+29. Small particles with a mass of 0.10 kg are allowed to fall from a height of 1.6 m before 
+colliding with the pan of a balance. The collisions occur at 441 particles/min, what will 
+the balance register if the collisions of the particles are perfectly elastic?  
+a. 0.43 kg 
+b. 0.53 kg 
+c. 0.73 kg 
+d. 0.83 kg 
+e. 0.93 kg
+
+===== 2023 Q30 (page 5) =====
+30. Earth rotates once every 23 h 56 min around an axis that runs from the North to South Pole. 
+What is the angular velocity of the Earth?  
+a. 7.29 X 10-5 rad/s 
+b. 7.59 X 10-5 rad/s 
+c. 7.09 X 10-5 rad/s 
+ 
+d.   4.37 X 10-3 rad/s 
+e. 4.37 X 10-5 rad/s
+
+===== 2023 Q31 (page 5) =====
+31. When riding the Wild Thing roller coaster, the passengers feel 50% heavier than their 
+actual weight as the car goes through a dip with a 30 m radius of curvature. What is the 
+car’s speed at the bottom of the dip?  
+a. 14.3 m/s 
+b. 11.1 m/s 
+c. 12.3 m/s 
+d. 10.1 m/s 
+e. 15.0 m/s
+
+===== 2023 Q32 (page 5) =====
+32. As an airplane is flying, it is determined that the airflow speed past the lower surface of 
+the wing is 100 m/s. What speed of airflow over the upper surface of the wing would give 
+a pressure difference of 1000 Pa? 1.293 
+𝑘𝑔
+𝑚3 is the density of the air. 
+a. 102 m/s 
+b. 103 m/s 
+c. 105 m/s 
+d. 108 m/s 
+e. 111 m/s
+
+===== 2023 Q33 (page 6) =====
+33. A high-voltage power transmission line is to supply power at 104 kW. The electricity 
+travels through 30 km of cable that has a resistance 0.7
+Ω
+𝑘𝑚. Find the rate of energy loss if 
+the power is transmitted at 100 kV.  
+a. 4.2%   
+b. 4.9% 
+c. 2.1% 
+d. 9.8% 
+e. 6.4%
+
+===== 2023 Q34 (page 6) =====
+34. A sample of an ideal gas is being held at a constant pressure. What happens to the 
+internal energy of the gas if 10 J of heat energy are transferred to the gas?  
+a. Increases by 10 J 
+ 
+b. Increases by <10 J  
+c. Increases by >10 J 
+d.   Remains unchanged  
+e. More information is needed
+
+===== 2023 Q35 (page 6) =====
+35. Before testing the circuit shown at right, and 
+taking the current and voltage readings, a student 
+is asked to predict what the meters will read at 
+each location indicated. What will be the 
+ammeter reading at A2? 
+a. 2.0 A  
+b. 12 A 
+c. 8.0 A 
+d.   6.0 A  
+e. 4.0 A 
+36 Li ht i
+f
+t d
+h
+it
+f
+i i t
+
+===== 2023 Q36 (page 6) =====
+36. Light is refracted when it passes from air into 
+glass. Which of these wave properties changes?  
+a. Speed only 
+ 
+b. Wavelength only 
+ 
+c. Frequency only 
+d.   Both speed and wavelength  
+ 
+ 
+e. Both speed and frequency
+
+===== 2023 Q37 (page 6) =====
+37. Imagine that you’re standing on the surface of a planet that shrinks to 1/10 of its original 
+diameter with no change in mass. Your weight on the shrunken planet would be  
+a. 1/100 as much. 
+b. 1/10 times as much. 
+c. 10 times as much.  
+d.   100 times as much. 
+e. 1000 times as much.
+
+===== 2023 Q38 (page 6) =====
+38. A box of mass m is pressed against (but is not 
+attached to) an ideal spring of force constant k 
+and negligible mass. The spring is compressed a 
+distance x. After it is released, the box slides up 
+a frictionless incline as shown in the diagram at 
+right and eventually stops. If we repeat this 
+experiment with a box of mass 2m 
+a. the lighter box will go twice as high up 
+the incline as the heavier box.  
+b. just as it moves free of the spring, the lighter box will be moving twice as fast as  
+the heavier box. 
+c. both boxes will have the same speed just as they move free of the spring. 
+d. both boxes will reach the same maximum height on the incline. 
+e. just as it moves free of the spring, the heavier box will have twice as much kinetic  
+energy as the lighter box.
+
+===== 2023 Q39 (page 7) =====
+39. A 20 L tank of oxygen has a pressure of 0.30 atm and a temperature of 300 K. A 30 L 
+tank of nitrogen has a pressure of 0.60 atm and a temperature of 300 K. The oxygen is 
+transferred to the nitrogen tank where the two mix. What is the pressure of the mixture if 
+its temperature stays at 300 K? 
+a. 0.70 atm 
+b. 0.75 atm 
+0.78 atm 
+d. 0.80 atm 
+e. 0.90 atm
+
+===== 2023 Q40 (page 7) =====
+40. Three charges are located at the vertices of a right 
+triangle as shown at right. What is the magnitude of 
+the resultant electric field at the midpoint, M, on a line 
+between A and C?  
+a. 1.44 X 107 N/C 
+b. 1.84 X 107 N/C 
+c. 1.14 X 107 N/C 
+d. 2.64 X 107 N/C 
+e. 1.04 X 107 N/C 
+ 
+ 
+ 
+ 
+ 
+DIVISION 1  
+STUDENTS 
+STOP HERE 
+Your last answer should be for #40. Numbers 41-
+50 should remain blank for Division 1 students. 
+DIVISION 2 
+STUDENTS 
+CONTINUE 
+Answer questions #41 
+through #50. 
+Treat 𝒈= 𝟏𝟎. 𝟎 
+𝒎
+𝒔𝟐  for ALL questions.
+
+===== 2023 Q41 (page 7) =====
+41. For a particular conductor, the magnetic flux density and current are at right angles to one 
+another. The component of force acting on the conductor is  
+a. BIL cos θ  
+b. BIL sin θ  c. BIL tan θ  d. BL sin θ 
+e.BL cos θ
+
+===== 2023 Q42 (page 7) =====
+42. A satellite with a mass of 2500 kg is in orbit around Earth. If a second satellite with a 
+mass 5000 kg, is to be placed at the same orbital distance from Earth, the second satellite 
+must have a speed which is: 
+a. half the speed of the lighter satellite. 
+b. twice the speed of the lighter satellite. 
+c. the same speed as the lighter satellite. 
+d. four times the speed of the lighter satellite. 
+e. dependent upon the location from which it is launched.
+
+===== 2023 Q43 (page 8) =====
+43. A block with a mass of 1.5 kg is at rest on a ramp as 
+shown at right. The ramp is angled at 50o to the 
+horizontal and has a rough surface with coefficients of 
+static and kinetic frictions that are μs=0.65 and μk=0.3, 
+respectively. The block is being held in place by a 
+spring with k=40 N/m. What is the minimum distance 
+the spring must be stretched in order for the block to be 
+at rest? 
+a. 0.043 m 
+b. 0.053 m 
+c. 0.13 m 
+ 
+d.   0.17 m  
+e. 0.21 m
+
+===== 2023 Q44 (page 8) =====
+44. Two quantities are found to be inversely proportional to one another. When analyzing 
+this relationship, a graph between y and 
+1 
+𝑥 is plotted. This graph would show:  
+a. a straight line bisecting the y-axis. 
+b. a straight line through the origin.  
+ 
+ 
+c. a parabolic curve. 
+d. a hyperbolic curve. 
+e. a straight line bisecting the 
+1 
+𝑥 -axis.
+
+===== 2023 Q45 (page 8) =====
+45. An electron moves in a circle with radius 1.9 m in a magnetic field of 3.0 X 10-5 T. What 
+is the frequency with which this electron revolves around the circle?  
+a. 8.4 X 105 Hz  
+b. 6.4 X 105 Hz 
+c. 9.4 X 105 Hz 
+ 
+d.   8.4 X 104 Hz  
+e. 6.4 X 104 Hz
+
+===== 2023 Q46 (page 8) =====
+46. A thin cylindrical wheel has a of radius of 40 cm 
+and is allowed to spin on a frictionless axle. The 
+wheel, which is initially at rest, has a force of  
+50 N applied at 20o from the perpendicular to its 
+radius as shown. The wheel has a moment of 
+inertia of 20 kg.m2. What is the wheel’s angular 
+speed after 3.0 s?  
+a. 1.82 rad/s 
+b. 2.00 rad/s 
+c. 2.42 rad/s 
+d.   2.82 rad/s 
+e. 3.00 rad/s
+
+===== 2023 Q47 (page 8) =====
+47. A small rocket with a mass of 5000 kg is to be launched vertically. What rate of ejection 
+of gas, with an exhaust speed 1000 m/s, is necessary to provide the thrust to impart an 
+initial upward acceleration of 2 g? 
+a. 50 kg/s 
+b. 100 kg/s 
+c. 150 kg/s 
+d. 200 kg/s 
+e. 250 kg/s
+
+===== 2023 Q48 (page 9) =====
+48. The focal lengths of the objective and eyepiece convex lenses are in the ratio 8:1 for a 
+particular telescope. The telescope is pointed at a building that is 10 km from the 
+telescope and is 100 m tall. What is the distance to the image?  
+a. 56.2 m 
+ 
+b. 156.2 m 
+c. 98.4 m 
+d. 142 m 
+e. 33. 4 m
+
+===== 2023 Q49 (page 9) =====
+49. A circuit consists of a resistor, capacitor, and inductor connected in series to an AC 
+source. As the source frequency increases, the current in the circuit decreases. Which 
+statement about the circuit is NOT correct as the source frequency increases?  
+a. The impedance of the circuit increases.  
+b. The circuit is said to become more capacitive than inductive.  
+c. The phase angle for the circuit becomes more positive.  
+d. The inductive reactance increases.  
+e. The total power from the source decreases
+
+===== 2023 Q50 (page 9) =====
+50. An electron (e-) is moving and has kinetic energy of 1.00 MeV. It makes a head-on 
+collision with a positron (e+) that is at rest. In the collision the two particles annihilate 
+each other and are replaced by two photons (γ ) of equal energy, each traveling at angles 
+θ to the electron’s original direction of motion. The reaction is e- + e+ → 2γ. Determine 
+the angle of emission θ of each photon. 
+a. 15.3o 
+ 
+b. 25.3o 
+c. 35.3o 
+d. 45.3o 
+e. 55.3o

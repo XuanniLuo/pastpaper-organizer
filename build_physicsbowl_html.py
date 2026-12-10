@@ -73,6 +73,10 @@ body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helv
 .answer-btn { font-size: 12px; font-weight: 700; padding: 5px 12px; border-radius: 8px; border: 1px solid #bcc7cd;
   background: #e8edf0; color: #5c7a8a; cursor: pointer; transition: background 0.15s, border-color 0.15s; }
 .answer-btn:hover { background: #dde6ea; border-color: #8497a8; }
+.trans-btn { font-size: 12px; font-weight: 700; padding: 5px 12px; border-radius: 8px; border: 1px solid #d5c9a8; background: #f3ead8; color: #8a6d3b; cursor: pointer; margin-bottom: 8px; transition: background 0.15s, border-color 0.15s; }
+.trans-btn:hover { background: #ede0c4; border-color: #bfa17d; }
+.trans-block { display: none; }
+.trans-block.shown { display: block; }
 .answer-block { display: none; }
 .answer-block.shown { display: block; }
 .answer-reveal { display: flex; align-items: center; gap: 8px; margin-top: 8px; font-size: 13px; color: #5c7a8a; }
@@ -101,6 +105,8 @@ body.dark .q-trans b { color: #c9a86a; }
 body.dark .q-sol-title { color: #9cd09c; }
 body.dark .answer-btn { background: #35322c; border-color: #423e36; color: #cfc9bc; }
 body.dark .answer-btn:hover { background: #333a3e; border-color: #56626b; color: #9fb0ba; }
+body.dark .trans-btn { background: #322e22; border-color: #6b5c3a; color: #c9a86a; }
+body.dark .trans-btn:hover { background: #3a3324; border-color: #8a764b; }
 body.dark .answer-reveal { color: #cfc9bc; }
 body.dark .answer-letter { background: #94a5af; color: #24221e; }
 body.dark .footer { color: #6e695f; border-top-color: #423e36; }
@@ -124,13 +130,23 @@ JS = """
       viewer.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
     });
   });
-  // answer buttons (event delegation — cloned into the viewer)
+  // answer + translation buttons (event delegation — cloned into the viewer)
   document.addEventListener('click', function (e) {
-    var btn = e.target.closest ? e.target.closest('.answer-btn') : null;
-    if (!btn) return;
-    var block = btn.closest('.q-card').querySelector('.answer-block');
-    var shown = block.classList.toggle('shown');
-    btn.textContent = shown ? '隐藏答案' : '查看答案';
+    var t = e.target;
+    if (!t.closest) return;
+    var abtn = t.closest('.answer-btn');
+    if (abtn) {
+      var block = abtn.closest('.q-card').querySelector('.answer-block');
+      var shown = block.classList.toggle('shown');
+      abtn.textContent = shown ? '隐藏答案' : '查看答案';
+      return;
+    }
+    var tbtn = t.closest('.trans-btn');
+    if (tbtn) {
+      var tblock = tbtn.closest('.q-card').querySelector('.trans-block');
+      var tshown = tblock.classList.toggle('shown');
+      tbtn.textContent = tshown ? '隐藏翻译' : '显示翻译';
+    }
   });
   var tg = document.getElementById('theme-toggle');
   tg.addEventListener('click', function () {
@@ -187,7 +203,8 @@ def question_detail(q):
     if img:
         p.append(f'    <img class="q-img" src="{esc(img)}" loading="lazy" alt="{year} {qnum}">')
     if trans:
-        p.append(f'    <div class="q-trans"><b>翻译</b>：{esc(trans)}</div>')
+        p.append('    <button type="button" class="trans-btn">显示翻译</button>')
+        p.append(f'    <div class="trans-block"><div class="q-trans"><b>翻译</b>：{esc(trans)}</div></div>')
     p.append('    <div class="answer-row"><button type="button" class="answer-btn">查看答案</button></div>')
     p.append('    <div class="answer-block">')
     p.append(f'      <div class="answer-reveal"><span class="answer-letter">{esc(answer)}</span><span>Correct answer</span></div>')

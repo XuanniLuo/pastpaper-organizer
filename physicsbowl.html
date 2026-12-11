@@ -19,6 +19,17 @@ body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helv
 .div-btn { font-size: 12px; font-weight: 700; padding: 5px 14px; border-radius: 6px; border: none; background: transparent; color: #7c8d97; cursor: pointer; transition: background 0.15s, color 0.15s; letter-spacing: 0.5px; }
 .div-btn:hover { color: #56524c; }
 .div-btn.active { background: #8497a8; color: #fff; }
+.side-nav { position: fixed; left: 14px; top: 46px; z-index: 90; }
+.side-nav .toggle { display: flex; align-items: center; gap: 6px; font-size: 12px; font-weight: 700; color: #5c7a8a; background: #f7f5f1; border: 1px solid #dbd7cf; border-radius: 8px; padding: 6px 10px; cursor: pointer; box-shadow: 0 1px 3px rgba(91,83,76,0.08); }
+.side-nav .toggle:hover { background: #f0eee8; }
+.side-nav .chev { display: inline-block; font-size: 9px; transition: transform 0.2s; }
+.side-nav.expanded .chev { transform: rotate(90deg); }
+.side-nav .content { display: none; margin-top: 6px; background: #f7f5f1; border: 1px solid #dbd7cf; border-radius: 8px; padding: 8px 10px; box-shadow: 0 1px 3px rgba(91,83,76,0.08); }
+.side-nav.expanded .content { display: block; }
+.side-links { list-style: none; margin: 0; padding: 0; }
+.side-links li { margin: 4px 0; }
+.side-links a { color: #5c7a8a; font-size: 12px; text-decoration: none; }
+.side-links a:hover { color: #2f6690; text-decoration: underline; }
 .theme-toggle { position: fixed; top: 14px; right: 14px; width: 38px; height: 38px; border-radius: 50%;
   border: 1px solid #d3cec5; background: #f7f5f1; color: #56524c; font-size: 17px; cursor: pointer; z-index: 100; }
 .topic-card { background: #f7f5f1; border-radius: 12px; margin-bottom: 12px; box-shadow: 0 1px 3px rgba(91,83,76,0.08);
@@ -82,6 +93,11 @@ body.dark .div-filter { background: #312e28; border-color: #423e36; }
 body.dark .div-btn { color: #9fb0ba; }
 body.dark .div-btn:hover { color: #cfc9bc; }
 body.dark .div-btn.active { background: #94a5af; color: #24221e; }
+body.dark .side-nav .toggle { background: #312e28; border-color: #423e36; color: #9fb0ba; }
+body.dark .side-nav .toggle:hover { background: #35322c; }
+body.dark .side-nav .content { background: #312e28; border-color: #423e36; }
+body.dark .side-links a { color: #9fb0ba; }
+body.dark .side-links a:hover { color: #8fc1de; }
 body.dark .theme-toggle { background: #312e28; border-color: #423e36; color: #cfc9bc; }
 body.dark .topic-card { background: #2e2b26; border-color: #423e36; }
 body.dark .topic-header:hover { background: #35322c; }
@@ -113,6 +129,14 @@ body.dark .answer-letter { background: #94a5af; color: #24221e; }
 <body>
 <button id="theme-toggle" class="theme-toggle" title="切换夜间模式">&#127769;</button>
 <div class="email"><a href="mailto:luoxuanni98@gmail.com">luoxuanni98@gmail.com</a></div>
+<div class="side-nav" id="side-nav">
+  <button type="button" class="toggle" id="side-nav-toggle"><span class="chev">&#9656;</span> Useful Links</button>
+  <div class="content">
+    <ul class="side-links">
+      <li><a href="https://aapt.org/Programs/PhysicsBowl/examconv.cfm?utm_source=chatgpt.com" target="_blank" rel="noopener">AAPT</a></li>
+    </ul>
+  </div>
+</div>
 <div class="header">
   <h1>Physics Bowl</h1>
   <div class="div-filter">
@@ -5422,6 +5446,12 @@ body.dark .answer-letter { background: #94a5af; color: #24221e; }
     document.body.classList.toggle('dark');
     tg.textContent = document.body.classList.contains('dark') ? '\u2600\uFE0F' : '\uD83C\uDF19';
   });
+  var sideToggle = document.getElementById('side-nav-toggle');
+  if (sideToggle) {
+    sideToggle.addEventListener('click', function () {
+      document.getElementById('side-nav').classList.toggle('expanded');
+    });
+  }
 })();
 </script>
 </body>

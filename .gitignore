@@ -12,3 +12,8 @@ main.html.bak*
 igcse-2024/
 igcse-2025/
 igcse-2026/
+"Edexcel pastpaper/"
+
+# intermediate per-question slice PDFs (PNGs are what gets served)
+edexcel-slices/
+edexcel-ms/

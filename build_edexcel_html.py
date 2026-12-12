@@ -215,10 +215,9 @@ def qid_of(q):
 
 def question_chip(q):
     qid = qid_of(q)
-    ans = f'<span class="chip-ans">{esc(q.get("answer", ""))}</span>' if q.get("answer") else ""
     return (f'<button type="button" class="q-chip" data-qid="{qid}">'
             f'<span class="chip-year">{q["short"]}</span>'
-            f'<span class="chip-q">Q{q["qnum"]:02d}</span>{ans}</button>')
+            f'<span class="chip-q">Q{q["qnum"]:02d}</span></button>')
 
 
 def imgs_block(pngs):
@@ -294,8 +293,8 @@ def build():
 <title>Edexcel IAL Physics Unit 1</title>
 <style>{CSS}</style>
 </head>
-<body>
-<button id="theme-toggle" class="theme-toggle" title="切换夜间模式">&#127769;</button>
+<body class="dark">
+<button id="theme-toggle" class="theme-toggle" title="切换日间/夜间模式">&#9728;&#65039;</button>
 <div class="email"><a href="mailto:luoxuanni98@gmail.com">luoxuanni98@gmail.com</a></div>
 <div class="side-nav" id="side-nav">
   <button type="button" class="toggle" id="side-nav-toggle"><span class="chev">&#9656;</span> Useful Resources</button>

@@ -232,12 +232,62 @@ def build_pieces(start, end, page_w, page_h):
     return pieces
 
 
-def slice_pieces(src, pieces, out_path):
+FURNITURE_RE = re.compile(r"DO NOT WRITE|Turn over|Total for Question|\*P\d", re.IGNORECASE)
+CONTENT_LEFT = 55.0
+CONTENT_RIGHT = 540.0
+
+
+def content_bbox(src, page_index, clip):
+    """Tight bounding box of the question content within `clip`, excluding page
+    furniture (margin 'DO NOT WRITE' bands, page refs, page numbers, page frame)."""
+    page = src[page_index]
+    clip = pymupdf.Rect(clip) if clip is not None else page.rect
+    region = pymupdf.Rect(CONTENT_LEFT, clip.y0,
+                          min(CONTENT_RIGHT, page.rect.width), clip.y1) & clip
+    rects = []
+
+    def add(r):
+        r = pymupdf.Rect(r) & region
+        if not r.is_empty and r.width > 1 and r.height > 1:
+            rects.append(r)
+
+    for b in page.get_text("blocks", clip=clip):
+        t = b[4].strip()
+        if FURNITURE_RE.search(b[4]):
+            continue
+        if re.fullmatch(r"\d{1,2}", t) and b[1] > 700:   # page number at bottom
+            continue
+        if re.fullmatch(r"[.·\s]+", t):             # answer-space dotted lines
+            continue
+        add(pymupdf.Rect(b[0], b[1], b[2], b[3]))
+    for d in page.get_drawings():
+        r = pymupdf.Rect(d["rect"])
+        if r.height > 400 or r.width > 480:              # page frame / table border
+            continue
+        if r.y0 > 760:                                   # footer icon
+            continue
+        add(r)
+    for im in page.get_image_info():
+        add(pymupdf.Rect(im["bbox"]))
+    if not rects:
+        return None
+    return pymupdf.Rect(min(r.x0 for r in rects), min(r.y0 for r in rects),
+                        max(r.x1 for r in rects), max(r.y1 for r in rects))
+
+
+def slice_pieces(src, pieces, out_path, pad=10.0):
+    """Slice (page, clip) pieces into tightly-cropped pages (content only)."""
     new_doc = pymupdf.open()
     for pi, clip in pieces:
-        rect = src[pi].rect
-        new_page = new_doc.new_page(width=rect.width, height=rect.height)
-        new_page.show_pdf_page(new_page.rect, src, pi, clip=clip)
+        bbox = content_bbox(src, pi, clip)
+        if bbox is None:
+            continue
+        page = src[pi]
+        bbox = pymupdf.Rect(max(bbox.x0 - pad, 0), max(bbox.y0 - pad, 0),
+                            min(bbox.x1 + pad, page.rect.width),
+                            min(bbox.y1 + pad, page.rect.height))
+        new_page = new_doc.new_page(width=bbox.width, height=bbox.height)
+        new_page.show_pdf_page(new_page.rect, src, pi, clip=bbox)
     new_doc.save(out_path)
     new_doc.close()
 

@@ -130,6 +130,7 @@ TERM_FIXES = {
 
 # Common OCR character confusions in the Chinese text (ordered: specific before general).
 TEXT_FIXES = [
+    ("2 'lT x ", "2π×"), ("2 1T x ", "2π×"),
     ("分拆卒", "分辨率"), ("针卒", "斜率"), ("电，无表", "电流表"),
     ("设各", "设备"), ("皮峰", "波峰"), ("扛伸", "拉伸"),
     ("全笱", "金箔"), ("闽值", "阈值"), ("筠", "箔"),
@@ -270,7 +271,8 @@ body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helv
 .card.quantity .card-face { border-top: 3px solid transparent; }
 .card.vector .card-face { border-top-color: #c08974; }
 .card.scalar .card-face { border-top-color: #7fa39a; }
-.card-back { transform: rotateY(180deg); padding: 14px 15px; overflow-y: auto; }
+.card-back { transform: rotateY(180deg); padding: 14px 15px; overflow-y: auto; justify-content: center; text-align: center; }
+.card-back .back-term { font-family: "Didot","Bodoni 72","Playfair Display",Georgia,serif; font-size: 20px; font-weight: 700; color: #403d38; margin-bottom: 8px; }
 .card-back .def { font-size: 15px; font-weight: 700; color: #403d38; margin-bottom: 6px; }
 .card-back .def .label { color: #c08974; font-weight: 800; font-size: 11px; margin-right: 5px; letter-spacing: 0.5px; }
 .card-back .tip { font-size: 12px; color: #7c8d97; margin-bottom: 6px; }
@@ -317,6 +319,7 @@ body.dark .qbadge.vector { background: #4a3230; color: #e8b4aa; }
 body.dark .qbadge.scalar { background: #2f3f3d; color: #a4c8c4; }
 body.dark .qbadge-line.vector { color: #d98c7a; }
 body.dark .qbadge-line.scalar { color: #8fc1b8; }
+body.dark .card-back .back-term { color: #e7e3d8; }
 body.dark .card-back .def { color: #e7e3d8; }
 body.dark .card-back .tip { color: #9fb0ba; }
 body.dark .card-back .ex { color: #cfc9bc; }
@@ -337,7 +340,6 @@ JS = """
   // ---- review mode (single centered card) ----
   var card = document.getElementById('review-card');
   var rterm = document.getElementById('r-term');
-  var rbadge = document.getElementById('r-badge');
   var rback = document.getElementById('r-back');
   var counter = document.getElementById('counter');
   var nextBtn = document.getElementById('next-btn');
@@ -356,16 +358,14 @@ JS = """
   }
 
   function qtLabel(q) {
-    return q === 'vector' ? 'Vector · 矢量' : (q === 'scalar' ? 'Scalar · 标量' : '');
+    return q === 'vector' ? 'Vector' : (q === 'scalar' ? 'Scalar' : '');
   }
 
   function show(i) {
     var e = deck[i];
     rterm.textContent = e.t;
-    rbadge.textContent = qtLabel(e.q);
-    rbadge.className = 'qbadge ' + (e.q || '');
-    rbadge.style.display = e.q ? '' : 'none';
-    rback.innerHTML = (e.q ? '<div class="qbadge-line ' + e.q + '">' + qtLabel(e.q) + '</div>' : '')
+    rback.innerHTML = '<div class="back-term">' + esc(e.t) + '</div>'
+      + (e.q ? '<div class="qbadge-line ' + e.q + '">' + qtLabel(e.q) + '</div>' : '')
       + '<div class="def"><span class="label">释义</span>' + esc(e.m) + '</div>'
       + (e.p ? '<div class="tip"><span class="label">点拨</span>' + esc(e.p) + '</div>' : '');
     counter.textContent = (i + 1) + ' / ' + deck.length;
@@ -440,13 +440,12 @@ def card_html(e):
     qtype = quantity_type(e["term"])
     cls = f"quantity {qtype}" if qtype else ""
     if qtype == "vector":
-        label = "Vector · 矢量"
+        label = "Vector"
     elif qtype == "scalar":
-        label = "Scalar · 标量"
+        label = "Scalar"
     else:
         label = ""
-    badge = f'<div class="qbadge {qtype}">{label}</div>' if qtype else ""
-    back_parts = []
+    back_parts = [f'<div class="back-term">{esc(e["term"])}</div>']
     if qtype:
         back_parts.append(f'<div class="qbadge-line {qtype}">{label}</div>')
     back_parts.append(f'<div class="def"><span class="label">释义</span>{esc(e["meaning"])}</div>')
@@ -456,7 +455,7 @@ def card_html(e):
     return (f'<div class="card {cls}">'
             f'<div class="card-inner">'
             f'<div class="card-face card-front"><div class="term">{esc(e["term"])}</div>'
-            f'{badge}<div class="hint">click to flip</div></div>'
+            f'<div class="hint">click to flip</div></div>'
             f'<div class="card-face card-back">{back}</div>'
             f'</div></div>')
 
@@ -502,8 +501,8 @@ def build():
         f'<span class="chapter-num" style="background:#b0562c">Q</span>'
         f'<span class="chapter-title">Physics Quantities<span class="zh">物理量</span></span>'
         f'<span class="chapter-count">{len(vectors)} vectors / {len(scalars)} scalars</span></div>'
-        f'{quant_sub("Vectors · 矢量", "#c08974", vectors)}'
-        f'{quant_sub("Scalars · 标量", "#7fa39a", scalars)}'
+        f'{quant_sub("Vectors", "#c08974", vectors)}'
+        f'{quant_sub("Scalars", "#7fa39a", scalars)}'
         f'</div>')
     chapter_html.insert(0, quant_html)
     side_html = "\n".join(side_items)
@@ -535,7 +534,6 @@ def build():
     <div class="card-inner">
       <div class="card-face card-front">
         <div class="term" id="r-term"></div>
-        <div class="qbadge" id="r-badge"></div>
         <div class="hint">click to flip</div>
       </div>
       <div class="card-face card-back" id="r-back"></div>

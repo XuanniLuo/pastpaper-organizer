@@ -19,7 +19,7 @@
   "list": 1,
   "term": "circumference",
   "meaning": "n. 周长，圆周",
-  "tip": "圆的周长＝2 'lT x 半径。",
+  "tip": "圆的周长＝2π×半径。",
   "example": "De Broglie developed this idea by stating that the lowest possible orbit is where the circumference of the orbit is equal to the de Broglie wavelength for the electron (WPH04-2019-01-Q16)",
   "translation": "德布罗意(De Broglie) 发展了这个理论，他认为最低电子轨道的周长正好跟电子的德布罗 意波长相等。"
  },

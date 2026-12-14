@@ -367,9 +367,7 @@ JS = """
     rbadge.style.display = e.q ? '' : 'none';
     rback.innerHTML = (e.q ? '<div class="qbadge-line ' + e.q + '">' + qtLabel(e.q) + '</div>' : '')
       + '<div class="def"><span class="label">释义</span>' + esc(e.m) + '</div>'
-      + (e.p ? '<div class="tip"><span class="label">点拨</span>' + esc(e.p) + '</div>' : '')
-      + (e.e ? '<div class="ex"><span class="label">例句</span>' + esc(e.e) + '</div>' : '')
-      + (e.r ? '<div class="tr"><span class="label">译文</span>' + esc(e.r) + '</div>' : '');
+      + (e.p ? '<div class="tip"><span class="label">点拨</span>' + esc(e.p) + '</div>' : '');
     counter.textContent = (i + 1) + ' / ' + deck.length;
     card.classList.remove('flipped');
   }
@@ -454,10 +452,6 @@ def card_html(e):
     back_parts.append(f'<div class="def"><span class="label">释义</span>{esc(e["meaning"])}</div>')
     if e["tip"]:
         back_parts.append(f'<div class="tip"><span class="label">点拨</span>{esc(e["tip"])}</div>')
-    if e["example"]:
-        back_parts.append(f'<div class="ex"><span class="label">例句</span>{esc(e["example"])}</div>')
-    if e["translation"]:
-        back_parts.append(f'<div class="tr"><span class="label">译文</span>{esc(e["translation"])}</div>')
     back = "\n".join(back_parts)
     return (f'<div class="card {cls}">'
             f'<div class="card-inner">'
@@ -518,8 +512,8 @@ def build():
     n_vector = len(vectors)
     n_scalar = len(scalars)
     data_js = json.dumps(
-        [{"t": e["term"], "m": e["meaning"], "p": e["tip"], "e": e["example"],
-          "r": e["translation"], "q": quantity_type(e["term"])} for e in entries],
+        [{"t": e["term"], "m": e["meaning"], "p": e["tip"], "q": quantity_type(e["term"])}
+         for e in entries],
         ensure_ascii=False)
     html = f"""<!DOCTYPE html>
 <html lang="zh">

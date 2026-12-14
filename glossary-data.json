@@ -1,0 +1,1834 @@
+[
+ {
+  "list": 1,
+  "term": "alternate",
+  "meaning": "adj. 交替的，轮流的",
+  "tip": "",
+  "example": "Inside the torch is a coil of wire and a magnet that can move freely through the coil in alternate directions when the torch is shaken. (WPH04-2017-06-Q15)",
+  "translation": "手电筒内有一个线圈和一个磁铁， 当手电筒晃动的时候磁铁可以在交替的方向上白，；一 气过 线圈。"
+ },
+ {
+  "list": 1,
+  "term": "apparatus",
+  "meaning": "n. 仪器，装置，设备",
+  "tip": "",
+  "example": "The diagram shows apparatus used to investigate the photoelectric effect (WPH02-2017-01-Q17)",
+  "translation": "图中所示的是一种用来研究光电效应的实验仪器。"
+ },
+ {
+  "list": 1,
+  "term": "circumference",
+  "meaning": "n. 周长，圆周",
+  "tip": "圆的周长＝2 'lT x 半径。",
+  "example": "De Broglie developed this idea by stating that the lowest possible orbit is where the circumference of the orbit is equal to the de Broglie wavelength for the electron (WPH04-2019-01-Q16)",
+  "translation": "德布罗意(De Broglie) 发展了这个理论，他认为最低电子轨道的周长正好跟电子的德布罗 意波长相等。"
+ },
+ {
+  "list": 1,
+  "term": "coefficient",
+  "meaning": "n. 系数",
+  "tip": "",
+  "example": "A source of e.m.f. with no internal resistance is connected across a negative temperature coefficient thermistor. (WPH02-2017-01-Q5)",
+  "translation": "一个没有内阻的电源连接了一个负温度系数热敏电阻。"
+ },
+ {
+  "list": 1,
+  "term": "combined",
+  "meaning": "adj. 组合的，共同的",
+  "tip": "",
+  "example": "Derive an equation for the combined resistance. (WPH12-2019-06-Q15)",
+  "translation": "推导一个可以用来计算组合电阻的公式。"
+ },
+ {
+  "list": 1,
+  "term": "component",
+  "meaning": "n. 分量；元器件",
+  "tip": "",
+  "example": "On the axes below sketch labelled graphs for the vertical component of velocity against time for the motion of projectile A and projectile B between O and P. (WPH01-2018-10-Q15)",
+  "translation": "在下面的坐标轴中画出带有标注的抛射体A和B从0点到P点的垂直速度分量与时间之间 的关系。"
+ },
+ {
+  "list": 1,
+  "term": "concentration",
+  "meaning": "n. 集中；浓度",
+  "tip": "",
+  "example": "There is a concentration of charge at one place in the atom. (WPH04-2018-10-Q6)",
+  "translation": "在原子中的某个位置有电荷的集中。"
+ },
+ {
+  "list": 1,
+  "term": "constant",
+  "meaning": "adj. 恒定的；n. 常数，常量",
+  "tip": "指不变的数值。",
+  "example": "State why it is important to keep the p.d. constant. (WPH06-2017-10-Q2)",
+  "translation": "说明为什么保持电势差为定值很重要3 cylinder 闷lmd3(r)/"
+ },
+ {
+  "list": 1,
+  "term": "cylinder",
+  "meaning": "n. 圆柱体",
+  "tip": "",
+  "example": "To produce the correct frequency of sound, the tension in each string must first be ad」usted by turning a tuning peg attached to a rotating cylinder. (WPH01-2018-10-Q17)",
+  "translation": "为了产生正确频牛的声音，必须旋转琴上与调音柱相连的圆枉体旋钮未改变琴弦上的拉力。"
+ },
+ {
+  "list": 1,
+  "term": "data logger",
+  "meaning": "数据采集器",
+  "tip": "可以自动采集数据的一种装置。",
+  "example": "The teacher used a motion sensor and data logger connected to a computer. (WPH01-2017-06-Q15)",
+  "translation": "老师将一个运动传感器和数据采集器连接在电脑上。"
+ },
+ {
+  "list": 1,
+  "term": "diameter",
+  "meaning": "n. 直径",
+  "tip": "",
+  "example": "A student wanted to estimate the maximum diameter of the firework after exploding. (WPH11-2019-06-Q14)",
+  "translation": "一个学生想要估算烟花爆炸之后的最大直径。"
+ },
+ {
+  "list": 1,
+  "term": "dimension",
+  "meaning": "n. 尺寸；维度",
+  "tip": "",
+  "example": "The wires have the same dimensions bu t are made from differen t ma terials. (WPH02-2018-01-Q10)",
+  "translation": "这些线圈尺寸相同，但是制成材料不同。"
+ },
+ {
+  "list": 1,
+  "term": "dissipate",
+  "meaning": "v. 消耗，耗散",
+  "tip": "",
+  "example": "The ener gy from the earthquake waves is dissipa ted b y deformin g some parts of the building. (WPH05-2018-01-Q10)",
+  "translation": "地震波的能量通过使建筑物的某些部分变形而被消耗。"
+ },
+ {
+  "list": 1,
+  "term": "fundamental",
+  "meaning": "adj. 基础的，基本的",
+  "tip": "",
+  "example": "The gra ph shows how the dis placemen t of the mid poin t of the s trin g varies with time as the s trin g vibra tes a t its fundamen tal frequenc y. (WPH02-2018-01-Q14)",
+  "translation": "图像展示了当绳子按照基本频率进行震荡时绳子中点的位移和时间之间的关系。"
+ },
+ {
+  "list": 1,
+  "term": "gauge",
+  "meaning": "n. 测量仪器，测量表",
+  "tip": "",
+  "example": "She measures the diame ter of the wire usin g a microme ter screw gau ge. (WPH06-2018-06-Q1)",
+  "translation": "她使用螺旋测微仪来测量一根线的直径。"
+ },
+ {
+  "list": 1,
+  "term": "gradient",
+  "meaning": "n. 斜率",
+  "tip": "直线上两点纵坐标之差与横坐标之差的比值。",
+  "example": "The s tuden ts su gges ted possible ex plana tions for the decrease in gradien t of the gra ph (WPH11-2020-01-Q10)",
+  "translation": "学生们对图像斜率降低提出了一些可能的解释。"
+ },
+ {
+  "list": 1,
+  "term": "graphical",
+  "meaning": "adj. 图像的",
+  "tip": "",
+  "example": "Describe how the s tuden t can de termine a value for g usin g a gra phical me thod. (WPH11-2019-01-Q12)",
+  "translation": "描述学生如何使用图像的方法确定g的值。"
+ },
+ {
+  "list": 1,
+  "term": "helium",
+  "meaning": "n. 氦",
+  "tip": "",
+  "example": "Helium was discovered in the 1860s b y observin g the s pec trum produced b y sunlight. (WPH02-2019-01-Q13)",
+  "translation": "19世纪60 年代，有人通过观察太阳光产生的光谱发现了氦。"
+ },
+ {
+  "list": 1,
+  "term": "horizontal",
+  "meaning": "adj. 水平的",
+  "tip": "",
+  "example": "A rope is used to pull a box a fixed distance s along a horizontal surface. (WPH 11-2019-1 O-Q11)",
+  "translation": "一根绳子拉着一个盒子在水平面上前进了固定的距离s。"
+ },
+ {
+  "list": 1,
+  "term": "hydrogen",
+  "meaning": "n. 氢",
+  "tip": "",
+  "example": "The diagram shows some of the energy levels for hydrogen. (WPH02-2017-06-Q13)",
+  "translation": "图中所示的是氢的一些能级。"
+ },
+ {
+  "list": 1,
+  "term": "instantaneous",
+  "meaning": "adj. 瞬时的，瞬间的",
+  "tip": "",
+  "example": "Deduce whether the speed given on the display is instantaneous or an average. (WPH01-2019-01-Q14)",
+  "translation": "判断显示屏上给出的速度是瞬时速度还是平均速度。"
+ },
+ {
+  "list": 1,
+  "term": "inversely",
+  "meaning": "adv. 反比例地",
+  "tip": "如果两个变量成反比例关系，那么它们的乘积为定值。",
+  "example": "The pressure is inversely proportional to the volume. (WPH05-2017-01-Q2)",
+  "translation": "压强和体积之间成反比例关系。"
+ },
+ {
+  "list": 1,
+  "term": "magnitude",
+  "meaning": "n. 大小，量级",
+  "tip": "",
+  "example": "Sketch a graph to show the variation in the magnitude of the tension during one full revolution. (WPH04-2018-10-Q15)",
+  "translation": "画图来展现完整的圆周运动过程中拉力的大小是如何变化的。 4 一，、心学而时习 仙．．罪妇I 请将下列单词和对应的 “点拨 “ 连线。 屯 0指不变的数值。 1. circumference 2. constant 3. data logger 4. gradient 5. inversely 与， 0直线上两尹纵坐标之差与横坐标之差的比值。 0圆的周长＝2TT X半径。 0如果两个变量成反比例关系，那么它们的乘积 为定值。 0可以自动采集数据的—种装置。 卢 胫心暑帮淋瑁请将下列句子翻译成中文。"
+ },
+ {
+  "list": 2,
+  "term": "mechanism",
+  "meaning": "n. 机械装置；方法，机制",
+  "tip": "",
+  "example": "The photograph shows a musical box mechanism. (WPH05-2019-10-Q16)",
+  "translation": "图中展示了一个音乐盒的机械结构。"
+ },
+ {
+  "list": 2,
+  "term": "micrometer",
+  "meaning": "n. 测微仪",
+  "tip": "该装置的分辨率为0.01mm。",
+  "example": "She uses vernier calipers to measure the length and width of the tile and a micrometer SC「ew gauge to measure the thickness of the tile. (WPH06-2017-10-Q1)",
+  "translation": "她使用并标卡尺测量瓷砖的长度和宽度，并使用螺旋剧微仪测量瓷砖的厚度。"
+ },
+ {
+  "list": 2,
+  "term": "opposite",
+  "meaning": "adj. 相反的",
+  "tip": "",
+  "example": "The frictional force of the road on the tyres is in the _ pposite direction to the motion of the van. (WPH11-2021-06-Q3)",
+  "translation": "路面给轮胎的摩擦力与货车运动的方向相反。"
+ },
+ {
+  "list": 2,
+  "term": "parallax",
+  "meaning": "n. 视差",
+  "tip": "指不同观测角度导致不同观察结果的现象。",
+  "example": "Stellar parallax can be used to determine the distances to stars which are relatively close to the Earth. (WPH05-2018-06-Q10)",
+  "translation": "星际视差可以用来测量离地球相对较近的恒星的距离。"
+ },
+ {
+  "list": 2,
+  "term": "parallel",
+  "meaning": "adj. 平行的",
+  "tip": "",
+  "example": "A potential difference of 0.2 V is applied across parallel plates with a separation of 4 cm. 7 (WPH04-2017-06-Q6)",
+  "translation": "在间距为4cm 的平行板上施加0.2V 的电势差。"
+ },
+ {
+  "list": 2,
+  "term": "particle",
+  "meaning": "n. 粒子；质点",
+  "tip": "",
+  "example": "Cloud chambers are used to observe the paths of particles. (WPH 14-2020-06-Q 17)",
+  "translation": "云室可以用来观测杠子的轨迈。"
+ },
+ {
+  "list": 2,
+  "term": "percentage",
+  "meaning": "n. 百分比",
+  "tip": "",
+  "example": "The refractive index of a drink can be used to determine the percentage of sugar in the drink. (WPH02-2018-01-Q17)",
+  "translation": "饮料的折射率可以用来确定饮料中糖的百分比。"
+ },
+ {
+  "list": 2,
+  "term": "radial",
+  "meaning": "adj. 放射状的",
+  "tip": "",
+  "example": "The coil is in a radial magnetic field. (WPH04-2018-06-Q16)",
+  "translation": "线圈处在一个放射状的磁场当中。"
+ },
+ {
+  "list": 2,
+  "term": "radian",
+  "meaning": "n. 弧度",
+  "tip": "指弧长与半径的比值。",
+  "example": "A student is investigating how the magnetic flux through a coil varies with its angle, in radians, to a magnetic field. (WPH04-2018-01-Q10)",
+  "translation": "一名学生正在研究眩通量如何随着线固和磁场线的夹角文化而文化，而这个夫角是使用弧度 来描述的。"
+ },
+ {
+  "list": 2,
+  "term": "random",
+  "meaning": "adj. 随机的",
+  "tip": "",
+  "example": "Radioactive decay is a random process. (WPH05-2017-06-Q3)",
+  "translation": "核衰变是一个随机过程。"
+ },
+ {
+  "list": 2,
+  "term": "resolution",
+  "meaning": "n. 分辨率；解析度",
+  "tip": "指仪器能够区分的最小单位。",
+  "example": "The resolution of the force meter was 0.01 N. (WPH13-2021-06-Q3)",
+  "translation": "一个测力计的分辨率是0.01 N。"
+ },
+ {
+  "list": 2,
+  "term": "reverse",
+  "meaning": "adj. 相反的，逆向的；V. 反转",
+  "tip": "",
+  "example": "Explain why there is a current for positive p.d.s, but none for reverse p.d.s greater than the stopping potential. (WPH02-2017-01-Q17)",
+  "translation": "解释为什么对于正向电势差会出现电流，但是对于大于截止电压的反向电势差不会出现任何 电流。"
+ },
+ {
+  "list": 2,
+  "term": "satellite",
+  "meaning": "n. 卫星",
+  "tip": "",
+  "example": "A satellite is launched from the surface of the Earth into an orbit. (WPH15-2020-06-015)",
+  "translation": "一个卫星从地球表面发射到轨道上。"
+ },
+ {
+  "list": 2,
+  "term": "scaled",
+  "meaning": "adj. 成比例的",
+  "tip": "",
+  "example": "Construct a scaled vector diagram on the graph paper to determine the resultant of the two forces. (WPH01-2017-06-Q16)",
+  "translation": "在图纸上构建一个成比例的矢量图未计算两个力的合外力。"
+ },
+ {
+  "list": 2,
+  "term": "sensor",
+  "meaning": "n. 传感器",
+  "tip": "",
+  "example": "Driverless cars are fitted with sensors to \"map out\" their surroundings so that they can navigate. (WPH02-2019-06-Q16)",
+  "translation": "无人驾驶汽车使用传感器来 “画 ” 出周围环境的地图以便导航。"
+ },
+ {
+  "list": 2,
+  "term": "slope",
+  "meaning": "n. 斜坡；斜率",
+  "tip": "",
+  "example": "The box moved up the slope at a steady speed. (WPH11-2019-06-Q12)",
+  "translation": "盒子在斜坡上匀速上升。"
+ },
+ {
+  "list": 2,
+  "term": "solar",
+  "meaning": "adj. 太阳能的，太阳的",
+  "tip": "",
+  "example": "The efficiency of different types of solar panel used to generate electricity varies widely (WPH02-2019-06-Q13)",
+  "translation": "不同种类的太阳能板发电的效率相差很大。"
+ },
+ {
+  "list": 2,
+  "term": "strength",
+  "meaning": "n. 强度",
+  "tip": "",
+  "example": "Sketch a graph to show how the electric field strength varies with distance from the centre of the sphere. (WPH04-2018-01-Q17)",
+  "translation": "画图说明电场强度是如何随着离球心的距离而变化的。"
+ },
+ {
+  "list": 2,
+  "term": "uncertainty",
+  "meaning": "n. 不确定性",
+  "tip": "指多次测量的数据的浮动范围。",
+  "example": "Calculate the percentage uncertainty in the measurement of the diameter. (WPH13-2019-06-01)",
+  "translation": "计算直径测量时的百分比不确定性。"
+ },
+ {
+  "list": 2,
+  "term": "undergo",
+  "meaning": "v. 进行， 经历",
+  "tip": "",
+  "example": "State the conditions for a mass to undergo simple harmonic motion. (WHP15-2020-06-Q20)",
+  "translation": "说出物体进行简谐运动的条件。"
+ },
+ {
+  "list": 2,
+  "term": "uniform",
+  "meaning": "adj. 匀质的， 均匀的",
+  "tip": "",
+  "example": "A uniform rod is found to balance when a pivot is placed at the midpoint 0. (WPH01-2017-01-Q8)",
+  "translation": "一根匀质杆在中点0 被支撑之后可以达到平衡状态。"
+ },
+ {
+  "list": 2,
+  "term": "vacuum",
+  "meaning": "n. 真空",
+  "tip": "",
+  "example": "State why the alpha source and gold foil were contained in a vacuum. WPH 14-2020-01-Q 15)",
+  "translation": "说出为什么放射源和全箔都需要装在真空中。"
+ },
+ {
+  "list": 2,
+  "term": "vertically",
+  "meaning": "adv. 垂直地",
+  "tip": "",
+  "example": "A ball is thrown vertically upwards. (WPH11-2019-01-Q6)",
+  "translation": "一个球被垂直上抛。 10 心．．．d 1. micrometer 2. parallax 3. rad ian 4. resolution 5. uncertainty 胫心踝祁个瑁 穸学而时习 请将下列单词和对应的 “点拨 “ 连线。 请将下列句子翻译成中文。 0指多次测罣的数据的浮动范围。 0指仪器能够区分的最小单位。 0指弧长与半径的比值。 0 该装置的分辨率为0.01mm。 0 指不同观测角度导致不同观察结果的现象。"
+ },
+ {
+  "list": 3,
+  "term": "acceleration",
+  "meaning": "n. 加速度",
+  "tip": "指速度的变化率。",
+  "example": "Describe how the acceleration of the object varies with time. (WPH11-2019-01-Q11)",
+  "translation": "描述物体的加速度如何随着时间的改变而改变。"
+ },
+ {
+  "list": 3,
+  "term": "displacement",
+  "meaning": "n. 位移",
+  "tip": "从起点指向终点的有向线段。",
+  "example": "The diagram shows how the displacement varies with distance along a stationary wave at two instants of time. (WPH12-2019-06-Q10)",
+  "translation": "该图显示了在驻波的两个不同时刻位移与路程的关系。"
+ },
+ {
+  "list": 3,
+  "term": "distance",
+  "meaning": "n. 距离，路程",
+  "tip": "物体运动中走过的距离。",
+  "example": "In an experiment to determine the speed of electromagnetic waves, a student measures the distance between two adjacent burn marks as 6 cm. (WPH03-2017-06-Q6)",
+  "translation": "在确定电磁波速度的实验中，学生测量发现两个相邻燃烧痕迈之间的距离为6 厘未。"
+ },
+ {
+  "list": 3,
+  "term": "movement",
+  "meaning": "n. 移动，运动",
+  "tip": "",
+  "example": "The movement of the applied load was the same as the movement of the micrometer. (WPH01-2018-06-Q17)",
+  "translation": "施加载荷的移动与螺旋测微仪的移动相同。"
+ },
+ {
+  "list": 3,
+  "term": "speed",
+  "meaning": "n. 速率",
+  "tip": "单位时间内走过的路程。",
+  "example": "The box moves at a constant speed towards the man. (WPH01-2017-01-Q16)",
+  "translation": "这个盒子向人匀速运动。"
+ },
+ {
+  "list": 3,
+  "term": "trolley",
+  "meaning": "n. 小车",
+  "tip": "",
+  "example": "A student uses a friction-free trolley and a ramp to investigate motion. (WPH01-2019-01-Q15)",
+  "translation": "一名学生利用无摩擦力的小车和斜坡未探究运动。"
+ },
+ {
+  "list": 3,
+  "term": "velocity",
+  "meaning": "n. 速度",
+  "tip": "单位时间内产生的位移。",
+  "example": "Explain how you could use the video recording to determine the velocity of the ball before it was hit by the racket. (WPH04-2019-10-011)",
+  "translation": "解释如何使用录像未确定小球在被球拍击中之前的速度。"
+ },
+ {
+  "list": 3,
+  "term": "attractive",
+  "meaning": "adj. 吸引的",
+  "tip": "",
+  "example": "When magnet A is moved to a position just above magnet B there is an attractive force between the two magnets. (WPH01-2017-06-Q13)",
+  "translation": "当磁铁A 放在磁铁B 正上方的时候两个磁铁之间会产生吸引力。"
+ },
+ {
+  "list": 3,
+  "term": "collide",
+  "meaning": "v. 碰撞",
+  "tip": "",
+  "example": "Two objects are travelling directly towards each other and then collide. (WPH11-2021-01-Q6)",
+  "translation": "两个物体相向而行然后发生了碰撞。"
+ },
+ {
+  "list": 3,
+  "term": "collision",
+  "meaning": "n. 碰撞",
+  "tip": "",
+  "example": "Describe the motion of glider A and glider B after the collision. (WPH04-2019-06-Q14)",
+  "translation": "描述滑块A 和滑块B 在碰撞之后的运动。"
+ },
+ {
+  "list": 3,
+  "term": "efficiency",
+  "meaning": "n. 效率",
+  "tip": "指有用功与总功的比值，或有用功率与总功率的比值。",
+  "example": "A group of students investigated the efficiency of an electric motor when lifting a mass (WPH13-2020-01-04)",
+  "translation": "一组学生研究了电机举起重物时的效率。"
+ },
+ {
+  "list": 3,
+  "term": "elastic collision",
+  "meaning": "弹性碰撞",
+  "tip": "在弹性碰撞中， 系统在碰撞前后的总动能保持不文。",
+  "example": "Determine whether the interaction between the pellet and the block of wood is an elastic collision. (WPH04-2019-01-Q14)",
+  "translation": "确定小子弹和木头块之间的相互作用是否是弹性砬撞。"
+ },
+ {
+  "list": 3,
+  "term": "energy",
+  "meaning": "n. 能量",
+  "tip": "",
+  "example": "Use the graph to estimate the energy transfer to the tendon when this force is applied. (WPH01-2019-01-Q16)",
+  "translation": "用图像估算当力被施加之后传递给肌腿的能觉。"
+ },
+ {
+  "list": 3,
+  "term": "equilibrium",
+  "meaning": "n. 平衡",
+  "tip": "平衡状态下，物体受到的合外力和合力矩都力零。",
+  "example": "The ve巾cal component of F maintains the bung in vertical equilibrium and the horizontal component of F causes the bung to move in a circular path. (WPH06-2017-01-Q2)",
+  "translation": "F 的垂直分量使塞子保持垂直千衡，F 的水平分量使塞子沿圆形路径运动。"
+ },
+ {
+  "list": 3,
+  "term": "exert",
+  "meaning": "v. 施加",
+  "tip": "",
+  "example": "According to Newton's third law, when two objects interact they exert forces on each other. (WPH11-2019-01-Q5)",
+  "translation": "根据牛顿第三定律，当两个物体互相作用时，它们会给对方施加力。"
+ },
+ {
+  "list": 3,
+  "term": "free-body diagram",
+  "meaning": "受力分析图",
+  "tip": "",
+  "example": "The free-body diagrams for the box and the man are shown. (WPH01-2017-01-Q16)",
+  "translation": "盒子和人的受力分析图如下。 15 一 、学而时习 血识d 请将下列单词和对应的 “点拨 ＇＇连线。 丘 屯 0从起点指向终点的有向线段。 勹 1. acceleration 2. displacement 3. efficiency 4. elastic collision 5.equ仆ibrium 6. velocity 0指有用功与总功的比值，或有用功率与总功率的 比值。 0指速度的变化率。 0在弹性碰撞中，系统在碰撞前后的总动能保持不变。 0平衡状态下，物体受到的合外力和合力矩都为零。 0单位时间内产生的位移。 占 胫心保舫昂个瑁清将下列句子翻译成中文。"
+ },
+ {
+  "list": 4,
+  "term": "friction",
+  "meaning": "n. 摩擦力",
+  "tip": "",
+  "example": "A student uses a friction-free trolley and a ramp to investigate motion. (WPH01-2019-01-Q15)",
+  "translation": "一名学生利用无摩捺力的小车和斜坡未探究运动。"
+ },
+ {
+  "list": 4,
+  "term": "gravitational",
+  "meaning": "adj. 重力的，万有引力的",
+  "tip": "",
+  "example": "The gravitational field strength at the surface of the Earth is 2.6 times greater than at the surface of Mars. (WPH15-2021-01-Q11)",
+  "translation": "地球表面的重力场强度是火星表面的2.6 倍。"
+ },
+ {
+  "list": 4,
+  "term": "centre of gravity",
+  "meaning": "n. 重心",
+  "tip": "",
+  "example": "Calculate the maximum possible change in height of the athlete's centre of gravity. (WPH01-2018-10-Q18)",
+  "translation": "计算运动员重心可能产生的最大高度变化。"
+ },
+ {
+  "list": 4,
+  "term": "impact",
+  "meaning": "n. 冲击",
+  "tip": "",
+  "example": "The lzod impact test can be used to measure the toughness of steel at different temperatures. (WPH01-2018-06-Q14)",
+  "translation": "艾氏冲击试验可用于测量不同温度下钢的坚硬程度。"
+ },
+ {
+  "list": 4,
+  "term": "impulse",
+  "meaning": "n. 冲量",
+  "tip": "指动量的变化量。",
+  "example": "Which of the following is the impulse on the wall? (WPH14-2020-01-Q3)",
+  "translation": "以下哪一个选项是墙受到的冲量？"
+ },
+ {
+  "list": 4,
+  "term": "inelastic collision",
+  "meaning": "非弹性碰撞",
+  "tip": "非弹性碰撞中， 系统在碰撞之后的总动能会降低。",
+  "example": "Select the row of the table that is correct for the total momentum and total kinetic energy of the objects in an inelastic collision. (WPH04-2018-06-Q2)",
+  "translation": "选择表格中关于物体在非弹性砬撞中总动量和总动能描述正确的一行。"
+ },
+ {
+  "list": 4,
+  "term": "linear momentum",
+  "meaning": "线动量",
+  "tip": "指物体质量与速度的乘积。",
+  "example": "State the principle of conservation of linear momentum. (WPH 11-2019-01-015)",
+  "translation": "描述线动量守恒定理。"
+ },
+ {
+  "list": 4,
+  "term": "momentum",
+  "meaning": "n. 动量",
+  "tip": "",
+  "example": "Photons do not have mass but they have momentum. (WPH04-2018-10-Q17)",
+  "translation": "光子没有质量但是有动量。"
+ },
+ {
+  "list": 4,
+  "term": "power",
+  "meaning": "n. 功率",
+  "tip": "指单位时间内传递或者转化的能量。",
+  "example": "A student wishes to estimate the power output P of the heart. (WPH01-2018-06-Q18)",
+  "translation": "一名学生想要估算心脏的输出功率P。"
+ },
+ {
+  "list": 4,
+  "term": "pressure",
+  "meaning": "n. 压强",
+  "tip": "指力与面积的比值。",
+  "example": "Boyle's law states that, under certain conditions, the pressure exerted by a fixed mass of gas is inversely proportional to the volume occupied by the gas. (WPH05-2019-01-Q14)",
+  "translation": "波义耳定律指出，在某些条件下， 固定质量的气体产生的压强与气体所占的体积成反比。"
+ },
+ {
+  "list": 4,
+  "term": "ramp",
+  "meaning": "n. 斜坡",
+  "tip": "",
+  "example": "A box is pulled up a ramp using a rope. (WPH01-2018-10-Q5)",
+  "translation": "一个盒子被绳子扛着沿着针坡上行。"
+ },
+ {
+  "list": 4,
+  "term": "repulsion",
+  "meaning": "n. 排斥力",
+  "tip": "",
+  "example": "A student suggests that this is because of electrostatic repulsion. (WPH05-2018-06-Q17)",
+  "translation": "一名学生认力这是由于静电排斥力导致的。"
+ },
+ {
+  "list": 4,
+  "term": "repulsive",
+  "meaning": "adj. 排斥的",
+  "tip": "",
+  "example": "The repulsive force between 1 C of charge on the ground and 1 C of charge on a 1000 kg mass is large enough to support the mass when it is 1 km above the ground. (WPH04-2017-01-Q11)",
+  "translation": "地面上1 库伦的电荷和带有1 库伦电荷的1000 于克物体之间的排斥力，足以将该物体举到 离地面1于术的高度。"
+ },
+ {
+  "list": 4,
+  "term": "resultant force",
+  "meaning": "合外力",
+  "tip": "",
+  "example": "A constant resultant force acts on an object. (WPH01-2017-06-Q10)",
+  "translation": "一个固定的合外力作用在物体上。"
+ },
+ {
+  "list": 4,
+  "term": "rough",
+  "meaning": "adj. 粗糙的",
+  "tip": "",
+  "example": "The ground is rough. (WPH01-2019-01-Q9)",
+  "translation": "地面是粗提的。"
+ },
+ {
+  "list": 4,
+  "term": "suspend",
+  "meaning": "V. 悬挂",
+  "tip": "",
+  "example": "The wire was suspended from a rigid support and weights were added to the free end. (WPH01-2017-01-Q17)",
+  "translation": "绳子的一瑞巷挂在一个固定的支撑上，另一自由瑞上挂了重物。"
+ },
+ {
+  "list": 4,
+  "term": "tension",
+  "meaning": "n. 拉力",
+  "tip": "",
+  "example": "A string is fixed at both ends and held under tension. (WPH02-2018-01-Q14)",
+  "translation": "把一根绳子的两端固定，然后施加扛力。 20 一 、学而时习 血叩．』请将下列单词和对应的 “点拨 “ 连线。 庄1. impulse 2. inelastic coll1s1on 3. linear momentum 4. power 5. pressure 匡 0指物体质量与速度的乘积。 0指单位时间内传递或者转化的能量。 0指动量的变化量。 0指力与面积的比值。 0非弹性碰撞中，系统在碰撞之后的总动能会降低。 rli 胫飞最翻界瑁请将下列句子翻译成中文。"
+ },
+ {
+  "list": 5,
+  "term": "aluminium",
+  "meaning": "n. 铝；adJ铝的",
+  "tip": "",
+  "example": "A bicycle frame consists of hollow tubes made from an aluminium alloy. (WPH01-2017-06-Q17)",
+  "translation": "自行车架由铝合全中空管制成。"
+ },
+ {
+  "list": 5,
+  "term": "compression",
+  "meaning": "n. 压力；（波的）密部",
+  "tip": "",
+  "example": "A manufacturer of concrete carried out compression testing of cylindrical samples of concrete using the equipment shown. (WPH11-2019-01-Q17)",
+  "translation": "一个混凝土生产厂家用如图所示的实验装置进行了圆柱形屁疑土样本的压力测试。"
+ },
+ {
+  "list": 5,
+  "term": "deformation",
+  "meaning": "n. 形变",
+  "tip": "",
+  "example": "A material undergoes significant plastic deformatior under compression (WPH01-2018-06-Q3)",
+  "translation": "材料在压力的作用下产生了显著的塑性形变。"
+ },
+ {
+  "list": 5,
+  "term": "density",
+  "meaning": "n. 密度",
+  "tip": "指质量与体积的比值。",
+  "example": "The density of the steel alloy is greater than the density of the aluminium alloy. (WPH01-2017-06-Q17)",
+  "translation": "钢合全的密度大于铝合金的密度。"
+ },
+ {
+  "list": 5,
+  "term": "drag",
+  "meaning": "n. 阻力；拖拽",
+  "tip": "",
+  "example": "Calculate the maximum drag force acting on the ball bearing. (WPH0-2017-10-Q12)",
+  "translation": "计算小钢珠受到的最大阻力。"
+ },
+ {
+  "list": 5,
+  "term": "elastic",
+  "meaning": "adj. 弹性的",
+  "tip": "",
+  "example": "A student investigated elastic collisions using an air track as shown. (WPH04-2019-06-Q14)",
+  "translation": "一名学生使用如图所示的空气轨道研究弹性碰撞。"
+ },
+ {
+  "list": 5,
+  "term": "extension",
+  "meaning": "n. 伸长量",
+  "tip": "",
+  "example": "The student calculated the extension of the copper wire for each applied load (WPH 11-2019-06-Q16)",
+  "translation": "学生计算出了每一个负载下铜线的伸长量。"
+ },
+ {
+  "list": 5,
+  "term": "float",
+  "meaning": "V. 漂浮",
+  "tip": "",
+  "example": "A student searched on the internet to find the reason why old eggs float. (WPH11-2019-01-Q14)",
+  "translation": "一名学生在互联网上搜索不新鲜的鸡蛋漂净的原因。"
+ },
+ {
+  "list": 5,
+  "term": "laminar flow",
+  "meaning": "层流",
+  "tip": "在层，无中，同一位置流体的流动速率和方向都保持不变。",
+  "example": "The flow of a fluid through a pipe is laminar flow. (WPH01-2018-01-Q5)",
+  "translation": "流体在管道中的流动是层流。"
+ },
+ {
+  "list": 5,
+  "term": "plastic",
+  "meaning": "adj. 塑性的；塑料的",
+  "tip": "材料产生塑性形变后，即使外力移除，这些形变也不会消失。",
+  "example": "A material unde「goes significant plastic deformation under compression. (WPH05-2017-06-Q16)",
+  "translation": "材料在压力的作用下产生了显著的塑性形变。"
+ },
+ {
+  "list": 5,
+  "term": "stiffness",
+  "meaning": "n. 劲度系数，硬度",
+  "tip": "衡量物体抵抗力而不产生形变的能力。",
+  "example": "A student investigated the extension of a spring to determine its stiffness. (WPH13-2019-06-Q2)",
+  "translation": "一名学生通过探究弹簧的伸长量未判断它的劲度系数。"
+ },
+ {
+  "list": 5,
+  "term": "strain",
+  "meaning": "n. 应变",
+  "tip": "指物体伸长量和原长的比值。 24",
+  "example": "The area under a stress-strain graph gives the energy absorbed per unit volume of the sample. (WPH11-2019-01-Q17)",
+  "translation": "应力—应变图中的面积代表着样本单位体积能够吸收的能量， stress /stres/"
+ },
+ {
+  "list": 5,
+  "term": "stress",
+  "meaning": "n. 应力",
+  "tip": "指物体在单位面积上的受力。",
+  "example": "Use data from the table to sketch the stress-strain graph for the aluminium alloy. (WPH01-2018-01-Q17)",
+  "translation": "利用表格中的数据画出该铝合全的应力一应变图。"
+ },
+ {
+  "list": 5,
+  "term": "stretched",
+  "meaning": "adJ拉伸的，伸长的",
+  "tip": "",
+  "example": "In a piano, a note is produced by striking a stretched wire with a hammer (WPH02-2017-01-Q2)",
+  "translation": "钢琴中的音符通过使用小锤敲击被拉伸的弦产生 tensile t'tensa,11"
+ },
+ {
+  "list": 5,
+  "term": "tensile",
+  "meaning": "adj. 拉力的；伸长的",
+  "tip": "",
+  "example": "A copper rod was placed under tensile stress and the tensile strain in the rod was measured. (WPH 11-2021-06-Q9)",
+  "translation": "将一根铜棒置于扛应力的作用下，并测量铜棒产生的扛应变。"
+ },
+ {
+  "list": 5,
+  "term": "terminal velocity",
+  "meaning": "终末速度",
+  "tip": "指物体在流体中运动时合外力为零，运动状态不再变化时的速度。",
+  "example": "A student determines the terminal velocity of a ball bearing as it falls through oil. (WPH11-2021-01-Q7)",
+  "translation": "一名学生测量了小球在油中下落的终末速度。"
+ },
+ {
+  "list": 5,
+  "term": "turbulent flow",
+  "meaning": "湍流",
+  "tip": "在湍流中， 同一位置的流体流动速率或方向有可能发生突然的变化。",
+  "example": "The speed of the blood in the body is greatest on leaving the heart and at this point turbulent flow can occur. (WPH01-2018-06-Q18)",
+  "translation": "血液在离开心脏的时候流速最快，这个时候可能会发生湍流。"
+ },
+ {
+  "list": 5,
+  "term": "upthrust",
+  "meaning": "n. 浮力",
+  "tip": "",
+  "example": "The upthrust on the raindrop can be considered to be negligible. (WPH 11-2019-06-018)",
+  "translation": "而滴受到的孚力可以忽略不计。"
+ },
+ {
+  "list": 5,
+  "term": "viscosity",
+  "meaning": "n. 粘性",
+  "tip": "",
+  "example": "To determine the viscosity of a liquid, a sphere is timed as it drops through a column of the liquid. (WPH03-2017-06-Q3)",
+  "translation": "力了测量特定流体的粘性，需要记录一个小球从该流体的流体枉中下落的时间。"
+ },
+ {
+  "list": 5,
+  "term": "Young modulus",
+  "meaning": "杨氏模量",
+  "tip": "指应力和应变的比值，是衡量材料抵抗力而不产生形变的能力。",
+  "example": "A student carried out an experiment to determine the Young modulus of copper (WPH11-2019-06-Q16)",
+  "translation": "一名学生进行了一个实验来测量铜的杨氏模量。 26 一 、学而时习 ，闺d 请将下列单词和对应的 “点拨 “ 连线。 1. density 2. laminar flow 3. strain 4. stress 5. terminal velocity 6. Young modulus 屯 0指物体伸长量和原长的比值。 0指物体在流体中运动时合外力为零，运动状态 不再变化时的速度。 0指应力和应变的比值，是衡罢材料抵抗力而不 产生形变的能力。 0指质量与体积的比值。 0指物体单位面积上的受力。 0在层流中，同一位置流体的流动速率和方向都 ｀ 保持不变。 胫眉房寻利氪瑁请将下列句子翻译成中文。"
+ },
+ {
+  "list": 6,
+  "term": "amplitude",
+  "meaning": "n. 振幅",
+  "tip": "指平衡位置到波峰或者波谷的距离。",
+  "example": "In a damped oscillation, a force acts to change the amplitude of oscillation (WPH05-2017-06-Q5)",
+  "translation": "在阻尼振动中，一个力的作用改变了振动的振幅。"
+ },
+ {
+  "list": 6,
+  "term": "antinode",
+  "meaning": "n. 波腹",
+  "tip": "指驻皮上振幅最大的点。",
+  "example": "There is an antinode at each end of the pipe. (WPH02-2018-1 O-Q11)",
+  "translation": "在管子的两端各有一个皮腹。"
+ },
+ {
+  "list": 6,
+  "term": "constructive interference",
+  "meaning": "相长干涉",
+  "tip": "指同相位的波相遇时发生叠加而导致振幅增加的现象。",
+  "example": "Which of the following situations would cause constructive interference? (WPH12-2020-01-Q1)",
+  "translation": "以下哪种场景中会产生相长干步？"
+ },
+ {
+  "list": 6,
+  "term": "destructive interference",
+  "meaning": "相消干涉",
+  "tip": "指反相位的波相遇时发生抵消而导致振幅减小的现象。",
+  "example": "When destructive interference occurs, the phase difference between two waves is 180 degrees",
+  "translation": "发生相消于，步时，两束皮之间的相位差为180 度。"
+ },
+ {
+  "list": 6,
+  "term": "diffraction",
+  "meaning": "n. 衍射 碑· 指波在穿过缝隙或障碍物边缘时发生的扩散现象。",
+  "tip": "",
+  "example": "When laser light is shone through a diffraction grating a series of maxima is formed on a screen. (WPH12-2019-10-Q10)",
+  "translation": "当光穿越衍射光栅之后，一系列的亮条纹会在屏幕上显示出来。"
+ },
+ {
+  "list": 6,
+  "term": "echo",
+  "meaning": "n. 回音，回声",
+  "tip": "",
+  "example": "Pulse-echo techniques can use ultrasound. (WPH02-2017-10-Q8)",
+  "translation": "可以在脉冲回波技术中使用超声波。"
+ },
+ {
+  "list": 6,
+  "term": "frequency",
+  "meaning": "n. 频率",
+  "tip": "指单位时间内完成周期性交化的次数。",
+  "example": "The loudspeakers were then connected to separate sources, which were both set to approximately the same frequency. (WPH02-2019-06-Q14)",
+  "translation": "然后将扬声器连接到两个信号源，把这两个信号源设置成大约相同的频率。"
+ },
+ {
+  "list": 6,
+  "term": "incidence",
+  "meaning": "n. 入射",
+  "tip": "",
+  "example": "The angle of incidence and the angle of refraction of the light ray as it passes into the drink are measured. (WPH02-2018-01-Q17)",
+  "translation": "测量光线穿过饮料时的入射角和折射角。"
+ },
+ {
+  "list": 6,
+  "term": "infrared",
+  "meaning": "adj. 红外线的",
+  "tip": "",
+  "example": "Lidar speed guns use infrared radiation instead of microwaves to measure the speed of a car. (WPH02-2017-01-Q18)",
+  "translation": "激光雷达测速枪使用红外辐射代替微波未测量汽车的速度。"
+ },
+ {
+  "list": 6,
+  "term": "intensity",
+  "meaning": "n. 强度",
+  "tip": "指波在单位面积上的功率。",
+  "example": "The intensity of light incident on the solar cell remained constant. (WPH13-2020-06-Q3)",
+  "translation": "照射在太阳能电池上的光的强度是定值。"
+ },
+ {
+  "list": 6,
+  "term": "interference",
+  "meaning": "n. 干涉",
+  "tip": "指两束或更多束光相遇时发生叠加或者抵消的现象。",
+  "example": "The interference of microwaves can be investigated in the laboratory using a microwave transmitter and receiver. (WPH02-2017-1O-Q16)",
+  "translation": "可以在实验室中使用微波发送器和接收器未研究微波的干涉。"
+ },
+ {
+  "list": 6,
+  "term": "longitudinal wave",
+  "meaning": "纵波",
+  "tip": "指振动方向与传播方向平行的波。",
+  "example": "A longitudinal wave consists of a series of compressions and rarefactions. (WPH02-2017-10-Q14)",
+  "translation": "纵，皮由一系列的密部和疏部构成。"
+ },
+ {
+  "list": 6,
+  "term": "node",
+  "meaning": "n. 波节；节点",
+  "tip": "指驻波上不发生振动的点。",
+  "example": "Describe the motion of the air at a node and at an antinode. (WPH02-2019-01-Q15)",
+  "translation": "描述空气在，皮节和波腹处的运动。"
+ },
+ {
+  "list": 6,
+  "term": "optical",
+  "meaning": "adj. 光学的",
+  "tip": "",
+  "example": "Hot glass can be drawn into thin strands to be used in optical fibres. (WPH01-2017-01-Q14)",
+  "translation": "热玻璃可以被拉伸成细线作为光纤使用。"
+ },
+ {
+  "list": 6,
+  "term": "oscillation",
+  "meaning": "n. 振动",
+  "tip": "",
+  "example": "A string is stretched between two fixed points and set into oscillation. (WPH12-2019-06-Q6)",
+  "translation": "绳子在两个固定点之间被拉紧并进行振动。"
+ },
+ {
+  "list": 6,
+  "term": "polarisation",
+  "meaning": "n. 偏振",
+  "tip": "指横波的振动只发生在特定方向上的现象。",
+  "example": "Polarisation can be used to identify when some materials are under stress. (WPH 12-2021-06-016)",
+  "translation": "偏振现象可以被用来确定材料何时受到应力。"
+ },
+ {
+  "list": 6,
+  "term": "polaroid",
+  "meaning": "n. 偏振片",
+  "tip": "",
+  "example": "A student places two pola「oid filters together, he notices that when he rotates one filter relative to the other, the intensity of transmitted light changes. (WPH06-2018-06-Q4)",
+  "translation": "一名学生将两个偏振片放在一起，他，主意到当他使一个偏振片相对于另外一个偏振片旋转时， 透射光的强度发生了文化。"
+ },
+ {
+  "list": 6,
+  "term": "propagation",
+  "meaning": "n. 传播",
+  "tip": "",
+  "example": "The direction of oscillation is perpendicular to the direction of propagation in a transverse wave",
+  "translation": "对于横波未讲，振动方向和传播方向垂直。"
+ },
+ {
+  "list": 6,
+  "term": "pulse",
+  "meaning": "n. 脉冲",
+  "tip": "指一段不连续的波。",
+  "example": "The distance between an approaching aircraft and an airport can be determined using the pulse-echo technique with radio waves. (WPH02-2018-10-Q2)",
+  "translation": "无线电波的脉冲回波技术可以用来确定飞机与机场之间的距离。"
+ },
+ {
+  "list": 6,
+  "term": "radar",
+  "meaning": "n. 雷达",
+  "tip": "",
+  "example": "Radar speed guns use the Doppler effect to determine the speed of cars travelling towards or away from the radar speed gun. (WPH02-2017-01-Q18)",
+  "translation": "雷达测速枪使用多普勒效应来确定汽车驶向或远离雷达测速枪的速度。"
+ },
+ {
+  "list": 6,
+  "term": "rarefaction",
+  "meaning": "n. 疏部",
+  "tip": "指纵波当中质点分布最稀疏的区域。",
+  "example": "A longitudinal wave consists of a series of compressions and rarefactions. (WPH02-2017-10-014)",
+  "translation": "纵波由一系列的密部和疏部构成。"
+ },
+ {
+  "list": 6,
+  "term": "reflection",
+  "meaning": "n. 反射",
+  "tip": "",
+  "example": "Light travels along the glass fibres by total internal reflection. (WPH12-2019-06-Q18)",
+  "translation": "光通过全反射沿着玻璃纤维传播。"
+ },
+ {
+  "list": 6,
+  "term": "refraction",
+  "meaning": "n. 折射",
+  "tip": "指光从一种介质进入另一种介质时传播方向发生改变的现象。",
+  "example": "The angle of incidence and the angle of refraction of the light ray as it passes into the drink are measured. (WPH02-2018-01-Q17)",
+  "translation": "测量光线穿过饮料时的入射角和折射角。"
+ },
+ {
+  "list": 6,
+  "term": "slit",
+  "meaning": "n. 缝隙",
+  "tip": "",
+  "example": "Microwaves from the transmitter pass through two slits. (WPH02-2017-10-016)",
+  "translation": "微波从发射器中产生后穿过两个缝肿。"
+ },
+ {
+  "list": 6,
+  "term": "spectrum",
+  "meaning": "n. 光谱",
+  "tip": "指光经过色散后按照波长或频率进行排列形成的图像。",
+  "example": "The light observed from the galaxy includes an atomic line spectrum for hydrogen. (WPH02-2019-06-Q15)",
+  "translation": "人们观测到来自该星系的光包含有氢原子的原子允谱。"
+ },
+ {
+  "list": 6,
+  "term": "transparent",
+  "meaning": "ad」透明的",
+  "tip": "",
+  "example": "Polarising f仆ters may be used to investigate stress patterns in transparent materials (WPH02-2017-01-Q13)",
+  "translation": "偏振滤波片也许能用来探究透明材料中的应力分布。"
+ },
+ {
+  "list": 6,
+  "term": "transverse wave",
+  "meaning": "横波",
+  "tip": "指振动方向与传播方向垂直的波。",
+  "example": "Waves may be longitudinal or transverse. (WPH12-2020-01-Q8)",
+  "translation": "波可以是横，皮也可以是纵波。"
+ },
+ {
+  "list": 6,
+  "term": "ultrasound",
+  "meaning": "n. 超声波",
+  "tip": "指频率高于人耳可听见频率上限的声波。",
+  "example": "Ultrasound is regularly used to produce images of babies in the womb. (WPH02-2019-01-Q17)",
+  "translation": "超声皮经常用来给子宫内的婴儿成像。"
+ },
+ {
+  "list": 6,
+  "term": "ultraviolet",
+  "meaning": "adj. 紫外线的",
+  "tip": "",
+  "example": "Ultraviolet light is incident on a metal surface and photoelectrons are released. (WPH12-2019-10-Q4)",
+  "translation": "当紫外线光照射到一个全属板表面的时候，光电子被释放了出来。"
+ },
+ {
+  "list": 6,
+  "term": "vibration",
+  "meaning": "n. 振动",
+  "tip": "",
+  "example": "A vibration generator causes the string to oscillate so that a stationary wave is produced. (WPH12-2020-01-Q11)",
+  "translation": "一个振动发生器导致绳子振动，从而产生驻皮。"
+ },
+ {
+  "list": 6,
+  "term": "wavelength",
+  "meaning": "n. 波长",
+  "tip": "指波在一个振动周期内传播的距离。",
+  "example": "Which of the following quantities, if altered, would change the wavelength of the vibration of the string? (WPH05-2017-1 O-Q6)",
+  "translation": "下面哪一个物理量，如果发生变化，会改变绳子上的振动，皮长？ 33 穸学而时习 ．响． 一 请将下列单词和对应的 “点拨 ＇＇连线。 1. amplitude 2. antinode 3. constructive interference 4. intensity 5. rarefaction 6. transverse wave 胫匿房翻黔瑁清将下列句子翻译成中文。 0指驻波上振幅最大的点。 0指波在单位面积上的功率。 0指平衡位置到波峰或者波谷的距离。 0指振动方向与传播方向垂直的波。 0指纵波当中质点分布最稀疏的区域。 0指同相位的波相遇时发生叠加而导致振幅增加 的现象。"
+ },
+ {
+  "list": 7,
+  "term": "alternating current",
+  "meaning": "交流电",
+  "tip": "指电流方向随时间进行周期性变化的电流。",
+  "example": "There is an alternating current in coil L. (WPH04-2018-10-Q2)",
+  "translation": "线圈L 当中有交流电。"
+ },
+ {
+  "list": 7,
+  "term": "ammeter",
+  "meaning": "n. 电流表，安培计",
+  "tip": "",
+  "example": "The ammeter displays a current of 0.50 A. (WPH12-2019-06-Q15)",
+  "translation": "电流表显示电流值为0.50A。"
+ },
+ {
+  "list": 7,
+  "term": "battery",
+  "meaning": "n. 电池",
+  "tip": "",
+  "example": "The battery in the watch is charged by placing the watch on top of the charger. (WPH04-2017-01-Q13)",
+  "translation": "通过把手表放在充电器上给手表中的电池充电。"
+ },
+ {
+  "list": 7,
+  "term": "cell",
+  "meaning": "n. 电池",
+  "tip": "",
+  "example": "An uncharged capacitor, a resistor, a switch and a cell are connected in series. (WPH 14-2021-01-Q5)",
+  "translation": "把一个未充电的电容、一个电阻、一个开关和一个电池串联起未。"
+ },
+ {
+  "list": 7,
+  "term": "circuit",
+  "meaning": "n. 电路",
+  "tip": "",
+  "example": "She sets up a circuit to obtain a graph of current against potential difference for the set of lights. (WPH02-2017-01-Q16)",
+  "translation": "她设置了一个电路来荻得这些灯泡的电流和电压之间的图表。"
+ },
+ {
+  "list": 7,
+  "term": "conductor",
+  "meaning": "n. 导体",
+  "tip": "",
+  "example": "A plasma is an ionised gas which is an electrical conductor. (WPH14-2021-01-Q16)",
+  "translation": "等离子体是离子化的气体，是一种导体。"
+ },
+ {
+  "list": 7,
+  "term": "connected in parallel",
+  "meaning": "并联",
+  "tip": "",
+  "example": "To start the engine a starter motor is briefly connected in parallel across the battery. (WPH02-2017-1O-Q18)",
+  "translation": "为了让发动机启动，把一个启动电机暂时并联到电池上。"
+ },
+ {
+  "list": 7,
+  "term": "connected in series",
+  "meaning": "串联",
+  "tip": "",
+  "example": "A diode is connected in series with a resistor of resistance R and a battery of neglig心e internal resistance. (WPH02-2018-01-Q7)",
+  "translation": "把一个二极管和一个阻值为R的电阻、一个内阻忽略不计的电虎串联起来。"
+ },
+ {
+  "list": 7,
+  "term": "current",
+  "meaning": "n. 电流",
+  "tip": "指单位时间内通过的电荷量。",
+  "example": "Explain why the shape of this graph also represents the variation of current through the filament lamp. (WPH02-2019-06-Q18)",
+  "translation": "解释为什么这张图的形状也表示流过灯丝的电流变化。"
+ },
+ {
+  "list": 7,
+  "term": "diode",
+  "meaning": "n. 二极管",
+  "tip": "指一种只允许电流单向流通的元器件。",
+  "example": "A diode is connected in series with a resistor of resistance R and a battery of negligible internal resistance. (WPH02-2018-01-Q7)",
+  "translation": "把一个二极管和一个阻值为R 的电阻、一个内阻忽略不计的电源串联起来。"
+ },
+ {
+  "list": 7,
+  "term": "drift velocity",
+  "meaning": "漂移速度",
+  "tip": "指电荷载体在导体中运动的平均速度。",
+  "example": "The charge carriers in the wire have a drift velocity v. (WPH02-2017-01-Q10)",
+  "translation": "导线中电荷载体的漂移速度是v。"
+ },
+ {
+  "list": 7,
+  "term": "electricity",
+  "meaning": "n. 电",
+  "tip": "",
+  "example": "A wind turbine is used to generate electricity. (WPH01-2017-01-Q11)",
+  "translation": "风机可以用来发电。"
+ },
+ {
+  "list": 7,
+  "term": "electron",
+  "meaning": "n. 电子",
+  "tip": "一种带有负电的基本粒子。",
+  "example": "Determine the maximum speed of the emitted electrons. (WPH02-2018-01-Q13)",
+  "translation": "计算释放的电一;. 的最大速度。"
+ },
+ {
+  "list": 7,
+  "term": "pole",
+  "meaning": "n. 极",
+  "tip": "",
+  "example": "In the region of the North Pole, the magnetic field is vertically downwards. (WPH04-2019-01-Q13)",
+  "translation": "在北极区域，磁场垂直向下。"
+ },
+ {
+  "list": 7,
+  "term": "potential",
+  "meaning": "n. 电势",
+  "tip": "",
+  "example": "When an LED begins to conduct, the energy transferred by an electron moving through the potential difference across the LED becomes a photon of emitted light. (WPH02-2019-01-Q18)",
+  "translation": "当LED 开始导电时，电子通过LED 上的电势差移动会使得所传递的能量变成光子并被发射。"
+ },
+ {
+  "list": 7,
+  "term": "resistance",
+  "meaning": "n. 电阻值",
+  "tip": "指电压与电流的比值。",
+  "example": "Describe how the values can be used to determine the internal resistance of the battery using a graphical method. (WPH 12-2020-01-Q17)",
+  "translation": "运用图解法，描述如何使用这些数值计算出电池的内阻。"
+ },
+ {
+  "list": 7,
+  "term": "resistivity",
+  "meaning": "n. 电阻率",
+  "tip": "",
+  "example": "A student carried out an experiment to determine the resistivity of a metal in the form of a wire. (WPH12-2019-06-Q11)",
+  "translation": "一名学生做实验来探究导线形状的全属导体的电阻率。"
+ },
+ {
+  "list": 7,
+  "term": "resistor",
+  "meaning": "n. 电阻",
+  "tip": "",
+  "example": "An uncharged capacitor, a resistor, a switch and a cell are connected in series. (WPH 14-2021-01-Q5)",
+  "translation": "把一个未无电的电容、一个电阻、 一个开关和一个电池串联起未。"
+ },
+ {
+  "list": 7,
+  "term": "switch",
+  "meaning": "n. 开关",
+  "tip": "",
+  "example": "A student sets up the circuit with three identical lamps and a switch. (WPH02-2018-1O-Q19)",
+  "translation": "一名学生设计了一个包含三个相同灯泡和一个开关的电路。"
+ },
+ {
+  "list": 7,
+  "term": "thermistor",
+  "meaning": "n. 热敏电阻",
+  "tip": "其电阻值会随着温度的改变而改变。",
+  "example": "The resistance of a thermistor decreases as temperature increases. (WPH02-2017-1O-Q10)",
+  "translation": "热敏电阻的电阻值会随着温度的升高而降低。"
+ },
+ {
+  "list": 7,
+  "term": "variable resistor",
+  "meaning": "变值电阻",
+  "tip": "指电阻值可调的电阻。",
+  "example": "A timer circu仆includes a capacitor and a variable resisto「in series. (WPH04-2017-01-Q16)",
+  "translation": "一个计时电路包括一个串联着的电容和艾值电阻。"
+ },
+ {
+  "list": 7,
+  "term": "voltage",
+  "meaning": "n. 电压",
+  "tip": "指单位电荷上具有的能量。",
+  "example": "Due to the high voltages involved, the cable must maintain a minimum distance from the ground. (WPH11-2020-06-Q19)",
+  "translation": "由于电压非常高，电线必须保持高于地面一个最小距离。"
+ },
+ {
+  "list": 7,
+  "term": "voltmeter",
+  "meaning": "n. 电压表，伏特计",
+  "tip": "",
+  "example": "A voltmeter inside the coulombmeter measures the potential difference across the capacitor. (WPH04-2017-06-Q 14)",
+  "translation": "电荷表内部的电压表测量了电容器两端的电势差。 39 一 、学而时习 畴硐d 请将下列单词和对应的 “点拨 “ 连线。 1. alternating current 0指—种只允许电流单向导通的元器件。 0指电压与电流的比值。 2. diode 3. drift velocity 0指单位电荷上具有的能量。 4. res istance 0其阻值会随着温度的改变而改变。 5. therm istor 0指电荷载体在导体中运动的平均速度。 6. voltage 0指电流方向随时间进行周期性变化的电流。 团 届睬黜言瑁请将下列句子翻译成中文。"
+ },
+ {
+  "list": 8,
+  "term": "angular",
+  "meaning": "adj. 角度的",
+  "tip": "",
+  "example": "Calculate the angular velocity of the wire. (WPH14-2021-06-Q11)",
+  "translation": "计算这根线的角速度。"
+ },
+ {
+  "list": 8,
+  "term": "centripetal",
+  "meaning": "adj. 向心的",
+  "tip": "",
+  "example": "Calculate the centripetal force acting on the shirt button. (WPH04-2017-06-Q11)",
+  "translation": "计算衬衫纽扣受到的向心力。"
+ },
+ {
+  "list": 8,
+  "term": "circular",
+  "meaning": "adj. 圆周的",
+  "tip": "",
+  "example": "A beam of electrons is made to travel in a circular path by applying a magnetic field across the path of the beam. (WPH04-2017-06-Q2)",
+  "translation": "通过在电子束的路径上施加一个磁场，使该电子束进行圆周运动。"
+ },
+ {
+  "list": 8,
+  "term": "damped oscillation",
+  "meaning": "阻尼振动",
+  "tip": "由于抹动系统受到阻力导致能量损耗，振幅逐渐衰减的振动。",
+  "example": "In a damped oscillation, a force acts to change the amplitude of oscillation (WPH05-2017-06-Q5)",
+  "translation": "在阻尼振动中，一个力的作用改变了振动的振幅。"
+ },
+ {
+  "list": 8,
+  "term": "harmonic",
+  "meaning": "adj. 和谐的；n. 谐波",
+  "tip": "",
+  "example": "A signal of frequency 120 Hz is supplied to the loudspeaker and the cone moves with simple harmonic motion. (WPH05-2017-10-Q19)",
+  "translation": "频率为120 Hz 的信号被提供给扬声器，让音盆进行简谐运动。"
+ },
+ {
+  "list": 8,
+  "term": "pendulum",
+  "meaning": "n. 钟摆，摆锤",
+  "tip": "",
+  "example": "A student is asked to determine a value for g using a simple pendulum. (WPH06-2018-01-Q2)",
+  "translation": "一名学生被要求使用一个简单摆锤确定g的值3 resonance f'reZ;}ll;}llS/ . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . , . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .. . . . . . . . . . . . . . . . . . . . ,"
+ },
+ {
+  "list": 8,
+  "term": "resonance",
+  "meaning": "n. 共振",
+  "tip": "指驱动频率与系统固有频率接近时，系统振幅增加的现象。",
+  "example": "Forcing a system into oscillation may result in resonance. (WPH 15-2020-06-010)",
+  "translation": "强迫一个系统进行振动有可能导致共振。"
+ },
+ {
+  "list": 8,
+  "term": "revolution",
+  "meaning": "n. 圈，旋转",
+  "tip": "",
+  "example": "During the spin cycle the drum rotates at 1400 revolutions per minute to separate the water from the wet clothes. (WPH04-2017-06-Q11)",
+  "translation": "在甩干过程中扆筒每分钟旋转1400 圈将水从湿衣服中分离。"
+ },
+ {
+  "list": 8,
+  "term": "spin",
+  "meaning": "n. Iv.旋转",
+  "tip": "",
+  "example": "During the spin cycle the drum rotates at 1400 revolutions per minute to separate the water from the wet clothes. (WPH04-2017-06-Q11)",
+  "translation": "在甩干过程中滚筒每分钟旋转1400 圈将水从湿衣服中分离。"
+ },
+ {
+  "list": 8,
+  "term": "boiling point",
+  "meaning": "沸点",
+  "tip": "",
+  "example": "The wate「used to make the coffee is heated to its boiling point. (WPHOS-2019-1O-Q12)",
+  "translation": "用来制作咖啡的水被加热到它的弗点。"
+ },
+ {
+  "list": 8,
+  "term": "specific heat capacity",
+  "meaning": "比热容",
+  "tip": "指单位质量的物质升高或下降单位温度所吸收或放出的热量。",
+  "example": "The spec巾c heat capacity of the basketball can be taken to be 1170 Jkg飞 (WPH05-2017-06-Q15)",
+  "translation": "篮球的比热容可以被认为是1170 Jkg·1伈。"
+ },
+ {
+  "list": 8,
+  "term": "thermometer",
+  "meaning": "n. 温度计",
+  "tip": "",
+  "example": "The temperature of the water was measured using a thermometer with a resolution of 1'C .(WPH13-2021-01-Q5)",
+  "translation": "用一个分辨率为1'C的温度计测量水的温度。"
+ },
+ {
+  "list": 8,
+  "term": "anode",
+  "meaning": "n. 阳极",
+  "tip": "指电势更高的电极。",
+  "example": "The potential difference between the hot metal filament and the anode is 2.1 kV. (WPH04-2017-01-Q17)",
+  "translation": "热全属灯丝和阳极之间的电势差是2.1 kV。"
+ },
+ {
+  "list": 8,
+  "term": "capacitance",
+  "meaning": "n. 电容值",
+  "tip": "指电容上电荷与电压的比值。",
+  "example": "A technician checked the capacitance C of a capacitor. (WPH06-2017-10-04)",
+  "translation": "一位技术人员桧测了电容器C的电容值。"
+ },
+ {
+  "list": 8,
+  "term": "capacitor",
+  "meaning": "n. 电容器",
+  "tip": "电路中的一种元器件，通过将电荷分离来储存能量。",
+  "example": "A technician checked the capacitance C of a capacitO[ (WPH06-2017-10-Q4)",
+  "translation": "一位技术人员桧测了电容器C的电容值。"
+ },
+ {
+  "list": 8,
+  "term": "cathode",
+  "meaning": "n. 阴极",
+  "tip": "指电势更低的电极。",
+  "example": "The diagram shows a simplified representation of a cathode ray tube in an oscilloscope (WPH04-2018-10-016)",
+  "translation": "图中展示的是示波器中一个简化的阴极射线管。"
+ },
+ {
+  "list": 8,
+  "term": "coil",
+  "meaning": "n. 线圈",
+  "tip": "",
+  "example": "The loudspeaker contains a coil connected to a cone that is free to move. (WPH04-2018-06-Q 16)",
+  "translation": "扬声器中包括一个连接到可以自由移动的音盆的线圈。"
+ },
+ {
+  "list": 8,
+  "term": "electromagnetic",
+  "meaning": "adj. 电磁的",
+  "tip": "",
+  "example": "The photoelectric effect occurs when electromagnetic radiation of a suitable frequency is incident on a metal plate. (WPH02-2018-01-Q13)",
+  "translation": "当合适频率的电砬辐射入射到金属板上时，光电效应就会发生。"
+ },
+ {
+  "list": 8,
+  "term": "electrostatic",
+  "meaning": "adj. 静电的",
+  "tip": "",
+  "example": "Determine the magnitude of the electrostatic force between the charges. (WPH04-2018-10-Q12)",
+  "translation": "计算两个电荷之间静电力的大小。"
+ },
+ {
+  "list": 8,
+  "term": "field",
+  "meaning": "n. 场",
+  "tip": "",
+  "example": "Assume the magnetic field is uniform along the length of the aluminium sheet between the magnets. (WPH04-2017-06-Q18)",
+  "translation": "假设磁铁之间沿着铝板的磁场是匀强磁场。"
+ },
+ {
+  "list": 8,
+  "term": "flux",
+  "meaning": "n. 通量",
+  "tip": "",
+  "example": "Which of the following could be a correct unit for magnetic flux density? (WPH04-2017-01-Q2)",
+  "translation": "以下哪一个选项可能是磁通量密度的正确单位？"
+ },
+ {
+  "list": 8,
+  "term": "induced e.m.f.",
+  "meaning": "感应电动势",
+  "tip": "根据法拉第定理，感应电动势由变化的磁通量导致。",
+  "example": "Induced e.m.f. is proportional to the rate of change of magnetic flux",
+  "translation": "感应电动势与磁通量的变化率成正比。"
+ },
+ {
+  "list": 8,
+  "term": "insulate",
+  "meaning": "V.使绝缘；使隔离",
+  "tip": "",
+  "example": "In the Van de Graaff generator, charge is transferred to a hollow metal dome which is insulated from the ground. (WPH04-2018-01-Q17)",
+  "translation": "在范德格拉夫起电机中，电荷被转移到与地面绝缘的空心全属圆顶中。"
+ },
+ {
+  "list": 8,
+  "term": "magnet",
+  "meaning": "n. 磁铁",
+  "tip": "",
+  "example": "When magnet A is moved to a position just above magnet B there is an attractive force between the two magnets and the readings on the two balances change. (WPH01-2017-06-Q13)",
+  "translation": "当砬铁A移动到芦铁B的正上方时，由于磁铁1司的相互吸引力，两个秤的读数会变化。"
+ },
+ {
+  "list": 8,
+  "term": "magnetic",
+  "meaning": "adj. 磁的，磁场的",
+  "tip": "",
+  "example": "The Aurora Borealis (northern lights) and Aurora Australis (southern lights) occur when charged particles emitted by the Sun are deflected by the Earth's magnetic field. (WPH02-2018-01-Q18)",
+  "translation": "当太阳发射的带电粒子被地球廷场偏转时会产生北极光和南极光现象。"
+ },
+ {
+  "list": 8,
+  "term": "magnetic flux linkage",
+  "meaning": "磁链",
+  "tip": "",
+  "example": "When the current in the central coil reaches its maximum, the magnetic flux linkage with the plasma loop is 16.9 Wb. (WPH14-2021-01-Q16)",
+  "translation": "当中心线圈中的电流到达最大值时，等离子体环中的砰链是16.9 Wb。"
+ },
+ {
+  "list": 8,
+  "term": "motor",
+  "meaning": "n. 发动机，电机",
+  "tip": "",
+  "example": "The car uses stored chemical energy by combining the hydrogen and oxygen in a fuel cell to drive a motor. (WPH02-2017-01-Q12)",
+  "translation": "这辆汽车通过燃料电池中氢和氧结合时储存的化学能驱动发动机。"
+ },
+ {
+  "list": 8,
+  "term": "permittivity",
+  "meaning": "n. 介电常数",
+  "tip": "",
+  "example": "Perm仆tivity of free space is symbolized £。",
+  "translation": "真空介电常数符号是c。"
+ },
+ {
+  "list": 8,
+  "term": "thermionic emission",
+  "meaning": "热电子发射",
+  "tip": "指全属被加热之后会有电子从其表面发射出未的现象。",
+  "example": "The electron was initially released from a metal by thermionic emission and then accelerated through a potential difference before entering the region of the electric field",
+  "translation": "电子最初是通过执电子发射从全属中释放出来的，然后在进入电场区域之前通过电势差加速。 46 血咱1』 1.anode 2. capacitance 3. capacitor 心学而时习 请将下列单词和对应的“点拨“ 连线。 0指电容上电荷与电压的比值。 0指电势更高的电极。 0指驱动频率与系统固有频率接近时，系统振幅 增加的现象。 4. damped oscillation 0电路中的一种元器件，通过将电荷分离来储存 5. resonance 6. thermionic emission 胫飞翻钏汛瑁谓将下列句子翻译成中文。 上＄匕＝三l 月匕豆豆。 0指金属被加热之后会有电子从其表面发射出来 的现象。 0由千振动系统受到阻力导致能量损耗，振幅逐 渐衰减的振动。"
+ },
+ {
+  "list": 9,
+  "term": "annihilate",
+  "meaning": "v. 湮灭",
+  "tip": "正反物质相遇时发生的反应。",
+  "example": "Calculate the energy released when an atom of helium annihilates an atom of ant卜 helium. (WPH04-2019-01-Q12)",
+  "translation": "计算氦原子和反氦原子发生湮灭反应时释放的能量。"
+ },
+ {
+  "list": 9,
+  "term": "antimatter",
+  "meaning": "n. 反物质",
+  "tip": "与对应的正常物质相比，其拥有相同的质量和带电量，但是带电种类相反。",
+  "example": "Scientists studying antimatter recently observed the creation of an anti-helium 4 nucleus. (WPH04-2017-10-Q12)",
+  "translation": "研究反物质的科学家最近观察到了反氦4 原子核的生成。"
+ },
+ {
+  "list": 9,
+  "term": "baryon",
+  "meaning": "n. 重子",
+  "tip": "一种由三个夸克构成的粒子。",
+  "example": "Baryons and mesons are types of pa巾cles that consist of quarks. (WPH04-2018-01-Q6)",
+  "translation": "重子和介子是由夸克构成的粒子。"
+ },
+ {
+  "list": 9,
+  "term": "binding energy",
+  "meaning": "结合能",
+  "tip": "指核子在结合成原子核的过程中释放的能量。",
+  "example": "The binding energy per nucleon varies over the range of known nuclei. (WPH05-2017-10-015)",
+  "translation": "不同的原子核，每个核子的结合能不同。"
+ },
+ {
+  "list": 9,
+  "term": "cyclotron",
+  "meaning": "n. 回旋加速器",
+  "tip": "",
+  "example": "Cyclotrons can be used in hospitals and are used to produce a beam of protons. (WPH04-2019-10-014)",
+  "translation": "回旋加速器可以医院中使用，用来产生质子束。"
+ },
+ {
+  "list": 9,
+  "term": "decay",
+  "meaning": "n. 衰变",
+  "tip": "指放射性元素射出粒子的过程。",
+  "example": "Radioactive decay is a random process. (WPH05-2017-06-Q3)",
+  "translation": "放射性衰变是一个随机过程。"
+ },
+ {
+  "list": 9,
+  "term": "duality",
+  "meaning": "n. 二象性",
+  "tip": "",
+  "example": "He writes a statement about wave-particle duality. (WPH12-2019-10-Q12)",
+  "translation": "他写了一个关于波粒二象性的说明。"
+ },
+ {
+  "list": 9,
+  "term": "fission",
+  "meaning": "n. 裂变",
+  "tip": "指一个重核分裂成两个或多个轻核的过程。",
+  "example": "State two advantages of obtaining nuclear power on Earth f「om fusion rather than fission. (WPH05-2017-01-Q15)",
+  "translation": "说出在地球上使用聚变反应产生核能相较于使用裂艾反应产生核能的两个优势。"
+ },
+ {
+  "list": 9,
+  "term": "foil",
+  "meaning": "n. 箔，薄片",
+  "tip": "",
+  "example": "In the early 20th century experiments were carried out to measure the scattering of alpha particles after striking thin gold fa止(WPH04-2017-01-Q5)",
+  "translation": "在20 世纪初，人们进行了测量alpha 杠子轰击全馅后的散射角度的实验。"
+ },
+ {
+  "list": 9,
+  "term": "fusion",
+  "meaning": "n. 聚变",
+  "tip": "指两个或多个轻核聚合成一个重核的过程。",
+  "example": "Nuclear fusion requires extreme conditions for the hydrogen fuel. (WPH05-2017-06-Q8)",
+  "translation": "氢燃料的核聚变反应需要非常极端的条件。"
+ },
+ {
+  "list": 9,
+  "term": "hadron",
+  "meaning": "n. 强子",
+  "tip": "指一类能够受到强相互作用的拉子。",
+  "example": "The Large Hadron Collider (LHC) was built to further our understanding of the standard model of matter. (WPH04-2019-10-Q 17)",
+  "translation": "建造大型强子对撞机旨在增加我们对于物质基本模型的理解。"
+ },
+ {
+  "list": 9,
+  "term": "interaction",
+  "meaning": "n. 互相作用",
+  "tip": "",
+  "example": "Accelerators are used to collide high energy particles so that their interactions can be studied. (WPH04-2017-06-Q5)",
+  "translation": "加速器用于使高能量杠子碰撞，以便研究它们的相互作用。"
+ },
+ {
+  "list": 9,
+  "term": "ionisation",
+  "meaning": "n. 电离，离子化",
+  "tip": "指中性杠子通过某种方式变成带电粒子的过程。",
+  "example": "Bohr derived an expression for the ionisation energy E. (WPH 12-2020-06-Q15)",
+  "translation": "波尔(Bohr) 推导出了电离能E 的表达式。"
+ },
+ {
+  "list": 9,
+  "term": "ionised",
+  "meaning": "adj. 离子化的",
+  "tip": "",
+  "example": "A plasma is an ionised gas which is an electrical conductor. (WPH14-2021-01-Q16)",
+  "translation": "等离子体是离子化的气体，是一种导体。"
+ },
+ {
+  "list": 9,
+  "term": "isotope",
+  "meaning": "n. 同位素",
+  "tip": "指质子数相同但是中子数不同的核素。",
+  "example": "In 1939, Lise Meitner discovered that the uranium isotope U-235 undergoes fiss10门 when struck by a slow neutron. (WPH05-2017-01-Q15)",
+  "translation": "1939 年，莉泽·迈特纳(Lise Meitner) 发现铀同位素铀－235 被慢速中子撞击时发生了裂变。"
+ },
+ {
+  "list": 9,
+  "term": "lepton",
+  "meaning": "n. 轻子",
+  "tip": "一类不受到弱相互作用影响的基本杠子。",
+  "example": "In fact, nearly all of the matter in that sculpture is made up of the two first generation quarks, in combinations called baryons, and one type of lepton. (WPH04-2019-06-Q12)",
+  "translation": "实际上，该雕塑中几乎所有的物质都是由两个第一代夸克（通过形成重子）和一种轻子构成的。"
+ },
+ {
+  "list": 9,
+  "term": "meson",
+  "meaning": "n. 介子",
+  "tip": "由一个正夸克和一个反夸克构成的粒子。",
+  "example": "Which row of the table shows a possible quark composition for a baryon and for a meson? (WPH04-2018-01-Q6)",
+  "translation": "表格的哪一行显示了重子和介子可能的夸克组成？"
+ },
+ {
+  "list": 9,
+  "term": "muon",
+  "meaning": "n. 缪子",
+  "tip": "第二代轻子，带有负电。",
+  "example": "The muon was identified in 1936 from the tracks of cosmic rays passing through a particle detector. (WPH04-2018-06-Q13)",
+  "translation": "1936 年，人们在穿过粒子栓则器的宇宙射线轨辽中发现了缪子。"
+ },
+ {
+  "list": 9,
+  "term": "neutrino",
+  "meaning": "n. 中微子",
+  "tip": "一种不带电的静止质量非常小的轻子。",
+  "example": "Neutrinos can interact with protons to create neutrons. (WPH14-2020-06-Q3)",
+  "translation": "中微子可以与质子发生相互作用并产生中子。"
+ },
+ {
+  "list": 9,
+  "term": "neutron",
+  "meaning": "n. 中子",
+  "tip": "构成原子核的一种微观杠子，不带电，质量与质子相近。",
+  "example": "When a nucleus of uranium-238 absorbs a neutron, the nucleus decays to neptunium-239 which then decays to plutonium. (WPH05-2017-10-017)",
+  "translation": "当铀238 的原子核吸收了一个中子时，原子核衰变到铭－239, 然后再衰变力钰， nuclear 闻u:klia(r)/ . . . . . . ,"
+ },
+ {
+  "list": 9,
+  "term": "nuclear",
+  "meaning": "adj. 核的，原子核的",
+  "tip": "",
+  "example": "Explain why the core of a nuclear reactor is surrounded by up to six metres of concrete. (WPH05-2017-10-Q 17)",
+  "translation": "解释为什么核反应堆的核心被厚达六术的混疑土包围。"
+ },
+ {
+  "list": 9,
+  "term": "nucleon",
+  "meaning": "n. 核子",
+  "tip": "质子和中子的统称。",
+  "example": "The graph shows how the binding energy per nucleon varies with nucleon number for a range of nuclides. (WPH05-2017-06-Q17)",
+  "translation": "该图显示了在一些核素中每个核子的结合能如何随核子数的变化而变化。"
+ },
+ {
+  "list": 9,
+  "term": "nucleus",
+  "meaning": "n. (pl. nuclei)原子核",
+  "tip": "",
+  "example": "The diffraction pattern can be used to determine the radius of a nucleus of the isotope (WPH16-2021-01-Q3)",
+  "translation": "衍射图样可以被用来判断同位素原子核的半径。 52 印响．d 1. antimatter 2. baryon 3. fusion 4. isotope 5. lepton 6. nucleon 枷 ，翻翱眼瑁 享学而时习 请将下列单词和对应的 “点拨 “ 连线。 0指质子数相同但是中子数不同的核素。 0与对应的正常物质相比，其拥有相同的质呈和带电量， 但是带电种类相反。 0一类不受到弱相互作用影响的基本粒子。 O —种由三个夸克构成的粒子。 0质子和中子的统称。 0指两个或多个轻核聚合成—个重核的过程。 请将下列句子翻译成中文。"
+ },
+ {
+  "list": 10,
+  "term": "photoelectric effect",
+  "meaning": "光电效应",
+  "tip": "光电效应中，金属板在被光照射后，电子从中逸出。",
+  "example": "The diagram shows apparatus used to investigate the photoelectric effect. (WPH02-2017-01-Q17)",
+  "translation": "图中展示的是用来研究允电效应的实验仪器。"
+ },
+ {
+  "list": 10,
+  "term": "photon",
+  "meaning": "n. 光子",
+  "tip": "电磁波中一种不可进一步分割的能量。",
+  "example": "In this process, a gamma photon becomes an electron and its antiparticle, a positron. (WPH04-2018-1O-Q17)",
+  "translation": "在此过程中，伽马光子变为电子和电子的反粒子－反电子。"
+ },
+ {
+  "list": 10,
+  "term": "positron",
+  "meaning": "n. 反电子",
+  "tip": "电子的反物质，带有正电荷。",
+  "example": "In pair production the photon energy produces an electron and a positron. (WPH04-2018-01-Q14)",
+  "translation": "光子能量成对产生一个电子和一个反电子。"
+ },
+ {
+  "list": 10,
+  "term": "proton",
+  "meaning": "n. 质子",
+  "tip": "构成原子核的一种微观粒子，带有正电荷，质量与中子相近。",
+  "example": "The tracks for the muon were seen to be different from those of electrons and protons. (WPH04-2018-06-Q13)",
+  "translation": "可以看出缪子的轨迹不同于电子和质子的轨迹。"
+ },
+ {
+  "list": 10,
+  "term": "quark",
+  "meaning": "n. 夸克",
+  "tip": "一类微观杠子，构成了质子和中子。",
+  "example": "Baryons are combinations of quarks or of anti-quarks. (WPH04-2018-10-011)",
+  "translation": "重子由夸克或者反夸克构成。"
+ },
+ {
+  "list": 10,
+  "term": "radiation",
+  "meaning": "n. 辐射，放射性",
+  "tip": "",
+  "example": "The radiation from the star has spectral lines at different wavelengths from the same spectral lines produced by a source in the laboratory. (WPH15-2021-06-Q15)",
+  "translation": "恒星辐射的光谱线波长和从实验室中得到的相同光谱线波长并不相同。 radioactive 八re！"
+ },
+ {
+  "list": 10,
+  "term": "radioactive",
+  "meaning": "adj. ，放射性的，有辐射的",
+  "tip": "",
+  "example": "Radon is a naturally occurring radioactive gas, mainly produced in areas rich in granite (WPH05-2018-01-Q18)",
+  "translation": "氢是一种天然存在的放射性气体，主要产生于花岗岩丰富的地区。"
+ },
+ {
+  "list": 10,
+  "term": "relativity",
+  "meaning": "n. 相对论，相对性",
+  "tip": "",
+  "example": "They suggested that their observations could be explained using ideas from relativity (WPH14-2021-01-Q14)",
+  "translation": "他们认力观测到的现象可以用相对论来解释。"
+ },
+ {
+  "list": 10,
+  "term": "scattering",
+  "meaning": "n. 散射",
+  "tip": "",
+  "example": "In the early 20th century, Rutherford carried out investigations into the scattering of alpha particles by thin gold foil. (WPH04-2018-1 O-Q6)",
+  "translation": "在20 世纪初，卢瑟福(Rutherford) 进行了针对alpha 粒子被金箔散射现象的研究。"
+ },
+ {
+  "list": 10,
+  "term": "spontaneous",
+  "meaning": "adj. 自发的",
+  "tip": "核衰变的自发性指核衰文发生的概率不会受到环境因素的影响。",
+  "example": "The nuclear decay is a spontaneous process",
+  "translation": "核衰变是一个自发的过程。"
+ },
+ {
+  "list": 10,
+  "term": "subatomic",
+  "meaning": "adj. 亚原子的",
+  "tip": "亚原子杠子是比原子更小的微观拉子。",
+  "example": "By 1932 scientists knew of the existence of the subatomic particles the electron, the proton and the neutron. (WPH14-2020-01-Q12)",
+  "translation": "1932 年，科学家们知道了亚原子粒子 电子、质子和中子的存在。"
+ },
+ {
+  "list": 10,
+  "term": "threshold",
+  "meaning": "n. 阈值",
+  "tip": "",
+  "example": "Only light with a wavelength above a threshold value releases electrons. (WPH 12-2020-01-Q6)",
+  "translation": "只有波长高于一个闵值的时候，光才释放电子。"
+ },
+ {
+  "list": 10,
+  "term": "uranium",
+  "meaning": "n. 铀",
+  "tip": "",
+  "example": "A fuel rod in a nuclear reactor contains uranium-238. (WPH05-2017-1O-Q17)",
+  "translation": "核反应堆中的燃料棒包含铀－238。"
+ },
+ {
+  "list": 10,
+  "term": "asteroid",
+  "meaning": "n. 小行星",
+  "tip": "",
+  "example": "Some asteroids pass very close to the Earth. (WPH14-2021-06-Q15)",
+  "translation": "一些小行星与地球擦身而过。"
+ },
+ {
+  "list": 10,
+  "term": "astronomical object",
+  "meaning": "天体",
+  "tip": "",
+  "example": "These astronomical objects emit pulses of radio waves at regular intervals. (WPH05-2019-01-Q18)",
+  "translation": "这些天体每隔一定时间发射无线电波脉冲。"
+ },
+ {
+  "list": 10,
+  "term": "Doppler effect",
+  "meaning": "多普勒效应",
+  "tip": "指观察者和波源相对运动导致频率和波长发生改变的现象。",
+  "example": "Radar speed guns use the Doppler effect to determine the speed of cars travelling towards or away from the radar speed gun. (WPH02-2017-01-Q18)",
+  "translation": "雷达测速枪使用多昔勒效应未确定汽车驶向或远离雷达测速枪的速度， dwarf star"
+ },
+ {
+  "list": 10,
+  "term": "dwarf star",
+  "meaning": "矮星",
+  "tip": "矮星的光度和体积都非常小。",
+  "example": "Compared with the Sun, white dwarf stars have a lower luminosity and produce whiter light. (WPH05-2018-06-Q13)",
+  "translation": "同太阳相比，白矮星的光度更低，发出的光更偏白。"
+ },
+ {
+  "list": 10,
+  "term": "galaxy",
+  "meaning": "n. 星系",
+  "tip": "",
+  "example": "Almost fifty years ago, a physicist found evidence for the existence of dark matter from her observations of the Andromeda Galaxy. (WPH05-2017-10-Q18)",
+  "translation": "大约五十年前，一位物理学家从她对仙女座星系的观测中发现了暗物质存在的证据。"
+ },
+ {
+  "list": 10,
+  "term": "giant star",
+  "meaning": "巨星",
+  "tip": "巨星的光度和体积都非常大。",
+  "example": "When the Sun nears the end of its life it will become a red giant star. (WPH05-2017-10-Q16)",
+  "translation": "当太阳的寿命快要结束的时候，它将变成一颗红巨星。"
+ },
+ {
+  "list": 10,
+  "term": "luminosity",
+  "meaning": "n. 光度",
+  "tip": "",
+  "example": "The Hertzsprung-Russell diagram is a scatter graph of luminosity against temperature for stars. (WPH05-2017-06-Q6)",
+  "translation": "赫罗图是一种展现了恒星光度和温度关系的离散图像。"
+ },
+ {
+  "list": 10,
+  "term": "protostar",
+  "meaning": "n. 原始恒星",
+  "tip": "指聚文反应还没有开始的恒星。",
+  "example": "A protostar is a young star, the temperature of which is still increasing. (WPH05-2018-06-Q6)",
+  "translation": "原始恒星是年轻的恒星，其温度仍在上升3 stellar /'stela(r)/ ...............................、"
+ },
+ {
+  "list": 10,
+  "term": "stellar",
+  "meaning": "adj. 星的；星球的",
+  "tip": "",
+  "example": "A standard candle is a stellar object of known luminosity. (WPH05-2019-01-Q1)",
+  "translation": "标准烛光是一个已知光度的星球状物体。"
+ },
+ {
+  "list": 10,
+  "term": "telescope",
+  "meaning": "n. 望远镜",
+  "tip": "",
+  "example": "Recent photographs from the Hubble Space Telescope show that NGC 6052 actually consists of two galaxies that are colliding. (WPH05-2021-01-Q16)",
+  "translation": "哈勃太空望远镜最新的照片显示NGC 6052 其实包含两个正在碰撞的星系） white dwarf"
+ },
+ {
+  "list": 10,
+  "term": "white dwarf",
+  "meaning": "白矮星",
+  "tip": "指恒星停止了聚变反应之后的核心。",
+  "example": "Compared with the Sun, white dwarf stars have a lower luminosity and produce whiter light. (WPH05-2018-06-Q13)",
+  "translation": "同太阳相比，白矮星的光度更低，发出的光更偏白。 58 一心学而时习 血响．d 请将下列单词和对应的 “点拨 “ 连线。 1. Doppler effect 2. dwarf star 3. giant star 4. photon 5. positron I 6. quark ＼ 侣眉翻翱昂瑁请将下列句子翻译成中文。 0电子的反物质，带有正电荷。 0矮星的光度和体积都非常小。 0电磁波中的一种不可进—步分割的能星。 0巨星的光度和体积都非常大。 O —类微观粒子，构成了质子和中子。 0指观察者和波源相对运动导致频率和波长发生改变 的现象。"
+ }
+]

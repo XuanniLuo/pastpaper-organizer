@@ -183,7 +183,7 @@ QUANTITY_TYPES = {
     # scalars
     "distance": "scalar", "speed": "scalar", "energy": "scalar", "efficiency": "scalar",
     "power": "scalar", "pressure": "scalar", "density": "scalar", "extension": "scalar",
-    "stiffness": "scalar", "strain": "scalar", "stress": "scalar", "viscosity": "scalar",
+    "stiffness": "scalar", "strain": "scalar", "viscosity": "scalar",
     "young modulus": "scalar", "amplitude": "scalar", "frequency": "scalar",
     "intensity": "scalar", "wavelength": "scalar", "current": "scalar",
     "potential": "scalar", "resistance": "scalar", "resistivity": "scalar",

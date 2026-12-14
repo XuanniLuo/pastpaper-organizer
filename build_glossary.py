@@ -215,26 +215,26 @@ def quantity_type(term):
 CSS = """
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  background: #e9e6e1; color: #56524c; line-height: 1.6; padding: 20px; max-width: 1120px; margin: 0 auto; }
+  background: #f9f4ee; color: #56524c; line-height: 1.6; padding: 20px; max-width: 1120px; margin: 0 auto; }
 .header { text-align: center; margin-bottom: 18px; padding-bottom: 14px; border-bottom: 2px solid #d3cec5; }
 .header h1 { font-family: "Didot","Bodoni 72","Playfair Display",Georgia,serif; font-style: italic;
   font-size: 34px; font-weight: 700; letter-spacing: 1.5px; color: #403d38; }
 .header .sub { color: #7c8d97; font-size: 13px; margin-top: 4px; }
 .theme-toggle { position: fixed; top: 14px; right: 14px; width: 38px; height: 38px; border-radius: 50%;
-  border: 1px solid #d3cec5; background: #f7f5f1; color: #56524c; font-size: 17px; cursor: pointer; z-index: 100; }
+  border: 1px solid #d3cec5; background: #fffdf8; color: #56524c; font-size: 17px; cursor: pointer; z-index: 100; }
 .email { position: fixed; top: 16px; left: 14px; z-index: 100; }
 .email a { color: #7c8d97; font-size: 13px; text-decoration: none; }
 .email a:hover { color: #56524c; text-decoration: underline; }
 .pdf-link { display: inline-block; margin-top: 8px; font-size: 12px; font-weight: 700; color: #5c7a8a;
-  text-decoration: none; border: 1px solid #d3cec5; background: #f7f5f1; border-radius: 16px; padding: 4px 14px; }
+  text-decoration: none; border: 1px solid #d3cec5; background: #fffdf8; border-radius: 16px; padding: 4px 14px; }
 .pdf-link:hover { border-color: #8497a8; color: #2f6690; }
 
 .browse-layout { display: flex; gap: 18px; align-items: flex-start; }
 .sidebar { flex: 0 0 205px; position: sticky; top: 8px; display: flex; flex-direction: column; gap: 3px;
-  background: #f7f5f1; border: 1px solid #dbd7cf; border-radius: 10px; padding: 8px; box-shadow: 0 1px 3px rgba(91,83,76,0.08); }
+  background: #fffdf8; border: 1px solid #dbd7cf; border-radius: 10px; padding: 8px; box-shadow: 0 1px 3px rgba(91,83,76,0.08); }
 .side-item { font-size: 13px; font-weight: 700; color: #5c7a8a; text-decoration: none; padding: 7px 11px; border-radius: 7px; cursor: pointer; }
 .side-item:hover { background: #e8edf0; color: #2f6690; }
-.side-item.active { background: #7e9397; color: #fff; }
+.side-item.active { background: #d08098; color: #fff; }
 .content { flex: 1; min-width: 0; }
 .browse .chapter { display: none; }
 .browse .chapter.active { display: block; }
@@ -256,43 +256,43 @@ body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helv
 .card-inner { position: relative; width: 100%; height: 100%; transition: transform 0.5s; transform-style: preserve-3d; }
 .card.flipped .card-inner { transform: rotateY(180deg); }
 .card-face { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden;
-  border-radius: 12px; border: 1px solid #dbd7cf; background: #f7f5f1; box-shadow: 0 1px 3px rgba(91,83,76,0.08);
+  border-radius: 12px; border: 1px solid #dbd7cf; background: #fffdf8; box-shadow: 0 1px 3px rgba(91,83,76,0.08);
   display: flex; flex-direction: column; }
 .card-front { align-items: center; justify-content: center; padding: 18px; }
-.card-front .term { font-family: "Didot","Bodoni 72","Playfair Display",Georgia,serif; font-size: 22px; font-weight: 700;
+.card-front .term { font-family: "Didot","Bodoni 72","Playfair Display",Georgia,serif; font-size: 28px; font-weight: 700;
   color: #403d38; text-align: center; line-height: 1.25; }
 .card-front .hint { position: absolute; bottom: 10px; font-size: 10px; color: #c3bdb2; letter-spacing: 0.5px; }
 .qbadge { display: inline-block; font-size: 11px; font-weight: 800; letter-spacing: 0.5px; padding: 3px 10px; border-radius: 10px; margin-top: 8px; }
-.qbadge.vector { background: #ecd9d3; color: #7a3b33; }
-.qbadge.scalar { background: #d9e7e4; color: #3f6b68; }
-.qbadge-line { font-size: 11px; font-weight: 800; letter-spacing: 0.3px; margin-bottom: 6px; }
-.qbadge-line.vector { color: #b0562c; }
-.qbadge-line.scalar { color: #2f6b6b; }
+.qbadge.vector { background: #f9d9e4; color: #b0557a; }
+.qbadge.scalar { background: #d4ece5; color: #40796a; }
+.qbadge-line { font-size: 13px; font-weight: 800; letter-spacing: 0.3px; margin-bottom: 6px; }
+.qbadge-line.vector { color: #c06088; }
+.qbadge-line.scalar { color: #4a907a; }
 .card.quantity .card-face { border-top: 3px solid transparent; }
-.card.vector .card-face { border-top-color: #c08974; }
-.card.scalar .card-face { border-top-color: #7fa39a; }
+.card.vector .card-face { border-top-color: #e597ae; }
+.card.scalar .card-face { border-top-color: #8fc4a9; }
 .card-back { transform: rotateY(180deg); padding: 14px 15px; overflow-y: auto; justify-content: center; text-align: center; }
-.card-back .back-term { font-family: "Didot","Bodoni 72","Playfair Display",Georgia,serif; font-size: 20px; font-weight: 700; color: #403d38; margin-bottom: 8px; }
-.card-back .def { font-size: 15px; font-weight: 700; color: #403d38; margin-bottom: 6px; }
-.card-back .def .label { color: #c08974; font-weight: 800; font-size: 11px; margin-right: 5px; letter-spacing: 0.5px; }
-.card-back .tip { font-size: 12px; color: #7c8d97; margin-bottom: 6px; }
-.card-back .tip .label { color: #93a382; font-weight: 800; font-size: 10px; margin-right: 4px; letter-spacing: 0.5px; }
+.card-back .back-term { font-family: "Didot","Bodoni 72","Playfair Display",Georgia,serif; font-size: 26px; font-weight: 700; color: #403d38; margin-bottom: 8px; }
+.card-back .def { font-size: 18px; font-weight: 700; color: #403d38; margin-bottom: 6px; }
+.card-back .def .label { color: #d07090; font-weight: 800; font-size: 12px; margin-right: 5px; letter-spacing: 0.5px; }
+.card-back .tip { font-size: 14px; color: #7c8d97; margin-bottom: 6px; }
+.card-back .tip .label { color: #7fbfa0; font-weight: 800; font-size: 11px; margin-right: 4px; letter-spacing: 0.5px; }
 .card-back .ex { font-size: 12px; color: #6b655b; margin-bottom: 6px; font-style: italic; }
-.card-back .ex .label { color: #7c998e; font-weight: 800; font-size: 10px; margin-right: 4px; letter-spacing: 0.5px; font-style: normal; }
+.card-back .ex .label { color: #7fa8c8; font-weight: 800; font-size: 10px; margin-right: 4px; letter-spacing: 0.5px; font-style: normal; }
 .card-back .tr { font-size: 12px; color: #8d877b; }
-.card-back .tr .label { color: #967e92; font-weight: 800; font-size: 10px; margin-right: 4px; letter-spacing: 0.5px; }
+.card-back .tr .label { color: #a893d0; font-weight: 800; font-size: 10px; margin-right: 4px; letter-spacing: 0.5px; }
 
 /* review mode (single centered card, reuses .card styles) */
 .review { max-width: 620px; margin: 4px auto 18px; }
 .review .card { height: 440px; }
-.review .card-front .term { font-size: 32px; }
-.review .card-back .def { font-size: 18px; }
-.review .card-back .tip, .review .card-back .ex, .review .card-back .tr { font-size: 14px; }
+.review .card-front .term { font-size: 40px; }
+.review .card-back .def { font-size: 22px; }
+.review .card-back .tip, .review .card-back .ex, .review .card-back .tr { font-size: 16px; }
 .review-controls { display: flex; align-items: center; justify-content: center; gap: 14px; margin-top: 12px; }
-.next-btn { font-size: 13px; font-weight: 700; padding: 7px 20px; border-radius: 18px; border: 1px solid #d3cec5; background: #f7f5f1; color: #5c7a8a; cursor: pointer; transition: border-color 0.15s, color 0.15s; }
+.next-btn { font-size: 13px; font-weight: 700; padding: 7px 20px; border-radius: 18px; border: 1px solid #d3cec5; background: #fffdf8; color: #5c7a8a; cursor: pointer; transition: border-color 0.15s, color 0.15s; }
 .next-btn:hover { border-color: #8497a8; color: #2f6690; }
 .counter { font-size: 12px; color: #8d877b; font-variant-numeric: tabular-nums; }
-.browse-toggle { position: fixed; top: 46px; left: 14px; z-index: 100; font-size: 12px; font-weight: 700; padding: 6px 14px; border-radius: 16px; border: 1px solid #d3cec5; background: #f7f5f1; color: #5c7a8a; cursor: pointer; }
+.browse-toggle { position: fixed; top: 46px; left: 14px; z-index: 100; font-size: 12px; font-weight: 700; padding: 6px 14px; border-radius: 16px; border: 1px solid #d3cec5; background: #fffdf8; color: #5c7a8a; cursor: pointer; }
 .browse-toggle:hover { border-color: #8497a8; }
 
 body.dark { background: #24221e; color: #cfc9bc; }
@@ -307,7 +307,7 @@ body.dark .pdf-link:hover { border-color: #56626b; color: #8fc1de; }
 body.dark .sidebar { background: #2e2b26; border-color: #423e36; }
 body.dark .side-item { color: #9fb0ba; }
 body.dark .side-item:hover { background: #333a3e; color: #8fc1de; }
-body.dark .side-item.active { background: #7e9397; color: #fff; }
+body.dark .side-item.active { background: #d08098; color: #fff; }
 body.dark .chapter-title { color: #e7e3d8; }
 body.dark .chapter-title .zh { color: #8d877b; }
 body.dark .chapter-count { color: #8d877b; }
@@ -428,8 +428,8 @@ JS = """
 })();
 """
 
-CHAPTER_COLORS = ["#7e9397", "#9c7f7c", "#8a9679", "#8b8499", "#a3946f",
-                  "#7c998e", "#967e92", "#c08974", "#93a382", "#9891ab"]
+CHAPTER_COLORS = ["#e597ae", "#8fc4a9", "#e0bd7f", "#a393d1", "#eda07f",
+                  "#8fb5d8", "#d193bd", "#e07d99", "#7abba4", "#b092dc"]
 
 
 def esc(s):
@@ -498,11 +498,11 @@ def build():
     quant_html = (
         f'<div class="chapter active" id="quantities">'
         f'<div class="chapter-head">'
-        f'<span class="chapter-num" style="background:#b0562c">Q</span>'
+        f'<span class="chapter-num" style="background:#d193bd">Q</span>'
         f'<span class="chapter-title">Physics Quantities<span class="zh">物理量</span></span>'
         f'<span class="chapter-count">{len(vectors)} vectors / {len(scalars)} scalars</span></div>'
-        f'{quant_sub("Vectors", "#c08974", vectors)}'
-        f'{quant_sub("Scalars", "#7fa39a", scalars)}'
+        f'{quant_sub("Vectors", "#e597ae", vectors)}'
+        f'{quant_sub("Scalars", "#8fc4a9", scalars)}'
         f'</div>')
     chapter_html.insert(0, quant_html)
     side_html = "\n".join(side_items)

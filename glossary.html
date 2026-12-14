@@ -7,26 +7,26 @@
 <style>
 * { box-sizing: border-box; margin: 0; padding: 0; }
 body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-  background: #e9e6e1; color: #56524c; line-height: 1.6; padding: 20px; max-width: 1120px; margin: 0 auto; }
+  background: #f9f4ee; color: #56524c; line-height: 1.6; padding: 20px; max-width: 1120px; margin: 0 auto; }
 .header { text-align: center; margin-bottom: 18px; padding-bottom: 14px; border-bottom: 2px solid #d3cec5; }
 .header h1 { font-family: "Didot","Bodoni 72","Playfair Display",Georgia,serif; font-style: italic;
   font-size: 34px; font-weight: 700; letter-spacing: 1.5px; color: #403d38; }
 .header .sub { color: #7c8d97; font-size: 13px; margin-top: 4px; }
 .theme-toggle { position: fixed; top: 14px; right: 14px; width: 38px; height: 38px; border-radius: 50%;
-  border: 1px solid #d3cec5; background: #f7f5f1; color: #56524c; font-size: 17px; cursor: pointer; z-index: 100; }
+  border: 1px solid #d3cec5; background: #fffdf8; color: #56524c; font-size: 17px; cursor: pointer; z-index: 100; }
 .email { position: fixed; top: 16px; left: 14px; z-index: 100; }
 .email a { color: #7c8d97; font-size: 13px; text-decoration: none; }
 .email a:hover { color: #56524c; text-decoration: underline; }
 .pdf-link { display: inline-block; margin-top: 8px; font-size: 12px; font-weight: 700; color: #5c7a8a;
-  text-decoration: none; border: 1px solid #d3cec5; background: #f7f5f1; border-radius: 16px; padding: 4px 14px; }
+  text-decoration: none; border: 1px solid #d3cec5; background: #fffdf8; border-radius: 16px; padding: 4px 14px; }
 .pdf-link:hover { border-color: #8497a8; color: #2f6690; }
 
 .browse-layout { display: flex; gap: 18px; align-items: flex-start; }
 .sidebar { flex: 0 0 205px; position: sticky; top: 8px; display: flex; flex-direction: column; gap: 3px;
-  background: #f7f5f1; border: 1px solid #dbd7cf; border-radius: 10px; padding: 8px; box-shadow: 0 1px 3px rgba(91,83,76,0.08); }
+  background: #fffdf8; border: 1px solid #dbd7cf; border-radius: 10px; padding: 8px; box-shadow: 0 1px 3px rgba(91,83,76,0.08); }
 .side-item { font-size: 13px; font-weight: 700; color: #5c7a8a; text-decoration: none; padding: 7px 11px; border-radius: 7px; cursor: pointer; }
 .side-item:hover { background: #e8edf0; color: #2f6690; }
-.side-item.active { background: #7e9397; color: #fff; }
+.side-item.active { background: #d08098; color: #fff; }
 .content { flex: 1; min-width: 0; }
 .browse .chapter { display: none; }
 .browse .chapter.active { display: block; }
@@ -48,43 +48,43 @@ body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helv
 .card-inner { position: relative; width: 100%; height: 100%; transition: transform 0.5s; transform-style: preserve-3d; }
 .card.flipped .card-inner { transform: rotateY(180deg); }
 .card-face { position: absolute; inset: 0; backface-visibility: hidden; -webkit-backface-visibility: hidden;
-  border-radius: 12px; border: 1px solid #dbd7cf; background: #f7f5f1; box-shadow: 0 1px 3px rgba(91,83,76,0.08);
+  border-radius: 12px; border: 1px solid #dbd7cf; background: #fffdf8; box-shadow: 0 1px 3px rgba(91,83,76,0.08);
   display: flex; flex-direction: column; }
 .card-front { align-items: center; justify-content: center; padding: 18px; }
-.card-front .term { font-family: "Didot","Bodoni 72","Playfair Display",Georgia,serif; font-size: 22px; font-weight: 700;
+.card-front .term { font-family: "Didot","Bodoni 72","Playfair Display",Georgia,serif; font-size: 28px; font-weight: 700;
   color: #403d38; text-align: center; line-height: 1.25; }
 .card-front .hint { position: absolute; bottom: 10px; font-size: 10px; color: #c3bdb2; letter-spacing: 0.5px; }
 .qbadge { display: inline-block; font-size: 11px; font-weight: 800; letter-spacing: 0.5px; padding: 3px 10px; border-radius: 10px; margin-top: 8px; }
-.qbadge.vector { background: #ecd9d3; color: #7a3b33; }
-.qbadge.scalar { background: #d9e7e4; color: #3f6b68; }
-.qbadge-line { font-size: 11px; font-weight: 800; letter-spacing: 0.3px; margin-bottom: 6px; }
-.qbadge-line.vector { color: #b0562c; }
-.qbadge-line.scalar { color: #2f6b6b; }
+.qbadge.vector { background: #f9d9e4; color: #b0557a; }
+.qbadge.scalar { background: #d4ece5; color: #40796a; }
+.qbadge-line { font-size: 13px; font-weight: 800; letter-spacing: 0.3px; margin-bottom: 6px; }
+.qbadge-line.vector { color: #c06088; }
+.qbadge-line.scalar { color: #4a907a; }
 .card.quantity .card-face { border-top: 3px solid transparent; }
-.card.vector .card-face { border-top-color: #c08974; }
-.card.scalar .card-face { border-top-color: #7fa39a; }
+.card.vector .card-face { border-top-color: #e597ae; }
+.card.scalar .card-face { border-top-color: #8fc4a9; }
 .card-back { transform: rotateY(180deg); padding: 14px 15px; overflow-y: auto; justify-content: center; text-align: center; }
-.card-back .back-term { font-family: "Didot","Bodoni 72","Playfair Display",Georgia,serif; font-size: 20px; font-weight: 700; color: #403d38; margin-bottom: 8px; }
-.card-back .def { font-size: 15px; font-weight: 700; color: #403d38; margin-bottom: 6px; }
-.card-back .def .label { color: #c08974; font-weight: 800; font-size: 11px; margin-right: 5px; letter-spacing: 0.5px; }
-.card-back .tip { font-size: 12px; color: #7c8d97; margin-bottom: 6px; }
-.card-back .tip .label { color: #93a382; font-weight: 800; font-size: 10px; margin-right: 4px; letter-spacing: 0.5px; }
+.card-back .back-term { font-family: "Didot","Bodoni 72","Playfair Display",Georgia,serif; font-size: 26px; font-weight: 700; color: #403d38; margin-bottom: 8px; }
+.card-back .def { font-size: 18px; font-weight: 700; color: #403d38; margin-bottom: 6px; }
+.card-back .def .label { color: #d07090; font-weight: 800; font-size: 12px; margin-right: 5px; letter-spacing: 0.5px; }
+.card-back .tip { font-size: 14px; color: #7c8d97; margin-bottom: 6px; }
+.card-back .tip .label { color: #7fbfa0; font-weight: 800; font-size: 11px; margin-right: 4px; letter-spacing: 0.5px; }
 .card-back .ex { font-size: 12px; color: #6b655b; margin-bottom: 6px; font-style: italic; }
-.card-back .ex .label { color: #7c998e; font-weight: 800; font-size: 10px; margin-right: 4px; letter-spacing: 0.5px; font-style: normal; }
+.card-back .ex .label { color: #7fa8c8; font-weight: 800; font-size: 10px; margin-right: 4px; letter-spacing: 0.5px; font-style: normal; }
 .card-back .tr { font-size: 12px; color: #8d877b; }
-.card-back .tr .label { color: #967e92; font-weight: 800; font-size: 10px; margin-right: 4px; letter-spacing: 0.5px; }
+.card-back .tr .label { color: #a893d0; font-weight: 800; font-size: 10px; margin-right: 4px; letter-spacing: 0.5px; }
 
 /* review mode (single centered card, reuses .card styles) */
 .review { max-width: 620px; margin: 4px auto 18px; }
 .review .card { height: 440px; }
-.review .card-front .term { font-size: 32px; }
-.review .card-back .def { font-size: 18px; }
-.review .card-back .tip, .review .card-back .ex, .review .card-back .tr { font-size: 14px; }
+.review .card-front .term { font-size: 40px; }
+.review .card-back .def { font-size: 22px; }
+.review .card-back .tip, .review .card-back .ex, .review .card-back .tr { font-size: 16px; }
 .review-controls { display: flex; align-items: center; justify-content: center; gap: 14px; margin-top: 12px; }
-.next-btn { font-size: 13px; font-weight: 700; padding: 7px 20px; border-radius: 18px; border: 1px solid #d3cec5; background: #f7f5f1; color: #5c7a8a; cursor: pointer; transition: border-color 0.15s, color 0.15s; }
+.next-btn { font-size: 13px; font-weight: 700; padding: 7px 20px; border-radius: 18px; border: 1px solid #d3cec5; background: #fffdf8; color: #5c7a8a; cursor: pointer; transition: border-color 0.15s, color 0.15s; }
 .next-btn:hover { border-color: #8497a8; color: #2f6690; }
 .counter { font-size: 12px; color: #8d877b; font-variant-numeric: tabular-nums; }
-.browse-toggle { position: fixed; top: 46px; left: 14px; z-index: 100; font-size: 12px; font-weight: 700; padding: 6px 14px; border-radius: 16px; border: 1px solid #d3cec5; background: #f7f5f1; color: #5c7a8a; cursor: pointer; }
+.browse-toggle { position: fixed; top: 46px; left: 14px; z-index: 100; font-size: 12px; font-weight: 700; padding: 6px 14px; border-radius: 16px; border: 1px solid #d3cec5; background: #fffdf8; color: #5c7a8a; cursor: pointer; }
 .browse-toggle:hover { border-color: #8497a8; }
 
 body.dark { background: #24221e; color: #cfc9bc; }
@@ -99,7 +99,7 @@ body.dark .pdf-link:hover { border-color: #56626b; color: #8fc1de; }
 body.dark .sidebar { background: #2e2b26; border-color: #423e36; }
 body.dark .side-item { color: #9fb0ba; }
 body.dark .side-item:hover { background: #333a3e; color: #8fc1de; }
-body.dark .side-item.active { background: #7e9397; color: #fff; }
+body.dark .side-item.active { background: #d08098; color: #fff; }
 body.dark .chapter-title { color: #e7e3d8; }
 body.dark .chapter-title .zh { color: #8d877b; }
 body.dark .chapter-count { color: #8d877b; }
@@ -159,7 +159,7 @@ body.dark .browse-toggle:hover { border-color: #56626b; }
 <a class="side-item" data-target="list-8">8. Advanced Mechanics</a>
 <a class="side-item" data-target="list-9">9. Modern Physics 1</a>
 <a class="side-item" data-target="list-10">10. Modern Physics 2</a></div>
-    <div class="content"><div class="chapter active" id="quantities"><div class="chapter-head"><span class="chapter-num" style="background:#b0562c">Q</span><span class="chapter-title">Physics Quantities<span class="zh">物理量</span></span><span class="chapter-count">14 vectors / 30 scalars</span></div><div class="quant-group"><div class="quant-head"><span class="quant-badge" style="background:#c08974">Vectors</span><span class="quant-count">14</span></div><div class="cards"><div class="card quantity vector"><div class="card-inner"><div class="card-face card-front"><div class="term">acceleration</div><div class="hint">click to flip</div></div><div class="card-face card-back"><div class="back-term">acceleration</div>
+    <div class="content"><div class="chapter active" id="quantities"><div class="chapter-head"><span class="chapter-num" style="background:#d193bd">Q</span><span class="chapter-title">Physics Quantities<span class="zh">物理量</span></span><span class="chapter-count">14 vectors / 30 scalars</span></div><div class="quant-group"><div class="quant-head"><span class="quant-badge" style="background:#e597ae">Vectors</span><span class="quant-count">14</span></div><div class="cards"><div class="card quantity vector"><div class="card-inner"><div class="card-face card-front"><div class="term">acceleration</div><div class="hint">click to flip</div></div><div class="card-face card-back"><div class="back-term">acceleration</div>
 <div class="qbadge-line vector">Vector</div>
 <div class="def"><span class="label">释义</span>n. 加速度</div>
 <div class="tip"><span class="label">点拨</span>指速度的变化率。</div></div></div></div>
@@ -207,7 +207,7 @@ body.dark .browse-toggle:hover { border-color: #56626b; }
 <div class="card quantity vector"><div class="card-inner"><div class="card-face card-front"><div class="term">drift velocity</div><div class="hint">click to flip</div></div><div class="card-face card-back"><div class="back-term">drift velocity</div>
 <div class="qbadge-line vector">Vector</div>
 <div class="def"><span class="label">释义</span>漂移速度</div>
-<div class="tip"><span class="label">点拨</span>指电荷载体在导体中运动的平均速度。</div></div></div></div></div></div><div class="quant-group"><div class="quant-head"><span class="quant-badge" style="background:#7fa39a">Scalars</span><span class="quant-count">30</span></div><div class="cards"><div class="card quantity scalar"><div class="card-inner"><div class="card-face card-front"><div class="term">circumference</div><div class="hint">click to flip</div></div><div class="card-face card-back"><div class="back-term">circumference</div>
+<div class="tip"><span class="label">点拨</span>指电荷载体在导体中运动的平均速度。</div></div></div></div></div></div><div class="quant-group"><div class="quant-head"><span class="quant-badge" style="background:#8fc4a9">Scalars</span><span class="quant-count">30</span></div><div class="cards"><div class="card quantity scalar"><div class="card-inner"><div class="card-face card-front"><div class="term">circumference</div><div class="hint">click to flip</div></div><div class="card-face card-back"><div class="back-term">circumference</div>
 <div class="qbadge-line scalar">Scalar</div>
 <div class="def"><span class="label">释义</span>n. 周长，圆周</div>
 <div class="tip"><span class="label">点拨</span>圆的周长＝2π×半径。</div></div></div></div>
@@ -317,7 +317,7 @@ body.dark .browse-toggle:hover { border-color: #56626b; }
 <div class="card quantity scalar"><div class="card-inner"><div class="card-face card-front"><div class="term">luminosity</div><div class="hint">click to flip</div></div><div class="card-face card-back"><div class="back-term">luminosity</div>
 <div class="qbadge-line scalar">Scalar</div>
 <div class="def"><span class="label">释义</span>n. 光度</div></div></div></div></div></div></div>
-<div class="chapter" id="list-1"><div class="chapter-head"><span class="chapter-num" style="background:#7e9397">1</span><span class="chapter-title">General Knowledge 1<span class="zh">基础知识(一)</span></span><span class="chapter-count">23 cards</span></div><div class="cards"><div class="card "><div class="card-inner"><div class="card-face card-front"><div class="term">alternate</div><div class="hint">click to flip</div></div><div class="card-face card-back"><div class="back-term">alternate</div>
+<div class="chapter" id="list-1"><div class="chapter-head"><span class="chapter-num" style="background:#e597ae">1</span><span class="chapter-title">General Knowledge 1<span class="zh">基础知识(一)</span></span><span class="chapter-count">23 cards</span></div><div class="cards"><div class="card "><div class="card-inner"><div class="card-face card-front"><div class="term">alternate</div><div class="hint">click to flip</div></div><div class="card-face card-back"><div class="back-term">alternate</div>
 <div class="def"><span class="label">释义</span>adj. 交替的，轮流的</div></div></div></div>
 <div class="card "><div class="card-inner"><div class="card-face card-front"><div class="term">apparatus</div><div class="hint">click to flip</div></div><div class="card-face card-back"><div class="back-term">apparatus</div>
 <div class="def"><span class="label">释义</span>n. 仪器，装置，设备</div></div></div></div>
@@ -369,7 +369,7 @@ body.dark .browse-toggle:hover { border-color: #56626b; }
 <div class="tip"><span class="label">点拨</span>如果两个变量成反比例关系，那么它们的乘积为定值。</div></div></div></div>
 <div class="card "><div class="card-inner"><div class="card-face card-front"><div class="term">magnitude</div><div class="hint">click to flip</div></div><div class="card-face card-back"><div class="back-term">magnitude</div>
 <div class="def"><span class="label">释义</span>n. 大小，量级</div></div></div></div></div></div>
-<div class="chapter" id="list-2"><div class="chapter-head"><span class="chapter-num" style="background:#9c7f7c">2</span><span class="chapter-title">General Knowledge 2<span class="zh">基础知识(二)</span></span><span class="chapter-count">23 cards</span></div><div class="cards"><div class="card "><div class="card-inner"><div class="card-face card-front"><div class="term">mechanism</div><div class="hint">click to flip</div></div><div class="card-face card-back"><div class="back-term">mechanism</div>
+<div class="chapter" id="list-2"><div class="chapter-head"><span class="chapter-num" style="background:#8fc4a9">2</span><span class="chapter-title">General Knowledge 2<span class="zh">基础知识(二)</span></span><span class="chapter-count">23 cards</span></div><div class="cards"><div class="card "><div class="card-inner"><div class="card-face card-front"><div class="term">mechanism</div><div class="hint">click to flip</div></div><div class="card-face card-back"><div class="back-term">mechanism</div>
 <div class="def"><span class="label">释义</span>n. 机械装置；方法，机制</div></div></div></div>
 <div class="card "><div class="card-inner"><div class="card-face card-front"><div class="term">micrometer</div><div class="hint">click to flip</div></div><div class="card-face card-back"><div class="back-term">micrometer</div>
 <div class="def"><span class="label">释义</span>n. 测微仪</div>
@@ -420,7 +420,7 @@ body.dark .browse-toggle:hover { border-color: #56626b; }
 <div class="def"><span class="label">释义</span>n. 真空</div></div></div></div>
 <div class="card "><div class="card-inner"><div class="card-face card-front"><div class="term">vertically</div><div class="hint">click to flip</div></div><div class="card-face card-back"><div class="back-term">vertically</div>
 <div class="def"><span class="label">释义</span>adv. 垂直地</div></div></div></div></div></div>
-<div class="chapter" id="list-3"><div class="chapter-head"><span class="chapter-num" style="background:#8a9679">3</span><span class="chapter-title">Kinematics &amp; Dynamics 1<span class="zh">运动学 · 动力学(一)</span></span><span class="chapter-count">16 cards</span></div><div class="cards"><div class="card quantity vector"><div class="card-inner"><div class="card-face card-front"><div class="term">acceleration</div><div class="hint">click to flip</div></div><div class="card-face card-back"><div class="back-term">acceleration</div>
+<div class="chapter" id="list-3"><div class="chapter-head"><span class="chapter-num" style="background:#e0bd7f">3</span><span class="chapter-title">Kinematics &amp; Dynamics 1<span class="zh">运动学 · 动力学(一)</span></span><span class="chapter-count">16 cards</span></div><div class="cards"><div class="card quantity vector"><div class="card-inner"><div class="card-face card-front"><div class="term">acceleration</div><div class="hint">click to flip</div></div><div class="card-face card-back"><div class="back-term">acceleration</div>
 <div class="qbadge-line vector">Vector</div>
 <div class="def"><span class="label">释义</span>n. 加速度</div>
 <div class="tip"><span class="label">点拨</span>指速度的变化率。</div></div></div></div>
@@ -467,7 +467,7 @@ body.dark .browse-toggle:hover { border-color: #56626b; }
 <div class="def"><span class="label">释义</span>v. 施加</div></div></div></div>
 <div class="card "><div class="card-inner"><div class="card-face card-front"><div class="term">free-body diagram</div><div class="hint">click to flip</div></div><div class="card-face card-back"><div class="back-term">free-body diagram</div>
 <div class="def"><span class="label">释义</span>受力分析图</div></div></div></div></div></div>
-<div class="chapter" id="list-4"><div class="chapter-head"><span class="chapter-num" style="background:#8b8499">4</span><span class="chapter-title">Dynamics 2<span class="zh">动力学(二)</span></span><span class="chapter-count">17 cards</span></div><div class="cards"><div class="card quantity vector"><div class="card-inner"><div class="card-face card-front"><div class="term">friction</div><div class="hint">click to flip</div></div><div class="card-face card-back"><div class="back-term">friction</div>
+<div class="chapter" id="list-4"><div class="chapter-head"><span class="chapter-num" style="background:#a393d1">4</span><span class="chapter-title">Dynamics 2<span class="zh">动力学(二)</span></span><span class="chapter-count">17 cards</span></div><div class="cards"><div class="card quantity vector"><div class="card-inner"><div class="card-face card-front"><div class="term">friction</div><div class="hint">click to flip</div></div><div class="card-face card-back"><div class="back-term">friction</div>
 <div class="qbadge-line vector">Vector</div>
 <div class="def"><span class="label">释义</span>n. 摩擦力</div></div></div></div>
 <div class="card "><div class="card-inner"><div class="card-face card-front"><div class="term">gravitational</div><div class="hint">click to flip</div></div><div class="card-face card-back"><div class="back-term">gravitational</div>
@@ -515,7 +515,7 @@ body.dark .browse-toggle:hover { border-color: #56626b; }
 <div class="card quantity vector"><div class="card-inner"><div class="card-face card-front"><div class="term">tension</div><div class="hint">click to flip</div></div><div class="card-face card-back"><div class="back-term">tension</div>
 <div class="qbadge-line vector">Vector</div>
 <div class="def"><span class="label">释义</span>n. 拉力</div></div></div></div></div></div>
-<div class="chapter" id="list-5"><div class="chapter-head"><span class="chapter-num" style="background:#a3946f">5</span><span class="chapter-title">Fluids and Materials<span class="zh">流体与材料</span></span><span class="chapter-count">20 cards</span></div><div class="cards"><div class="card "><div class="card-inner"><div class="card-face card-front"><div class="term">aluminium</div><div class="hint">click to flip</div></div><div class="card-face card-back"><div class="back-term">aluminium</div>
+<div class="chapter" id="list-5"><div class="chapter-head"><span class="chapter-num" style="background:#eda07f">5</span><span class="chapter-title">Fluids and Materials<span class="zh">流体与材料</span></span><span class="chapter-count">20 cards</span></div><div class="cards"><div class="card "><div class="card-inner"><div class="card-face card-front"><div class="term">aluminium</div><div class="hint">click to flip</div></div><div class="card-face card-back"><div class="back-term">aluminium</div>
 <div class="def"><span class="label">释义</span>n. 铝；adj. 铝的</div></div></div></div>
 <div class="card "><div class="card-inner"><div class="card-face card-front"><div class="term">compression</div><div class="hint">click to flip</div></div><div class="card-face card-back"><div class="back-term">compression</div>
 <div class="def"><span class="label">释义</span>n. 压力；（波的）密部</div></div></div></div>
@@ -573,7 +573,7 @@ body.dark .browse-toggle:hover { border-color: #56626b; }
 <div class="qbadge-line scalar">Scalar</div>
 <div class="def"><span class="label">释义</span>杨氏模量</div>
 <div class="tip"><span class="label">点拨</span>指应力和应变的比值，是衡量材料抵抗力而不产生形变的能力。</div></div></div></div></div></div>
-<div class="chapter" id="list-6"><div class="chapter-head"><span class="chapter-num" style="background:#7c998e">6</span><span class="chapter-title">Waves<span class="zh">波</span></span><span class="chapter-count">31 cards</span></div><div class="cards"><div class="card quantity scalar"><div class="card-inner"><div class="card-face card-front"><div class="term">amplitude</div><div class="hint">click to flip</div></div><div class="card-face card-back"><div class="back-term">amplitude</div>
+<div class="chapter" id="list-6"><div class="chapter-head"><span class="chapter-num" style="background:#8fb5d8">6</span><span class="chapter-title">Waves<span class="zh">波</span></span><span class="chapter-count">31 cards</span></div><div class="cards"><div class="card quantity scalar"><div class="card-inner"><div class="card-face card-front"><div class="term">amplitude</div><div class="hint">click to flip</div></div><div class="card-face card-back"><div class="back-term">amplitude</div>
 <div class="qbadge-line scalar">Scalar</div>
 <div class="def"><span class="label">释义</span>n. 振幅</div>
 <div class="tip"><span class="label">点拨</span>指平衡位置到波峰或者波谷的距离。</div></div></div></div>
@@ -656,7 +656,7 @@ body.dark .browse-toggle:hover { border-color: #56626b; }
 <div class="qbadge-line scalar">Scalar</div>
 <div class="def"><span class="label">释义</span>n. 波长</div>
 <div class="tip"><span class="label">点拨</span>指波在一个振动周期内传播的距离。</div></div></div></div></div></div>
-<div class="chapter" id="list-7"><div class="chapter-head"><span class="chapter-num" style="background:#967e92">7</span><span class="chapter-title">Electric Circuits<span class="zh">电路</span></span><span class="chapter-count">23 cards</span></div><div class="cards"><div class="card "><div class="card-inner"><div class="card-face card-front"><div class="term">alternating current</div><div class="hint">click to flip</div></div><div class="card-face card-back"><div class="back-term">alternating current</div>
+<div class="chapter" id="list-7"><div class="chapter-head"><span class="chapter-num" style="background:#d193bd">7</span><span class="chapter-title">Electric Circuits<span class="zh">电路</span></span><span class="chapter-count">23 cards</span></div><div class="cards"><div class="card "><div class="card-inner"><div class="card-face card-front"><div class="term">alternating current</div><div class="hint">click to flip</div></div><div class="card-face card-back"><div class="back-term">alternating current</div>
 <div class="def"><span class="label">释义</span>交流电</div>
 <div class="tip"><span class="label">点拨</span>指电流方向随时间进行周期性变化的电流。</div></div></div></div>
 <div class="card "><div class="card-inner"><div class="card-face card-front"><div class="term">ammeter</div><div class="hint">click to flip</div></div><div class="card-face card-back"><div class="back-term">ammeter</div>
@@ -717,7 +717,7 @@ body.dark .browse-toggle:hover { border-color: #56626b; }
 <div class="tip"><span class="label">点拨</span>指单位电荷上具有的能量。</div></div></div></div>
 <div class="card "><div class="card-inner"><div class="card-face card-front"><div class="term">voltmeter</div><div class="hint">click to flip</div></div><div class="card-face card-back"><div class="back-term">voltmeter</div>
 <div class="def"><span class="label">释义</span>n. 电压表，伏特计</div></div></div></div></div></div>
-<div class="chapter" id="list-8"><div class="chapter-head"><span class="chapter-num" style="background:#c08974">8</span><span class="chapter-title">Advanced Mechanics · Thermodynamics · Electromagnetism<span class="zh">进阶力学 · 热力学 · 电磁学</span></span><span class="chapter-count">29 cards</span></div><div class="cards"><div class="card "><div class="card-inner"><div class="card-face card-front"><div class="term">angular</div><div class="hint">click to flip</div></div><div class="card-face card-back"><div class="back-term">angular</div>
+<div class="chapter" id="list-8"><div class="chapter-head"><span class="chapter-num" style="background:#e07d99">8</span><span class="chapter-title">Advanced Mechanics · Thermodynamics · Electromagnetism<span class="zh">进阶力学 · 热力学 · 电磁学</span></span><span class="chapter-count">29 cards</span></div><div class="cards"><div class="card "><div class="card-inner"><div class="card-face card-front"><div class="term">angular</div><div class="hint">click to flip</div></div><div class="card-face card-back"><div class="back-term">angular</div>
 <div class="def"><span class="label">释义</span>adj. 角度的</div></div></div></div>
 <div class="card "><div class="card-inner"><div class="card-face card-front"><div class="term">centripetal</div><div class="hint">click to flip</div></div><div class="card-face card-back"><div class="back-term">centripetal</div>
 <div class="def"><span class="label">释义</span>adj. 向心的</div></div></div></div>
@@ -790,7 +790,7 @@ body.dark .browse-toggle:hover { border-color: #56626b; }
 <div class="card "><div class="card-inner"><div class="card-face card-front"><div class="term">thermionic emission</div><div class="hint">click to flip</div></div><div class="card-face card-back"><div class="back-term">thermionic emission</div>
 <div class="def"><span class="label">释义</span>热电子发射</div>
 <div class="tip"><span class="label">点拨</span>指全属被加热之后会有电子从其表面发射出未的现象。</div></div></div></div></div></div>
-<div class="chapter" id="list-9"><div class="chapter-head"><span class="chapter-num" style="background:#93a382">9</span><span class="chapter-title">Modern Physics 1<span class="zh">近代物理学(一)</span></span><span class="chapter-count">23 cards</span></div><div class="cards"><div class="card "><div class="card-inner"><div class="card-face card-front"><div class="term">annihilate</div><div class="hint">click to flip</div></div><div class="card-face card-back"><div class="back-term">annihilate</div>
+<div class="chapter" id="list-9"><div class="chapter-head"><span class="chapter-num" style="background:#7abba4">9</span><span class="chapter-title">Modern Physics 1<span class="zh">近代物理学(一)</span></span><span class="chapter-count">23 cards</span></div><div class="cards"><div class="card "><div class="card-inner"><div class="card-face card-front"><div class="term">annihilate</div><div class="hint">click to flip</div></div><div class="card-face card-back"><div class="back-term">annihilate</div>
 <div class="def"><span class="label">释义</span>v. 湮灭</div>
 <div class="tip"><span class="label">点拨</span>正反物质相遇时发生的反应。</div></div></div></div>
 <div class="card "><div class="card-inner"><div class="card-face card-front"><div class="term">antimatter</div><div class="hint">click to flip</div></div><div class="card-face card-back"><div class="back-term">antimatter</div>
@@ -853,7 +853,7 @@ body.dark .browse-toggle:hover { border-color: #56626b; }
 <div class="tip"><span class="label">点拨</span>质子和中子的统称。</div></div></div></div>
 <div class="card "><div class="card-inner"><div class="card-face card-front"><div class="term">nucleus</div><div class="hint">click to flip</div></div><div class="card-face card-back"><div class="back-term">nucleus</div>
 <div class="def"><span class="label">释义</span>n. (pl. nuclei)原子核</div></div></div></div></div></div>
-<div class="chapter" id="list-10"><div class="chapter-head"><span class="chapter-num" style="background:#9891ab">10</span><span class="chapter-title">Modern Physics 2 · Astrophysics<span class="zh">近代物理学(二) · 天体物理学</span></span><span class="chapter-count">24 cards</span></div><div class="cards"><div class="card "><div class="card-inner"><div class="card-face card-front"><div class="term">photoelectric effect</div><div class="hint">click to flip</div></div><div class="card-face card-back"><div class="back-term">photoelectric effect</div>
+<div class="chapter" id="list-10"><div class="chapter-head"><span class="chapter-num" style="background:#b092dc">10</span><span class="chapter-title">Modern Physics 2 · Astrophysics<span class="zh">近代物理学(二) · 天体物理学</span></span><span class="chapter-count">24 cards</span></div><div class="cards"><div class="card "><div class="card-inner"><div class="card-face card-front"><div class="term">photoelectric effect</div><div class="hint">click to flip</div></div><div class="card-face card-back"><div class="back-term">photoelectric effect</div>
 <div class="def"><span class="label">释义</span>光电效应</div>
 <div class="tip"><span class="label">点拨</span>光电效应中，金属板在被光照射后，电子从中逸出。</div></div></div></div>
 <div class="card "><div class="card-inner"><div class="card-face card-front"><div class="term">photon</div><div class="hint">click to flip</div></div><div class="card-face card-back"><div class="back-term">photon</div>

@@ -30,7 +30,7 @@ TOPICS = _mod.TOPICS
 
 DATA_DIR = "edexcel-data"
 PNG_DIR = "edexcel-png"
-OUT = "edexcel-student.html"
+OUT = "edexcel-teaching.html"
 
 # Morandi (muted, greyish) palette for the 7 topics
 TOPIC_COLORS = {

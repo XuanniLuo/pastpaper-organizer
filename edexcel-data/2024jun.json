@@ -11,7 +11,10 @@
       "ms_pdf": "edexcel-ms/2024jun_M01.pdf",
       "code": 5,
       "topic_name": "Work, Energy & Power",
-      "topic_name_zh": "功、能量与功率"
+      "topic_name_zh": "功、能量与功率",
+      "types": [
+        "mcq"
+      ]
     },
     {
       "qnum": 2,
@@ -22,7 +25,10 @@
       "ms_pdf": "edexcel-ms/2024jun_M02.pdf",
       "code": 1,
       "topic_name": "Motion, Units & Kinematics",
-      "topic_name_zh": "运动学·单位·矢量"
+      "topic_name_zh": "运动学·单位·矢量",
+      "types": [
+        "mcq"
+      ]
     },
     {
       "qnum": 3,
@@ -33,7 +39,10 @@
       "ms_pdf": "edexcel-ms/2024jun_M03.pdf",
       "code": 6,
       "topic_name": "Fluids, Viscosity & Terminal Velocity",
-      "topic_name_zh": "材料·流体·终端速度"
+      "topic_name_zh": "材料·流体·终端速度",
+      "types": [
+        "mcq"
+      ]
     },
     {
       "qnum": 4,
@@ -44,7 +53,10 @@
       "ms_pdf": "edexcel-ms/2024jun_M04.pdf",
       "code": 1,
       "topic_name": "Motion, Units & Kinematics",
-      "topic_name_zh": "运动学·单位·矢量"
+      "topic_name_zh": "运动学·单位·矢量",
+      "types": [
+        "mcq"
+      ]
     },
     {
       "qnum": 5,
@@ -55,7 +67,10 @@
       "ms_pdf": "edexcel-ms/2024jun_M05.pdf",
       "code": 7,
       "topic_name": "Stress, Strain, Hooke's Law & Young Modulus",
-      "topic_name_zh": "材料·固体·胡克定律"
+      "topic_name_zh": "材料·固体·胡克定律",
+      "types": [
+        "mcq"
+      ]
     },
     {
       "qnum": 6,
@@ -66,7 +81,10 @@
       "ms_pdf": "edexcel-ms/2024jun_M06.pdf",
       "code": 7,
       "topic_name": "Stress, Strain, Hooke's Law & Young Modulus",
-      "topic_name_zh": "材料·固体·胡克定律"
+      "topic_name_zh": "材料·固体·胡克定律",
+      "types": [
+        "mcq"
+      ]
     },
     {
       "qnum": 7,
@@ -77,7 +95,10 @@
       "ms_pdf": "edexcel-ms/2024jun_M07.pdf",
       "code": 3,
       "topic_name": "Moments & Centre of Gravity",
-      "topic_name_zh": "力矩与重心"
+      "topic_name_zh": "力矩与重心",
+      "types": [
+        "mcq"
+      ]
     },
     {
       "qnum": 8,
@@ -88,7 +109,10 @@
       "ms_pdf": "edexcel-ms/2024jun_M08.pdf",
       "code": 1,
       "topic_name": "Motion, Units & Kinematics",
-      "topic_name_zh": "运动学·单位·矢量"
+      "topic_name_zh": "运动学·单位·矢量",
+      "types": [
+        "mcq"
+      ]
     },
     {
       "qnum": 9,
@@ -99,7 +123,10 @@
       "ms_pdf": "edexcel-ms/2024jun_M09.pdf",
       "code": 7,
       "topic_name": "Stress, Strain, Hooke's Law & Young Modulus",
-      "topic_name_zh": "材料·固体·胡克定律"
+      "topic_name_zh": "材料·固体·胡克定律",
+      "types": [
+        "mcq"
+      ]
     },
     {
       "qnum": 10,
@@ -110,7 +137,10 @@
       "ms_pdf": "edexcel-ms/2024jun_M10.pdf",
       "code": 2,
       "topic_name": "Forces & Newton's Laws",
-      "topic_name_zh": "力与牛顿定律"
+      "topic_name_zh": "力与牛顿定律",
+      "types": [
+        "mcq"
+      ]
     },
     {
       "qnum": 11,
@@ -121,7 +151,11 @@
       "ms_pdf": "edexcel-ms/2024jun_M11.pdf",
       "code": 5,
       "topic_name": "Work, Energy & Power",
-      "topic_name_zh": "功、能量与功率"
+      "topic_name_zh": "功、能量与功率",
+      "types": [
+        "show_that",
+        "calculate"
+      ]
     },
     {
       "qnum": 12,
@@ -132,7 +166,11 @@
       "ms_pdf": "edexcel-ms/2024jun_M12.pdf",
       "code": 6,
       "topic_name": "Fluids, Viscosity & Terminal Velocity",
-      "topic_name_zh": "材料·流体·终端速度"
+      "topic_name_zh": "材料·流体·终端速度",
+      "types": [
+        "calculate",
+        "explain"
+      ]
     },
     {
       "qnum": 13,
@@ -143,7 +181,11 @@
       "ms_pdf": "edexcel-ms/2024jun_M13.pdf",
       "code": 1,
       "topic_name": "Motion, Units & Kinematics",
-      "topic_name_zh": "运动学·单位·矢量"
+      "topic_name_zh": "运动学·单位·矢量",
+      "types": [
+        "show_that",
+        "deduce"
+      ]
     },
     {
       "qnum": 14,
@@ -154,7 +196,12 @@
       "ms_pdf": "edexcel-ms/2024jun_M14.pdf",
       "code": 6,
       "topic_name": "Fluids, Viscosity & Terminal Velocity",
-      "topic_name_zh": "材料·流体·终端速度"
+      "topic_name_zh": "材料·流体·终端速度",
+      "types": [
+        "state",
+        "explain",
+        "deduce"
+      ]
     },
     {
       "qnum": 15,
@@ -165,7 +212,12 @@
       "ms_pdf": "edexcel-ms/2024jun_M15.pdf",
       "code": 4,
       "topic_name": "Momentum & Impulse",
-      "topic_name_zh": "动量与冲量"
+      "topic_name_zh": "动量与冲量",
+      "types": [
+        "show_that",
+        "determine",
+        "explain"
+      ]
     },
     {
       "qnum": 16,
@@ -176,7 +228,11 @@
       "ms_pdf": "edexcel-ms/2024jun_M16.pdf",
       "code": 7,
       "topic_name": "Stress, Strain, Hooke's Law & Young Modulus",
-      "topic_name_zh": "材料·固体·胡克定律"
+      "topic_name_zh": "材料·固体·胡克定律",
+      "types": [
+        "describe",
+        "calculate"
+      ]
     },
     {
       "qnum": 17,
@@ -187,7 +243,11 @@
       "ms_pdf": "edexcel-ms/2024jun_M17.pdf",
       "code": 1,
       "topic_name": "Motion, Units & Kinematics",
-      "topic_name_zh": "运动学·单位·矢量"
+      "topic_name_zh": "运动学·单位·矢量",
+      "types": [
+        "show_that",
+        "deduce"
+      ]
     },
     {
       "qnum": 18,
@@ -198,7 +258,11 @@
       "ms_pdf": "edexcel-ms/2024jun_M18.pdf",
       "code": 3,
       "topic_name": "Moments & Centre of Gravity",
-      "topic_name_zh": "力矩与重心"
+      "topic_name_zh": "力矩与重心",
+      "types": [
+        "calculate",
+        "explain"
+      ]
     },
     {
       "qnum": 19,
@@ -209,7 +273,12 @@
       "ms_pdf": "edexcel-ms/2024jun_M19.pdf",
       "code": 2,
       "topic_name": "Forces & Newton's Laws",
-      "topic_name_zh": "力与牛顿定律"
+      "topic_name_zh": "力与牛顿定律",
+      "types": [
+        "determine",
+        "explain",
+        "draw"
+      ]
     }
   ]
 }

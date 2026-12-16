@@ -1,12 +1,12 @@
 # -*- coding: utf-8 -*-
 """
-Build the IGCSE 0625 section and inject it into main.html.
+Build a standalone IGCSE 0625 question-organizer page (igcse-0625.html).
 
 Reads all sliced/categorized IGCSE JSONs (MCQ Paper 2 + Theory Paper 4) and:
   1. emits the IGCSE syllabus + question data as JS,
   2. emits an IGCSE year x paper grid + panels (HTML),
   3. emits IGCSE render functions (JS),
-  4. inserts the whole block into main.html (backing up the original first).
+  4. wraps it all in a full page, reusing the shared CSS from cie-9702.html.
 
 Usage:
     python build_igcse_section.py
@@ -19,7 +19,8 @@ import re
 from igcse_syllabus import SYLLABUS, SUB_LABELS, TOPIC_TITLES
 from igcse_syllabus_points import SUBSUBS
 
-MAIN = "main.html"
+CSS_SOURCE = "cie-9702.html"
+OUT = "igcse-0625.html"
 
 
 # ---------------------------------------------------------------------------
@@ -433,71 +434,8 @@ def data_js(mcq_by_year, answer_key, theory_by_year):
     )
 
 
-def main():
-    mcq_by_year, answer_key = load_mcq()
-    theory_by_year = load_theory()
-
-    years = sorted(set(list(mcq_by_year) + list(theory_by_year)), reverse=True)
-
-    # render calls
-    render_calls = []
-    for y in years:
-        if y in mcq_by_year:
-            render_calls.append("if (igcseMcqData['%s']) renderIgcseMcqPanel('igcse-mcq-%s', igcseMcqData['%s']);" % (y, y, y))
-        if y in theory_by_year:
-            render_calls.append("if (igcseTheoryData['%s']) renderIgcseTheoryPanel('igcse-theory-%s', igcseTheoryData['%s']);" % (y, y, y))
-    # (no auto-show: IGCSE panels stay collapsed until a cell is clicked)
-
-    section_html = html_section(mcq_by_year, theory_by_year)
-
-    js_block = (
-        "<!-- IGCSE SCRIPT START -->\n"
-        "<script>\n"
-        + data_js(mcq_by_year, answer_key, theory_by_year)
-        + "\n"
-        + RENDER_JS
-        + "\n// initial render\n"
-        + "\n".join(render_calls)
-        + "\n</script>\n"
-        "<!-- IGCSE SCRIPT END -->\n"
-    )
-
-    # read main.html
-    with open(MAIN, encoding="utf-8") as f:
-        html = f.read()
-
-    # Scope the 9702 grid click handler to its own grid so it doesn't also
-    # attach to the IGCSE grid's .gp-cell elements.
-    html = html.replace(
-        "document.querySelectorAll('.gp-cell').forEach(function(cell) {",
-        "document.querySelectorAll('#year-paper-grid .gp-cell').forEach(function(cell) {", 1)
-
-    # backup
-    if not os.path.exists(MAIN + ".bak2"):
-        import shutil
-        shutil.copy(MAIN, MAIN + ".bak2")
-
-    # remove any previously injected IGCSE block
-    html = re.sub(r"<!-- IGCSE SECTION START -->.*?<!-- IGCSE SECTION END -->", "", html, flags=re.DOTALL)
-
-    # insert HTML section before the footer, JS block before </body>
-    footer_marker = '<div class="footer">'
-    body_marker = '</body>'
-
-    html_section_block = (
-        "<!-- IGCSE SECTION START -->\n" + section_html + "\n<!-- IGCSE SECTION END -->\n"
-    )
-    if footer_marker in html:
-        html = html.replace(footer_marker, html_section_block + footer_marker, 1)
-    else:
-        html = html.replace(body_marker, html_section_block + body_marker, 1)
-
-    html = re.sub(r"<!-- IGCSE SCRIPT START -->.*?<!-- IGCSE SCRIPT END -->",
-                  "", html, flags=re.DOTALL)
-    html = html.replace(body_marker, js_block + "\n" + body_marker, 1)
-
-    # add a small CSS block for the IGCSE divider
-    css = (
+def igcse_css():
+    return (
         "<style>"
         "#igcse-grid{grid-template-columns:78px repeat(2,1fr);}"
         "@media (max-width:560px){#igcse-grid{grid-template-columns:54px repeat(2,1fr);}}"
@@ -528,13 +466,102 @@ def main():
         "body.dark .syl-points li{color:#a9a49a;}"
         "</style>"
     )
-    if ".igcse-divider{" not in html:
-        html = html.replace("</head>", css + "\n</head>", 1)
 
-    with open(MAIN, "w", encoding="utf-8") as f:
-        f.write(html)
 
-    print("Injected IGCSE section into", MAIN)
+def extract_shared_css():
+    with open(CSS_SOURCE, encoding="utf-8") as f:
+        html = f.read()
+    m = re.search(r"<style>.*?</style>", html, flags=re.DOTALL)
+    if not m:
+        raise SystemExit("ERROR: no <style> block found in " + CSS_SOURCE)
+    return m.group(0)
+
+
+def main():
+    mcq_by_year, answer_key = load_mcq()
+    theory_by_year = load_theory()
+
+    years = sorted(set(list(mcq_by_year) + list(theory_by_year)), reverse=True)
+
+    render_calls = []
+    for y in years:
+        if y in mcq_by_year:
+            render_calls.append("if (igcseMcqData['%s']) renderIgcseMcqPanel('igcse-mcq-%s', igcseMcqData['%s']);" % (y, y, y))
+        if y in theory_by_year:
+            render_calls.append("if (igcseTheoryData['%s']) renderIgcseTheoryPanel('igcse-theory-%s', igcseTheoryData['%s']);" % (y, y, y))
+
+    section_html = html_section(mcq_by_year, theory_by_year)
+
+    js_block = (
+        "<!-- IGCSE SCRIPT START -->\n"
+        "<script>\n"
+        + data_js(mcq_by_year, answer_key, theory_by_year)
+        + "\n"
+        + RENDER_JS
+        + "\n// initial render\n"
+        + "\n".join(render_calls)
+        + "\n</script>\n"
+        "<!-- IGCSE SCRIPT END -->\n"
+    )
+
+    shared_css = extract_shared_css()
+    css = igcse_css()
+
+    theme_script = "<script>try{if(localStorage.getItem('ppTheme')==='dark')document.body.classList.add('dark');}catch(e){}</script>"
+
+    header = (
+        '<a href="mainpage.html" class="dashboard-fab" style="text-decoration:none;display:inline-block;">&#8592; Main</a>\n'
+        '<button type="button" id="theme-toggle" class="theme-toggle" title="Toggle night mode">&#127769;</button>\n'
+        '<div class="header">\n'
+        '  <h1>IGCSE Physics 0625 &mdash; Question Organizer</h1>\n'
+        '  <p>luoxuanni98@gmail.com</p>\n'
+        '</div>\n'
+    )
+
+    footer = '<div class="footer">Based on Cambridge IGCSE Physics (0625) Syllabus</div>'
+
+    theme_js = (
+        '<script>\n'
+        'var themeToggleBtn = document.getElementById("theme-toggle");\n'
+        'function applyTheme(mode) {\n'
+        '  document.body.classList.toggle("dark", mode === "dark");\n'
+        '  if (themeToggleBtn) themeToggleBtn.textContent = mode === "dark" ? "\\u2600\\uFE0F" : "\\uD83C\\uDF19";\n'
+        '  try { localStorage.setItem("ppTheme", mode); } catch (e) {}\n'
+        '}\n'
+        'if (themeToggleBtn) {\n'
+        '  themeToggleBtn.addEventListener("click", function() {\n'
+        '    applyTheme(document.body.classList.contains("dark") ? "light" : "dark");\n'
+        '  });\n'
+        '  applyTheme(document.body.classList.contains("dark") ? "dark" : "light");\n'
+        '}\n'
+        '</script>\n'
+    )
+
+    page = (
+        '<!DOCTYPE html>\n'
+        '<html lang="en">\n'
+        '<head>\n'
+        '<meta charset="UTF-8">\n'
+        '<meta name="viewport" content="width=device-width, initial-scale=1.0">\n'
+        '<title>IGCSE Physics 0625 &mdash; Question Organizer</title>\n'
+        + shared_css + "\n"
+        + css + "\n"
+        '</head>\n'
+        '<body>\n'
+        + theme_script + "\n"
+        + header + "\n"
+        + section_html + "\n"
+        + footer + "\n"
+        + theme_js + "\n"
+        + js_block + "\n"
+        '</body>\n'
+        '</html>\n'
+    )
+
+    with open(OUT, "w", encoding="utf-8") as f:
+        f.write(page)
+
+    print("Wrote", OUT)
     print("  MCQ papers:", {y: len(mcq_by_year[y]) for y in mcq_by_year})
     print("  Theory papers:", {y: len(theory_by_year[y]) for y in theory_by_year})
     print("  Answer key entries:", len(answer_key))

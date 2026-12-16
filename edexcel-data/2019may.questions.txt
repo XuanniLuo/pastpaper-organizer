@@ -1,4 +1,4 @@
-===== 2019jun Q1 (mcq) =====
+===== 2019may Q1 (mcq) =====
 TE IN THIS AREA 
 1 Quantities in physics are classified as either vectors or scalars.
  
@@ -18,7 +18,7 @@ D kg mí
 (Total for Question 1 = 1 mark)
 
 
-===== 2019jun Q2 (mcq) =====
+===== 2019may Q2 (mcq) =====
 DO NOT WRITE IN THIS AREA 
 2  Once in orbit above the Earth’s atmosphere, the engines on a space rocket are switched off.
  
@@ -41,7 +41,7 @@ changing velocity
 (Total for Question 2 = 1 mark)
 
 
-===== 2019jun Q3 (mcq) =====
+===== 2019may Q3 (mcq) =====
 EA 
 DO NOT WRITE IN THIS AREA
 3  $VSKHUHRIZHLJKW1IORDWVLQZDWHUZLWKòRILWVYROXPHEHQHDWKWKHVXUIDFH
@@ -65,7 +65,7 @@ D ¼ ×1
 (Total for Question 3 = 1 mark)
 
 
-===== 2019jun Q4 (mcq) =====
+===== 2019may Q4 (mcq) =====
 ITE IN THIS AREA 
 DO NOT WRITE IN THIS A
 4 $EDOOUROOVRIIDWDEOHZLWKDKRUL]RQWDOYHORFLW\RIPVí.  The ball takes 0.9 s to reach 
@@ -94,7 +94,7 @@ D ×ò×× 0.9)
 (Total for Question 4 = 1 mark)
 
 
-===== 2019jun Q5 (mcq) =====
+===== 2019may Q5 (mcq) =====
 DO NOT WRITE IN THIS ARE
 5 A sample of sea water is collected using a beaker.  The sample contains some particles of 
 sand which settle at the bottom of the beaker.
@@ -115,7 +115,7 @@ D lower viscosity of the sea water
 (Total for Question 5 = 1 mark)
 
 
-===== 2019jun Q6 (mcq) =====
+===== 2019may Q6 (mcq) =====
 DO NOT WRITE IN THIS AREA 
 DO NOT
 6  A graph of stress ı against strain İ, up to the breaking point, is drawn for four samples of 
@@ -143,7 +143,7 @@ D
 (Total for Question 6 = 1 mark)
 
 
-===== 2019jun Q7 (mcq) =====
+===== 2019may Q7 (mcq) =====
 DO NOT WRITE IN THIS AREA
 7 $ZDWHUSXPSFDXVHVJRIZDWHUWREHHMHFWHGIURPWKHQR]]OHRIDJDUGHQKRVHHDFK
 VHFRQGDWDYHORFLW\RIPVí.
@@ -179,7 +179,7 @@ D 0 2
 (Total for Question 7 = 1 mark)
 
 
-===== 2019jun Q8 (mcq) =====
+===== 2019may Q8 (mcq) =====
 DO NOT WRITE IN THIS AREA 
 8 A model rocket is launched and moves vertically upwards while still burning fuel to give 
 a constant upwards thrust.  The fuel runs out, and the rocket reaches the maximum height 
@@ -215,7 +215,7 @@ D
 (Total for Question 8 = 1 mark)
 
 
-===== 2019jun Q9 (mcq) =====
+===== 2019may Q9 (mcq) =====
 DO NOT WRITE IN THIS AREA 
 DO NOT WRITE IN THIS AREA 
 DO NOT
@@ -238,7 +238,7 @@ starting point?
 (Total for Question 9 = 1 mark)
 
 
-===== 2019jun Q10 (mcq) =====
+===== 2019may Q10 (mcq) =====
 O NOT WRITE IN THIS AREA
 10 A lift moves upwards from rest with an acceleration a.  A student of mass 70 kg standing 
 LQWKHOLIWH[HUWVDIRUFHRI1RQWKHIORRURIWKHOLIW
@@ -259,7 +259,7 @@ D 70gí a
 (Total for Question 10 = 1 mark)
 
 
-===== 2019jun Q11 (structured) =====
+===== 2019may Q11 (structured) =====
 O NOT WRITE IN THIS AREA 
 DO NOT WRITE IN THIS AREA 
 DO NOT WRITE IN T
@@ -289,7 +289,7 @@ lower velocity.
 (Total for Question 11 = 4 marks)
 
 
-===== 2019jun Q12 (structured) =====
+===== 2019may Q12 (structured) =====
 S AREA 
 DO NOT WRITE IN THIS AREA 
 DO NOT WRITE IN THIS AREA
@@ -319,7 +319,7 @@ Determine whether the maximum efficiency of the machine was greater than 90%.
 (Total for Question 12 = 4 marks)
 
 
-===== 2019jun Q13 (structured) =====
+===== 2019may Q13 (structured) =====
 10
 *P61472RRA01028*
 DO NOT WRITE IN THIS AREA 
@@ -408,7 +408,7 @@ ZKHQGUDZLQJWKHGLVSODFHPHQWWLPHJUDSK
 (Total for Question 13 = 8 marks)
 
 
-===== 2019jun Q14 (structured) =====
+===== 2019may Q14 (structured) =====
 12
 *P61472RRA01228*
 DO NOT WRITE IN THIS AREA 
@@ -475,7 +475,7 @@ firework using the estimated data.
 (Total for Question 14 = 8 marks)
 
 
-===== 2019jun Q15 (structured) =====
+===== 2019may Q15 (structured) =====
 14
 *P61472RRA01428*
 DO NOT WRITE IN THIS AREA 
@@ -551,7 +551,7 @@ T =  .......................................................
 (Total for Question 15 = 7 marks)
 
 
-===== 2019jun Q16 (structured) =====
+===== 2019may Q16 (structured) =====
 16
 *P61472RRA01628*
 DO NOT WRITE IN THIS AREA 
@@ -644,7 +644,7 @@ Young modulus of copper = ......................................................
  (Total for Question 16 = 13 marks)
 
 
-===== 2019jun Q17 (structured) =====
+===== 2019may Q17 (structured) =====
 19
 *P61472RRA01928*
 Turn over    
@@ -762,7 +762,7 @@ Comment on the manufacturers’ recommendation.  Your answer should include calc
 (Total for Question 17 = 13 marks)
 
 
-===== 2019jun Q18 (structured) =====
+===== 2019may Q18 (structured) =====
 22
 *P61472RRA02228*
 DO NOT WRITE IN THIS AREA 

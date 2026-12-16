@@ -1,4 +1,4 @@
-===== 2026jun Q1 (mcq) =====
+===== 2026may Q1 (mcq) =====
 WRITE IN THIS AREA 	
 1	 Which of the following is an SI unit for the Young modulus of a material?
  	
@@ -12,7 +12,7 @@ D	 Pa s
 (Total for Question 1 = 1 mark)
 
 
-===== 2026jun Q2 (mcq) =====
+===== 2026may Q2 (mcq) =====
 		DO NOT WRITE IN THIS AREA		
 2	 A car moves in a circular path at a constant speed.
 	
@@ -38,7 +38,7 @@ changing
 (Total for Question 2 = 1 mark)
 
 
-===== 2026jun Q3 (mcq) =====
+===== 2026may Q3 (mcq) =====
 		DO NOT WRITE IN THIS AREA		
 	
 	 	
@@ -65,7 +65,7 @@ yield point.
 (Total for Question 3 = 1 mark)
 
 
-===== 2026jun Q4 (mcq) =====
+===== 2026may Q4 (mcq) =====
 DO NOT WRITE IN THIS AREA 	
 4	 A student made measurements to determine the acceleration of a free-falling object. 
 The student dropped an object from rest.
@@ -83,7 +83,7 @@ D	 mass of the object and time taken to reach the ground
 (Total for Question 4 = 1 mark)
 
 
-===== 2026jun Q5 (mcq) =====
+===== 2026may Q5 (mcq) =====
 		DO NOT WRITE IN THIS AREA		
 	
 	 	
@@ -106,7 +106,7 @@ D	 The person is accelerating downwards.
 (Total for Question 5 = 1 mark)
 
 
-===== 2026jun Q6 (mcq) =====
+===== 2026may Q6 (mcq) =====
 DO NOT WRITE IN THIS AREA		
 	
 	 	
@@ -185,7 +185,7 @@ max
 (Total for Question 6 = 1 mark)
 
 
-===== 2026jun Q7 (mcq) =====
+===== 2026may Q7 (mcq) =====
 DO NOT WRITE IN THIS AREA 	
 	DO NOT WRITE IN THIS A
 7	 A child accelerates down a slide. The slide is at an angle of 35° to the horizontal.
@@ -220,7 +220,7 @@ cos(
 (Total for Question 7 = 1 mark)
 
 
-===== 2026jun Q8 (mcq) =====
+===== 2026may Q8 (mcq) =====
 WRITE IN THIS AREA		
 	
 	 	
@@ -289,7 +289,7 @@ B
 (Total for Question 8 = 1 mark)
 
 
-===== 2026jun Q9 (mcq) =====
+===== 2026may Q9 (mcq) =====
 DO NOT WRITE IN THIS AREA 	
 	DO NOT WRITE
 9	 A wire of length l has a diameter d, as shown.
@@ -327,7 +327,7 @@ d
 (Total for Question 9 = 1 mark)
 
 
-===== 2026jun Q10 (mcq) =====
+===== 2026may Q10 (mcq) =====
 N THIS AREA		
 	
 	 	
@@ -349,7 +349,7 @@ D	 60 × (30 + 9.81)
 (Total for Question 10 = 1 mark)
 
 
-===== 2026jun Q11 (structured) =====
+===== 2026may Q11 (structured) =====
 		DO NOT WRITE IN THIS AREA		
 	
 	 	
@@ -369,7 +369,7 @@ speed = .......................................................
 (Total for Question 11 = 2 marks)
 
 
-===== 2026jun Q12 (structured) =====
+===== 2026may Q12 (structured) =====
 DO NOT WRITE IN THIS AREA 	
 12	 A student applies a force of 3.8 N to a spring. The spring extends.
 	
@@ -384,7 +384,7 @@ elastic strain energy = .......................................................
 (Total for Question 12 = 3 marks)
 
 
-===== 2026jun Q13 (structured) =====
+===== 2026may Q13 (structured) =====
 DO NOT WRITE IN THIS AREA 	
 	DO NOT WRITE IN THIS AREA		
 	
@@ -427,7 +427,7 @@ force of the racket on the ball is 61 N.
 (Total for Question 13 = 7 marks)
 
 
-===== 2026jun Q14 (structured) =====
+===== 2026may Q14 (structured) =====
 *P79335RA01232*
 DO NOT WRITE IN THIS AREA 	
 	DO NOT WRITE IN THIS AREA		
@@ -500,7 +500,7 @@ as the bridge is raised.
 (Total for Question 14 = 8 marks)
 
 
-===== 2026jun Q15 (structured) =====
+===== 2026may Q15 (structured) =====
 *P79335RA01432*
 DO NOT WRITE IN THIS AREA 	
 	DO NOT WRITE IN THIS AREA		
@@ -569,7 +569,7 @@ highest floor reached = .......................................................
 (Total for Question 15 = 5 marks)
 
 
-===== 2026jun Q16 (structured) =====
+===== 2026may Q16 (structured) =====
 *P79335RA01632*
 DO NOT WRITE IN THIS AREA 	
 	DO NOT WRITE IN THIS AREA		
@@ -629,7 +629,7 @@ Deduce which beam the student used.
 (Total for Question 16 = 6 marks)
 
 
-===== 2026jun Q17 (structured) =====
+===== 2026may Q17 (structured) =====
 DO NOT WRITE IN THIS AREA 	
 	DO NOT WRITE IN THIS AREA		
 	
@@ -668,7 +668,7 @@ acting on the bubble.
 (Total for Question 17 = 7 marks)
 
 
-===== 2026jun Q18 (structured) =====
+===== 2026may Q18 (structured) =====
 *P79335RA02032*
 DO NOT WRITE IN THIS AREA 	
 	DO NOT WRITE IN THIS AREA		
@@ -756,7 +756,7 @@ not negligible.
 (Total for Question 18 = 11 marks)
 
 
-===== 2026jun Q19 (structured) =====
+===== 2026may Q19 (structured) =====
 *P79335RA02332*
 Turn over     
 23
@@ -836,7 +836,7 @@ Extension
 (Total for Question 19 = 10 marks)
 
 
-===== 2026jun Q20 (structured) =====
+===== 2026may Q20 (structured) =====
 *P79335RA02632*
 DO NOT WRITE IN THIS AREA 	
 	DO NOT WRITE IN THIS AREA		

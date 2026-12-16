@@ -1,4 +1,4 @@
-===== 2024jun Q1 (mcq) =====
+===== 2024may Q1 (mcq) =====
 WRITE IN THIS AREA 	
 	DO NOT
 1	 An engine is used to remove water from a mine. The engine transfers energy to the 
@@ -22,7 +22,7 @@ D	 180
 (Total for Question 1 = 1 mark)
 
 
-===== 2024jun Q2 (mcq) =====
+===== 2024may Q2 (mcq) =====
 WRITE IN THIS AREA		
 	
 	 	
@@ -43,7 +43,7 @@ D	 decreasing displacement
 (Total for Question 2 = 1 mark)
 
 
-===== 2024jun Q3 (mcq) =====
+===== 2024may Q3 (mcq) =====
 	 	
 				DO NOT WRITE IN THIS AREA
 3	 An object is moving through a fluid.
@@ -76,7 +76,7 @@ laminar
 (Total for Question 3 = 1 mark)
 
 
-===== 2024jun Q4 (mcq) =====
+===== 2024may Q4 (mcq) =====
 RITE IN THIS AREA		
 	
 4	 Which of the following expressions gives a vector quantity?
@@ -91,7 +91,7 @@ D	 power × time
 (Total for Question 4 = 1 mark)
 
 
-===== 2024jun Q5 (mcq) =====
+===== 2024may Q5 (mcq) =====
 O NOT WRITE IN THIS AREA		
 	
 5	 Which of the following expressions gives the stiffness of the spring?
@@ -116,7 +116,7 @@ p
 (Total for Question 5 = 1 mark)
 
 
-===== 2024jun Q6 (mcq) =====
+===== 2024may Q6 (mcq) =====
 	 	
 				DO NOT WRITE IN THIS AREA
 6	 Which of the following expressions gives the work done stretching the spring from its 
@@ -156,7 +156,7 @@ R
 (Total for Question 6 = 1 mark)
 
 
-===== 2024jun Q7 (mcq) =====
+===== 2024may Q7 (mcq) =====
 WRITE IN THIS AREA
 7	 Which of the following describes the centre of gravity of an object? 
 	
@@ -170,7 +170,7 @@ D	 the point where the weight of the object may be considered to act
 (Total for Question 7 = 1 mark)
 
 
-===== 2024jun Q8 (mcq) =====
+===== 2024may Q8 (mcq) =====
 RITE IN THIS AREA		
 	
 	 	
@@ -195,7 +195,7 @@ D	 The student stops the stopwatch after the ball bearing lands.
 (Total for Question 8 = 1 mark)
 
 
-===== 2024jun Q9 (mcq) =====
+===== 2024may Q9 (mcq) =====
 DO NOT WRITE IN THIS AREA 	
 	DO NOT WRITE IN THIS AREA		
 	
@@ -223,7 +223,7 @@ D	 The second wire had a shorter length.
 (Total for Question 9 = 1 mark)
 
 
-===== 2024jun Q10 (mcq) =====
+===== 2024may Q10 (mcq) =====
 	 	
 				DO NOT WRITE IN THIS AREA
 10	 A ship has a mass of 1.2 × 10
@@ -254,7 +254,7 @@ D	 8.0 × 10
 (Total for Question 10 = 1 mark)
 
 
-===== 2024jun Q11 (structured) =====
+===== 2024may Q11 (structured) =====
 		DO NOT WRITE IN THIS AREA		
 	
 	 	
@@ -286,7 +286,7 @@ Work done = .......................................................
 (Total for Question 11 = 5 marks)
 
 
-===== 2024jun Q12 (structured) =====
+===== 2024may Q12 (structured) =====
 *P75806A0828*
 DO NOT WRITE IN THIS AREA 	
 	DO NOT WRITE IN THIS AREA		
@@ -345,7 +345,7 @@ A larger volume of this block is below the surface of the water.
 (Total for Question 12 = 5 marks)
 
 
-===== 2024jun Q13 (structured) =====
+===== 2024may Q13 (structured) =====
 *P75806A01028*
 DO NOT WRITE IN THIS AREA 	
 	DO NOT WRITE IN THIS AREA		
@@ -398,7 +398,7 @@ acceleration of 14 m s
 (Total for Question 13 = 6 marks)
 
 
-===== 2024jun Q14 (structured) =====
+===== 2024may Q14 (structured) =====
 DO NOT WRITE IN THIS AREA 	
 	DO NOT WRITE IN THIS AREA		
 	
@@ -449,7 +449,7 @@ sand if Stokes’ law does apply.
 (Total for Question 14 = 6 marks)
 
 
-===== 2024jun Q15 (structured) =====
+===== 2024may Q15 (structured) =====
 *P75806A01428*
 DO NOT WRITE IN THIS AREA 	
 	DO NOT WRITE IN THIS AREA		
@@ -517,7 +517,7 @@ Decrease in total kinetic energy = .............................................
 (Total for Question 15 = 7 marks)
 
 
-===== 2024jun Q16 (structured) =====
+===== 2024may Q16 (structured) =====
 *P75806A01628*
 DO NOT WRITE IN THIS AREA 	
 	DO NOT WRITE IN THIS AREA		
@@ -588,7 +588,7 @@ Extension = .......................................................
 (Total for Question 16 = 10 marks)
 
 
-===== 2024jun Q17 (structured) =====
+===== 2024may Q17 (structured) =====
 *P75806A01828*
 DO NOT WRITE IN THIS AREA 	
 	DO NOT WRITE IN THIS AREA		
@@ -669,7 +669,7 @@ Not to scale
 (Total for Question 17 = 9 marks)
 
 
-===== 2024jun Q18 (structured) =====
+===== 2024may Q18 (structured) =====
 *P75806A02028*
 DO NOT WRITE IN THIS AREA 	
 	DO NOT WRITE IN THIS AREA		
@@ -752,7 +752,7 @@ DO NOT WRITE IN THIS AREA
 (Total for Question 18 = 10 marks)
 
 
-===== 2024jun Q19 (structured) =====
+===== 2024may Q19 (structured) =====
 *P75806A02328*
 Turn over     
 23

@@ -1,158 +1,49 @@
-===== 2025jun Q1 (mcq) =====
+===== 2023may Q1 (mcq) =====
 WRITE IN THIS AREA 	
-1:	 A cube of volume V is placed in a liquid of density ρ. The cube displaces a weight W of 
-the liquid.
+1	 Which of the following is a vector quantity?
 	
-Which of the following gives the magnitude of the upthrust acting on the cube?
- 	
-A	 V × W
- 	
-B	 V
- 	
-C	 V × ρ
- 	
-D	 W
+A	 efficiency
+	
+B	 kinetic energy
+	
+C	 power
+	
+D	 weight
 (Total for Question 1 = 1 mark)
 
 
-===== 2025jun Q2 (mcq) =====
-DO NOT WRITE IN THIS AREA		
-	
-	 	
-	DO NOT WRITE IN THIS ARE
-2:	 A see‑saw is a uniform beam that balances on a support. The beam can rotate around the 
-top of the support.
-	
-Two children of equal weight sit on a see‑saw at equal distances from the support, 
-as shown.
-support
-beam
-	
-Which row of the table describes the resultant force and resultant moment on the beam?
-	
-A	
-	
-B	
-	
-C	
-	
-D	
-Resultant force
-Resultant moment
-zero
-zero
-zero
-anticlockwise
-downwards
-zero
-downwards
-anticlockwise
-(Total for Question 2 = 1 mark)
-
-
-===== 2025jun Q3 (mcq) =====
-NOT WRITE IN THIS AREA		
-	
-	 	
-	DO NOT WRITE IN THIS AREA
-3:	 The diagram shows a ball of mass m moving at speed v along a horizontal table.
-v
-	
-The ball leaves the table. The time taken between the ball leaving the table and landing 
-on the floor is t.
-	
-A second ball of mass 2m moves at speed 2v along the table.
-	
-Which of the following gives the time taken between the second ball leaving the table 
-and landing on the floor?
-	
-A	 2t
-	
-B	 t
-	
-C	
-t
-2
-	
-D	
-t
-4
-(Total for Question 3 = 1 mark)
-
-
-===== 2025jun Q4 (mcq) =====
-E IN THIS AREA 	
-	DO
-4:	 The forces acting on a person sitting on a chair are weight and normal contact force.
-	
-Which of the following gives a reason why these forces do not form a Newton’s third 
-law pair?
-	
-A	 The chair is stationary.
-	
-B	 The forces act in opposite directions.
-	
-C	 The forces act on the same object.
-	
-D	 The forces have the same magnitude.
-(Total for Question 4 = 1 mark)
-
-
-===== 2025jun Q5 (mcq) =====
-DO NOT WRITE IN THIS AREA 	
-	DO NOT WRITE IN T
-5:	 A wire is used to hang a picture from a hook on a wall.
-	
-The wire exerts forces T1 and T2 on the picture. The picture has weight W, as shown.
-T1
-T2
-W
-wire
-hook
-Not to scale
-	
-Which of the following describes the relationship between the forces when the picture is 
-hanging on the wall?
-	
-A	 W→ = T1
-→ + T2
-→
-	
-B	 W→ + T1
-→ + T2
-→ = 0
-	
-C	 W→ = T1
-→ – T2
-→
-	
-D	 W→ + T1
-→ – T2
-→ = 0
-(Total for Question 5 = 1 mark)
-
-
-===== 2025jun Q6 (mcq) =====
+===== 2023may Q2 (mcq) =====
 		DO NOT WRITE IN THIS AREA		
 	
 	 	
-	DO NOT WRITE IN THIS AREA
-6:	 An object has a constant non‑zero acceleration.
+	DO NOT
+2	 The wind exerts a force of 225 N on a windsurfer. The windsurfer moves a distance of 
+450 m at an angle of 40° to the wind, as shown.
+windsurfer
+450 m
+40°
+direction of travel
+225 N
 	
-Which of the following displacement‑time graphs could represent the motion of 
-the object?
-Displacement
-Time
-A
-Displacement
-Time
-B
-Displacement
-Time
-C
-Displacement
-Time
-D
+Which of the following expressions gives the work done, in joules, on the windsurfer?
+	
+A	 225 × 450
+	
+B	 225 × 450 × cos 40°
+	
+C	 225 × 450 × sin 40°
+	
+D	 225 × 450 × tan 40°
+(Total for Question 2 = 1 mark)
+
+
+===== 2023may Q3 (mcq) =====
+	 	
+				DO NOT WRITE IN THIS AREA
+3	 A student applies a force to a copper wire. 
+	
+Which row of the table shows the length and diameter of wire that would produce the 
+greatest extension? 
 	
 A	
 	
@@ -161,402 +52,522 @@ B
 C	
 	
 D	
+Length of wire
+Diameter of wire
+x
+D
+x
+2D
+2x
+D
+2x
+2D
+(Total for Question 3 = 1 mark)
+
+
+===== 2023may Q4 (mcq) =====
+DO NOT WRITE IN THIS AREA 	
+	DO NOT WRITE IN THIS AREA		
+	
+4	 A force‑extension graph for a spring is shown.
+Force / N
+Extension / m
+0
+0.10
+0.20
+0.30
+3.0
+2.0
+1.0
+0
+0.40
+	
+Which of the following gives the work done, in joules, to extend the spring by 0.30 m 
+from its original length?
+	
+A	 0.30 × 2.5
+	
+B	 0.5 × 0.30 × 2.5
+	
+C	
+2 5
+0 30
+.
+.
+	
+D	 0 30
+2 5
+.
+.
+(Total for Question 4 = 1 mark)
+
+
+===== 2023may Q5 (mcq) =====
+DO NOT WRITE IN THIS A
+5	 Two forces form a Newton’s third law pair.
+	
+Which of the following statements is not true?
+	
+A	 The forces act on the same object.
+	
+B	 The forces have the same magnitude.
+	
+C	 The forces act for the same time.
+	
+D	 The forces are the same type of force.
+(Total for Question 5 = 1 mark)
+
+
+===== 2023may Q6 (mcq) =====
+REA 	
+	DO NOT WRITE IN THIS ARE
+6	 A student determined the acceleration of free fall g. 
+	
+She measured the time t for a ball bearing to fall from rest through a distance s. 
+She repeated this for a range of values of s.
+	
+Which row of the table shows the graph that would give a gradient equivalent to g?
+	
+A	
+	
+B	
+	
+C	
+	
+D	
+y‑axis
+x‑axis
+s
+2t2
+2s
+t2
+s
+2t
+2s
+t
 (Total for Question 6 = 1 mark)
 
 
-===== 2025jun Q7 (mcq) =====
-DO NOT WRITE IN THIS AREA 	
-	DO NOT WRITE IN THIS AREA		
-7:	 The forces acting on a helicopter are shown. The helicopter is represented by the dot.
-14 500 N
-15 000 N
-200 N
-Not to scale
+===== 2023may Q7 (mcq) =====
+A		
 	
-Which of the following expressions gives the magnitude of the resultant force, 
-in newtons, on the helicopter?
+	 	
+	DO NOT WRITE IN THIS AREA
+7	 A car travels with a velocity of 3 m s–1. The car accelerates uniformly in a straight line 
+for a distance of 15 m. The final velocity of the car is 5 m s–1. 
 	
-A	
-15 000
-14500
-200
-2
-2
-2
-
-
- 
+Which of the following expressions gives the acceleration of the car in m s–2?
+	
+A	 5
+3
+15
+−
 	
 B	
-15 000
-14500
-200
+5
+3
 2
-2
-2
+15
 
 
- 
 	
-C	
-15 000
-14500
-200
+C	 5
+3
+15
 2
 2
-
-
- 
+−
 	
-D	
-15 000
-14500
-200
+D	 5
+3
+2
+15
 2
 2
 
 
- 
 (Total for Question 7 = 1 mark)
 
 
-===== 2025jun Q8 (mcq) =====
+===== 2023may Q8 (mcq) =====
 EA		
 	
 	 	
 	DO NOT WRITE IN THIS AREA
-8:	 A box of weight W slides down a ramp. The ramp is at an angle θ to the horizontal.
-A frictional force F acts on the box, as shown.
-F
-W
-θ
+8	 An object accelerates from rest down a frictionless slope. The object moves a distance 
+of 20 m. The slope is at an angle of 23° to the horizontal, as shown.
+20 m
+23°
+object
 	
-Which of the following is correct when the box moves at a constant speed?
+Which of the following gives the final speed of the object in m s–1? 
 	
-A	 F = Wcosθ
+A	
+2
+9 81
+20
+23
+×
+×
+×
+.
+cos
+°
 	
-B	 F < Wcosθ
+B	
+0 5
+9 81
+20
+23
+.
+.
+cos
+×
+×
+×
+°
 	
-C	 F = Wsinθ
+C	
+2
+9 81
+20
+23
+×
+×
+×
+.
+sin
+°
 	
-D	 F < Wsinθ
+D	
+0 5
+9 81
+20
+23
+.
+.
+sin
+×
+×
+×
+°
 (Total for Question 8 = 1 mark)
 
 
-===== 2025jun Q9 (mcq) =====
-E IN THIS AREA 	
+===== 2023may Q9 (mcq) =====
+AREA 	
 	DO NOT WRITE IN THIS A
-9:	 The driver of a car applies the brakes. The frictional force F between the tyres and the 
-road is constant. The average power dissipated by F is 50 kW.
+9	 A ball bearing falls at terminal velocity through a liquid. 
 	
-The car moves a distance of 13 m in a time of 2.3 s before coming to rest.
+The temperature of the liquid increases and the ball bearing falls with a greater 
+terminal velocity.
 	
-Which of the following expressions gives F in newtons? 
+Which row of the table is correct as the temperature of the liquid increases? 
 	
 A	
-50
-10
-2 3
-13
-3
-×
-× .
 	
 B	
-50
-10
-13
-2 3
-3
-×
-×
-.
 	
 C	
-13
-50
-10
-2 3
-3
-×
-× .
 	
 D	
-2 3
-50
-10
-13
-3
-.
-×
-×
+Viscous drag on ball bearing
+Viscosity of liquid
+constant
+increases
+constant
+decreases
+decreases
+increases
+decreases
+decreases
 (Total for Question 9 = 1 mark)
 
 
-===== 2025jun Q10 (mcq) =====
+===== 2023may Q10 (mcq) =====
 DO NOT WRITE IN THIS AREA 	
-	DO NOT WRITE 
-10:	A toy train of mass 3m is moving with a speed v.
-A toy truck of mass m is moving with a speed 2v in the opposite direction, as shown.
-v
-2v
-3m
-m
+	DO NOT WRITE IN THIS AREA		
 	
-The train and truck collide and move off together.
+	 	
+	DO
+10	 Two identical springs are arranged in series. A force of 45.0 N is applied to the springs, 
+as shown. 
+45.0 N
 	
-Which of the following expressions gives the new speed of the train and truck?
+The springs extend a total distance of 15 mm.
+	
+Which of the following expressions gives the stiffness of each spring in N mm–1?
 	
 A	
-v
-4
+15
+2
+45
+×
 	
 B	
-4
-5
-v
+45
+2
+15
+×
 	
-C	 v
+C	 2
+15
+45
+×
 	
-D	 5
-4
-v
+D	 2
+45
+15
+×
 (Total for Question 10 = 1 mark)
 
 
-===== 2025jun Q11 (structured) =====
-AREA		
+===== 2023may Q11 (structured) =====
+T WRITE IN THIS AREA		
 	
 	 	
 	DO NOT WRITE IN THIS ARE
-11:	A resultant force of 4800 N acts on a boat. 
+11	 A rock falls from rest through a small distance s to the surface of Mars. The rock hits 
+Mars with velocity vM.  
 	
-The acceleration of the boat is 0.31 m s
-–2.
+Another rock falls from rest through distance s to the surface of Earth and hits Earth 
+with velocity vE.  
 	
-Calculate the weight of the boat.
+Calculate the ratio v
+v
+M
+E
+.
+	
+acceleration due to gravity on Mars = 0.38g
 ...................................................................................................................................................................................................................................................
 ...................................................................................................................................................................................................................................................
 ...................................................................................................................................................................................................................................................
 ...................................................................................................................................................................................................................................................
 ...................................................................................................................................................................................................................................................
-Weight of boat = ......................................................
+v
+v
+M
+E
+ = .......................................................
 (Total for Question 11 = 3 marks)
 
 
-===== 2025jun Q12 (structured) =====
-*P78753A01032*
+===== 2023may Q12 (structured) =====
+*P71945RA0828*
 DO NOT WRITE IN THIS AREA 	
 	DO NOT WRITE IN THIS AREA		
 	
 	 	
 	DO NOT WRITE IN THIS AREA
-10
+8
  
  
-12:	A person rides a bicycle along the path shown.
-Not to scale
-start of path
-end of path
+12	 A man dives from a platform into a swimming pool. The platform is 12 m above the 
+water surface as shown. 
+platform
+water surface
+12 m
 	
-(a)	 At the end of the path, the magnitude of the displacement from the start is less than 
-the distance travelled by the person.
+The graph shows the vertical displacement of the man from the water surface, after 
+leaving the platform.
+1.0
+2.0
+3.0
+Time / s
+15.0
+10.0
+5.0
+0.0
+–5.0
+Displacement / m
+
+T WRITE IN THIS AREA 	
+	DO NOT WRITE IN THIS AREA		
 	
-	 Describe why the displacement is less than the distance travelled by the person.
+	 	
+	DO NOT WRITE IN THIS AREA
+	
+(a)	 (i)	 State how the graph shows that the man’s initial vertical velocity is zero.
+(1)
+...................................................................................................................................................................................................................................................
+...................................................................................................................................................................................................................................................
+	
+	
+(ii)	 Determine the vertical velocity of the man as he enters the water.
+(2)
+...................................................................................................................................................................................................................................................
+...................................................................................................................................................................................................................................................
+...................................................................................................................................................................................................................................................
+Vertical velocity = .......................................................
+	
+(b)	 Before entering the water, the man has a constant vertical acceleration.  
+After entering the water, the man has a constant vertical deceleration. 
+	
+	 Draw the velocity‑time graph for the man on the axes below.
+(2)
+1.0
+2.0
+3.0
+Time / s
+20.0
+10.0
+0.0
+–10.0
+–20.0
+Vertical velocity / m s–1
+(Total for Question 12 = 5 marks)
+
+
+===== 2023may Q13 (structured) =====
+DO NOT WRITE IN THIS AREA 	
+	DO NOT WRITE IN THIS AREA
+13	 A high‑speed train accelerates from rest along a straight horizontal track.
+	
+(a)	 The final speed of the train is 76 m s–1.
+	
+	 Show that the useful work done to accelerate the train is about 2 GJ.
+	
+	 mass of train = 7.2 × 105 kg
+(2)
+...................................................................................................................................................................................................................................................
+...................................................................................................................................................................................................................................................
+...................................................................................................................................................................................................................................................
+...................................................................................................................................................................................................................................................
+	
+(b)	 The train accelerates for 180 s. The train has an input power of 16 MW 
+while accelerating.
+	
+	 Determine the work done against air resistance as the train accelerates.
+(2)
+...................................................................................................................................................................................................................................................
+...................................................................................................................................................................................................................................................
+...................................................................................................................................................................................................................................................
+Work done against air resistance = .......................................................
+(Total for Question 13 = 4 marks)
+
+
+===== 2023may Q14 (structured) =====
+A 	
+	DO NOT WRITE IN THIS AREA		
+	
+	 	
+	DO NOT WRITE IN THIS AREA
+14	 A sportsman hits a ball with a bat.
+	
+The ball leaves the bat at a speed of 37 m s–1 at an angle of 53° to the horizontal, 
+as shown.
+37 m s–1
+53°
+sportsman
+	
+Calculate the horizontal distance travelled by the ball before returning to the height it 
+was hit from.
+...................................................................................................................................................................................................................................................
+...................................................................................................................................................................................................................................................
+...................................................................................................................................................................................................................................................
+...................................................................................................................................................................................................................................................
+...................................................................................................................................................................................................................................................
+...................................................................................................................................................................................................................................................
+...................................................................................................................................................................................................................................................
+...................................................................................................................................................................................................................................................
+Horizontal distance = .......................................................
+(Total for Question 14 = 4 marks)
+
+
+===== 2023may Q15 (structured) =====
+*P71945RA01228*
+DO NOT WRITE IN THIS AREA 	
+	DO NOT WRITE IN THIS AREA		
+	
+	 	
+	DO NOT WRITE IN THIS AREA
+12
+ 
+ 
+15	 The diagram shows a machine used to launch tennis balls in a horizontal direction. 
+	
+The machine is on frictionless wheels.
+machine
+ball
+	
+Before a tennis ball is launched, the machine is stationary. 
+	
+(a)	 Explain, in terms of momentum, why the machine starts to move as the ball 
+is launched.
+(3)
+..................................................................................................................................................................................................................................................
+..................................................................................................................................................................................................................................................
+..................................................................................................................................................................................................................................................
+..................................................................................................................................................................................................................................................
+..................................................................................................................................................................................................................................................
+..................................................................................................................................................................................................................................................
+..................................................................................................................................................................................................................................................
+..................................................................................................................................................................................................................................................
+
+REA		
+	
+	 	
+	DO NOT WRITE IN THIS AREA
+	
+(b)	 Calculate the velocity of the machine just after the ball is launched.
+	
+	 velocity of ball = 4.5 m s–1 
+mass of ball = 0.056 kg 
+mass of machine = 2.9 kg
+(3)
+...................................................................................................................................................................................................................................................
+...................................................................................................................................................................................................................................................
+...................................................................................................................................................................................................................................................
+...................................................................................................................................................................................................................................................
+...................................................................................................................................................................................................................................................
+...................................................................................................................................................................................................................................................
+Velocity of machine = .......................................................
+(Total for Question 15 = 6 marks)
+
+
+===== 2023may Q16 (structured) =====
+DO NOT WRITE IN THIS AREA 	
+	DO NOT WRITE IN THIS AREA		
+	
+	 	
+	DO NOT WRITE IN THIS 
+16	 A small, spherical air bubble moves upwards in a glass of water. The drag force on the 
+bubble can be calculated using Stokes’ law.
+	
+(a)	 State the condition needed for Stokes’ law to apply to the bubble. 
+(1)
+..................................................................................................................................................................................................................................................
+..................................................................................................................................................................................................................................................
+	
+(b)	 The bubble moves upwards at a constant velocity.
+	
+	 The volume of the bubble is 5.3 × 10–11 m3.
+	
+	
+(i)	 Show that the upthrust on the bubble is about 5 × 10–7 N.
+	
+	
+	
+density of water = 998 kg m–3
 (2)
 ..................................................................................................................................................................................................................................................
 ..................................................................................................................................................................................................................................................
 ..................................................................................................................................................................................................................................................
 ..................................................................................................................................................................................................................................................
-
-		DO NOT WRITE IN THIS AREA		
 	
-	 	
-	DO NOT WRITE IN THIS AREA
 	
-(b)	 The velocity‑time graph for part of the bicycle ride is shown.
-0
-10
-20
-30
-40
-Time / s
-0
-2
-4
-6
-Velocity / m s–1
+(ii)	 The bubble moves upwards at a constant velocity of 0.035 m s–1.
 	
-	 Determine the maximum acceleration of the person on the bicycle.
-(3)
-...................................................................................................................................................................................................................................................
-...................................................................................................................................................................................................................................................
-...................................................................................................................................................................................................................................................
-...................................................................................................................................................................................................................................................
-...................................................................................................................................................................................................................................................
-Maximum acceleration = ......................................................
-(Total for Question 12 = 5 marks)
-
-
-===== 2025jun Q13 (structured) =====
-DO NOT WRITE IN THIS AREA 	
-	DO NOT WRITE IN THIS AREA		
 	
-	 	
-	DO NOT WRITE I
-13:	In a game of basketball, points are scored by throwing a ball so that it falls through 
-a hoop.
+	 Deduce whether Stokes’ law applies to the bubble.
 	
-The rules state that the distance d between the hoop and the floor should be 3.0 m.
 	
-A basketball player throws the ball so that it falls through the hoop, as shown.
-ball
-hoop
-d
+	 You may ignore the weight of the bubble.
 	
-The ball was thrown from a height of 1.7 m above the floor.
 	
-The initial vertical component of the velocity of the ball was 5.1 m s
-–1.
-	
-As the ball entered the hoop, the vertical component of the velocity of the ball 
-was 2.1 m s
-–1.
-	
-Deduce whether d was 3.0 m.
-..................................................................................................................................................................................................................................................
-..................................................................................................................................................................................................................................................
-..................................................................................................................................................................................................................................................
-..................................................................................................................................................................................................................................................
-..................................................................................................................................................................................................................................................
-..................................................................................................................................................................................................................................................
-..................................................................................................................................................................................................................................................
-..................................................................................................................................................................................................................................................
-(Total for Question 13 = 3 marks)
-
-
-===== 2025jun Q14 (structured) =====
-		DO NOT WRITE IN THIS AREA		
-	
-	 	
-	DO NOT WRITE IN THIS AREA
-14:	The brakes in a car reduce the kinetic energy of the car. In an electric car, some of this 
-energy is transferred to the battery in the car.
-	
-An electric car of mass 1800 kg moves at a speed of 14 m s
-–1 up a hill, as shown.
-1800 kg
-14 m s–1
-	
-The driver applies the brakes to bring the car to a stop. During braking, the vertical 
-displacement of the car is 0.76 m and the energy stored in the battery increases by 45 kJ.
-	
-Calculate the efficiency of using the brakes to charge the battery.
-...................................................................................................................................................................................................................................................
-...................................................................................................................................................................................................................................................
-...................................................................................................................................................................................................................................................
-...................................................................................................................................................................................................................................................
-...................................................................................................................................................................................................................................................
-...................................................................................................................................................................................................................................................
-...................................................................................................................................................................................................................................................
-Efficiency = ......................................................
-(Total for Question 14 = 4 marks)
-
-
-===== 2025jun Q15 (structured) =====
-DO NOT WRITE IN THIS AREA 	
-	DO NOT WRITE IN THIS AREA		
-	
-	 	
-	DO NOT WRITE IN T
-15:	A builder uses bricks to build a wall.
-	
-As the wall gets taller, the force on a brick at the bottom of the wall increases.
-	
-A force‑compression graph for this brick is shown.
-0
-50
-100
-150
-0
-50
-100
-150
-200
-250
-Compression / nm
-Force / N
-	
-(a)	 Determine the increase in elastic strain energy in the brick as the force increases 
-from 85 N to 140 N.
-(3)
-...................................................................................................................................................................................................................................................
-...................................................................................................................................................................................................................................................
-...................................................................................................................................................................................................................................................
-...................................................................................................................................................................................................................................................
-...................................................................................................................................................................................................................................................
-Increase in elastic strain energy = ......................................................
-	
-(b)	 The brick undergoes elastic deformation.
-	
-	 State what is meant by elastic deformation.
-(1)
-...................................................................................................................................................................................................................................................
-...................................................................................................................................................................................................................................................
-(Total for Question 15 = 4 marks)
-
-
-===== 2025jun Q16 (structured) =====
-*P78753A01632*
-DO NOT WRITE IN THIS AREA 	
-	DO NOT WRITE IN THIS AREA		
-	
-	 	
-	DO NOT WRITE IN THIS AREA
-16
- 
- 
-16:	A student used a falling‑ball method to determine the viscosity of vegetable oil. 
-	
-He measured the diameter of a ball‑bearing.
-	
-He dropped the ball‑bearing into a measuring cylinder containing vegetable oil, 
-as shown.
-ball-bearing
-vegetable oil
-20.0 cm
-	
-The ball‑bearing reached terminal velocity. The student then measured the time taken 
-for the ball‑bearing to fall 20.0 cm. 
-	
-(a)	 Give one other measurement needed to determine the viscosity of the oil.
-(1)
-...................................................................................................................................................................................................................................................
-...................................................................................................................................................................................................................................................
-	
-(b)	 The diameter of the ball‑bearing was 1.24 mm. The time taken to fall 20.0 cm 
-was 1.3 s. The student calculated a value of 5.6 × 10
-–5 N for the viscous drag on the 
-ball‑bearing.
-	
-	 Calculate the viscosity of the oil.
-(3)
-...................................................................................................................................................................................................................................................
-...................................................................................................................................................................................................................................................
-...................................................................................................................................................................................................................................................
-...................................................................................................................................................................................................................................................
-...................................................................................................................................................................................................................................................
-Viscosity = ...................................................... Pa s
-
-	
-	 	
-			DO NOT WRITE IN THIS AREA
-	
-(c)	 The student repeated the experiment. He used the same oil at a lower temperature.
-	
-	 Explain how using oil at a lower temperature affected the time taken for the 
-ball‑bearing to fall 20.0 cm.
-(3)
+	 viscosity of water = 9.5 × 10–4 Pa s
+(4)
 ..................................................................................................................................................................................................................................................
 ..................................................................................................................................................................................................................................................
 ..................................................................................................................................................................................................................................................
@@ -566,35 +577,38 @@ ball‑bearing to fall 20.0 cm.
 (Total for Question 16 = 7 marks)
 
 
-===== 2025jun Q17 (structured) =====
-*P78753A01832*
+===== 2023may Q17 (structured) =====
+*P71945RA01628*
 DO NOT WRITE IN THIS AREA 	
 	DO NOT WRITE IN THIS AREA		
 	
 	 	
 	DO NOT WRITE IN THIS AREA
-18
+16
  
  
-17:	A violin is a musical instrument that has four strings, as shown.
-(Source: © bob_sato_1973/Getty Images)
+17	 The photograph shows a floating object called a buoy. A long chain attaches the buoy to 
+a very large mass at the bottom of the sea so that the buoy remains stationary.
+(Source: © EThamPhoto / Alamy Stock Photo)
 	
-(a)	 A force‑extension graph for a sample of one of the strings is shown below.
-0
-10
-20
-30
-Extension / mm
-0
-20
-40
-60
-80
-Force / N
+Water flowing past the buoy causes a horizontal force of 260 N on the buoy.  
+The chain exerts a force F on the buoy at an angle of 33° to the vertical as shown. 
+water surface
+F
+33°
+260 N
+buoy
+	
+(a)	 (i)	 Show that F is about 500 N.
+(2)
+..................................................................................................................................................................................................................................................
+..................................................................................................................................................................................................................................................
+..................................................................................................................................................................................................................................................
+..................................................................................................................................................................................................................................................
 
-*P78753A01932*
+*P71945RA01728*
 Turn over     
-19
+17
  
  
 DO NOT WRITE IN THIS AREA 	
@@ -603,58 +617,118 @@ DO NOT WRITE IN THIS AREA
 	 	
 	DO NOT WRITE IN THIS AREA
 	
-	 The table shows the stiffness for samples of three of the strings on the violin.
 	
-	 Each sample was the same original length as the sample used to obtain the graph.
-String
-Stiffness / N m
-–1
-X
-1700
-Y
-2700
-Z
-6100
+(ii)	 The buoy floats due to the upthrust from the water.  
+The weight of water displaced by the buoy is 2.9 kN.
 	
-	 Deduce which string was used to obtain the force‑extension graph.
-(4)
+	
+	 Determine the weight of the buoy. 
+(3)
 ..................................................................................................................................................................................................................................................
 ..................................................................................................................................................................................................................................................
 ..................................................................................................................................................................................................................................................
 ..................................................................................................................................................................................................................................................
 ..................................................................................................................................................................................................................................................
-..................................................................................................................................................................................................................................................
-..................................................................................................................................................................................................................................................
-..................................................................................................................................................................................................................................................
+Weight of buoy = .......................................................
 
 DO NOT WRITE IN THIS AREA 	
-	DO NOT WRITE IN THIS ARE
+	DO NOT WRITE IN THIS AREA		
 	
-(b)	 The fourth string on the violin has an original length of 0.750 m.
+	 	
+	DO 
 	
-	 When the tension applied to the string is 36 N, the new length of the string 
-is 0.752 m.
+(b)	 The speed of the water flowing past the buoy increases, so the horizontal force 
+increases. Assume that the weight of water displaced by the buoy does not change.
+water surface
+F
+θ
+horizontal force
+buoy
 	
-	 The radius of the string is 0.85 × 10
-–3 m.
-	
-	 Determine the Young modulus of the material used to make the string.
-(5)
-...................................................................................................................................................................................................................................................
-...................................................................................................................................................................................................................................................
-...................................................................................................................................................................................................................................................
-...................................................................................................................................................................................................................................................
-...................................................................................................................................................................................................................................................
-...................................................................................................................................................................................................................................................
-...................................................................................................................................................................................................................................................
-...................................................................................................................................................................................................................................................
-...................................................................................................................................................................................................................................................
-Young modulus = ......................................................
-(Total for Question 17 = 9 marks)
+	 Explain how F and θ change when the horizontal force increases.
+(3)
+..................................................................................................................................................................................................................................................
+..................................................................................................................................................................................................................................................
+..................................................................................................................................................................................................................................................
+..................................................................................................................................................................................................................................................
+..................................................................................................................................................................................................................................................
+..................................................................................................................................................................................................................................................
+..................................................................................................................................................................................................................................................
+..................................................................................................................................................................................................................................................
+(Total for Question 17 = 8 marks)
 
 
-===== 2025jun Q18 (structured) =====
-*P78753A02132*
+===== 2023may Q18 (structured) =====
+O NOT WRITE IN THIS AREA 	
+	DO NOT WRITE IN THIS AREA		
+	
+	 	
+	DO NOT WRITE IN THIS AREA
+ *18	 A student inflates a balloon. She uses a peg to keep the balloon closed. She then 
+attaches a straw to the balloon using sticky tape. 
+	
+She passes a string through the straw and pulls the string tight, as shown.
+sticky tape
+straw
+string
+peg
+balloon
+	
+The student removes the peg and air leaves the balloon. 
+	
+The velocity of the balloon increases from zero to a maximum.
+	
+Explain how Newton’s three laws of motion apply to the motion of the balloon during 
+this time.
+..................................................................................................................................................................................................................................................
+..................................................................................................................................................................................................................................................
+..................................................................................................................................................................................................................................................
+..................................................................................................................................................................................................................................................
+..................................................................................................................................................................................................................................................
+..................................................................................................................................................................................................................................................
+..................................................................................................................................................................................................................................................
+..................................................................................................................................................................................................................................................
+..................................................................................................................................................................................................................................................
+..................................................................................................................................................................................................................................................
+..................................................................................................................................................................................................................................................
+..................................................................................................................................................................................................................................................
+(Total for Question 18 = 6 marks)
+
+
+===== 2023may Q19 (structured) =====
+*P71945RA02028*
+DO NOT WRITE IN THIS AREA 	
+	DO NOT WRITE IN THIS AREA		
+	
+	 	
+	DO NOT WRITE IN THIS AREA
+20
+ 
+ 
+19	 The diagram shows a crane lifting a load. There is a large mass called a counterweight 
+attached to the crane, on the opposite side of the tower to the load.  
+counterweight
+tower
+load
+beam
+	
+(a)	 The crane has an electric motor with an efficiency of 47%. 
+	
+	 The crane lifts a load of 4.4 × 104 N. The load moves through a vertical distance of 
+15 m in a time of 70 seconds. 
+	
+	 Determine the average power input to the electric motor. 
+(4)
+...................................................................................................................................................................................................................................................
+...................................................................................................................................................................................................................................................
+...................................................................................................................................................................................................................................................
+...................................................................................................................................................................................................................................................
+...................................................................................................................................................................................................................................................
+...................................................................................................................................................................................................................................................
+...................................................................................................................................................................................................................................................
+Average power input = .......................................................
+
+*P71945RA02128*
 Turn over     
 21
  
@@ -664,81 +738,42 @@ DO NOT WRITE IN THIS AREA
 	
 	 	
 	DO NOT WRITE IN THIS AREA
-18:	A ‘Newton’s cradle’ has five identical steel spheres, A, B, C, D and E. Each sphere 
-hangs on string from a frame, as shown.
-string
-sphere
-A
-B
-C
-D
-E
-frame
-(Source: © f9photos/Getty Images)
 	
-(a)	 Each sphere has a radius of 7.0 × 10
-–3 m.
+(b)	 The horizontal distance from the load to the tower can be changed. The horizontal 
+distance from the counterweight to the tower can also be changed. 
+counterweight
+tower
+load
+pivot
+8.0 m
+30 m
+beam
 	
-	 Calculate the mass of one sphere.
 	
-	 density of steel = 7.8 × 10
-3 kg m
-–3
-(3)
-...................................................................................................................................................................................................................................................
-...................................................................................................................................................................................................................................................
-...................................................................................................................................................................................................................................................
-...................................................................................................................................................................................................................................................
-...................................................................................................................................................................................................................................................
-Mass of one sphere = ......................................................
-
-*P78753A02232*
-DO NOT WRITE IN THIS AREA 	
-	DO NOT WRITE IN THIS AREA		
-	
-	 	
-	DO NOT WRITE IN THIS AREA
-22
- 
- 
-	
-(b)	 A student pulls sphere A, so the string is at an angle of 38° to the vertical, as shown. 
-The student then releases sphere A.
-38
-direction of acceleration
-	
-	 Determine the initial acceleration of sphere A when released.
-(2)
-...................................................................................................................................................................................................................................................
-...................................................................................................................................................................................................................................................
-...................................................................................................................................................................................................................................................
-Initial acceleration = ......................................................
+(i)	 Explain how the counterweight needs to move when the load is moved away 
+from the tower. 
+(4)
+..................................................................................................................................................................................................................................................
+..................................................................................................................................................................................................................................................
+..................................................................................................................................................................................................................................................
+..................................................................................................................................................................................................................................................
+..................................................................................................................................................................................................................................................
+..................................................................................................................................................................................................................................................
+..................................................................................................................................................................................................................................................
+..................................................................................................................................................................................................................................................
 
 DO NOT WRITE IN THIS AREA 	
-	DO NOT WRITE IN THIS AREA		
+	DO NOT WRITE IN THIS A
 	
-	 	
-	DO NOT WRITE IN THIS AREA
-	 *(c)	 Diagram 1 shows the position of the spheres when sphere A is released.
 	
-	 After being released, sphere A collides with sphere B and comes to rest.
+(ii)	 The beam is uniform with a weight of 3.0 × 104 N.  
+The counterweight has a weight of 1.1 × 105 N.   
+The load has a weight of 4.4 × 104 N.
 	
-	 Spheres B, C and D remain at rest. Sphere E moves away from sphere D.
 	
-	 Diagram 2 shows the position of the spheres when sphere E reaches the 
-highest point.
-A
-B C D E
-Diagram 1
-Diagram 2
-E
-A B C D
-	
-	 Describe the changes in energy and momentum of spheres A and E, from the time 
-sphere A is released until sphere E reaches its highest point.
-	
-	 Ignore the effects of air resistance.
-(6)
+	 Deduce whether the load can be moved to the end of the beam without the 
+crane toppling.
+(5)
 ..................................................................................................................................................................................................................................................
 ..................................................................................................................................................................................................................................................
 ..................................................................................................................................................................................................................................................
@@ -749,15 +784,13 @@ sphere A is released until sphere E reaches its highest point.
 ..................................................................................................................................................................................................................................................
 ..................................................................................................................................................................................................................................................
 ..................................................................................................................................................................................................................................................
-..................................................................................................................................................................................................................................................
-..................................................................................................................................................................................................................................................
-(Total for Question 18 = 11 marks)
+(Total for Question 19 = 13 marks)
 
 
-===== 2025jun Q19 (structured) =====
-*P78753A02532*
+===== 2023may Q20 (structured) =====
+*P71945RA02328*
 Turn over     
-25
+23
  
  
 DO NOT WRITE IN THIS AREA 	
@@ -765,95 +798,48 @@ DO NOT WRITE IN THIS AREA
 	
 	 	
 	DO NOT WRITE IN THIS AREA
-19:	A student stores her bicycle on a rack.
+20	 An actor is wearing a harness. The harness is connected to a cable and support, 
+as shown. 
+cable
+harness
+actor
+support
 	
-The bicycle rests on a rail that can rotate about a pivot. 
-To take the bicycle off the rack, the student uses a handle to lower one end of the rail to 
-the ground.
+(a)	 The force on the cable must not cause the material of the cable to reach its 
+yield point. 
 	
-A piston applies a force to the rail as the rail is lowered to the ground. 
-	
-The diagrams show the bicycle on the rack before and after the rail has been lowered to 
-the ground.
-pivot
-pivot
-rail
-bicycle
-piston
-handle
-	
-(a)	 When the rail is in equilibrium, the principle of moments applies.
-	
-	 State what is meant by the principle of moments.
+	 State what is meant by the yield point of a material.
 (1)
 ..................................................................................................................................................................................................................................................
 ..................................................................................................................................................................................................................................................
+..................................................................................................................................................................................................................................................
+	
+(b)	 The cable and harness are used to accelerate the actor vertically off the ground.
+	
+	
+(i)	 Explain why the forces acting on the actor cause him to accelerate upwards. 
+(2)
+..................................................................................................................................................................................................................................................
+..................................................................................................................................................................................................................................................
+..................................................................................................................................................................................................................................................
+..................................................................................................................................................................................................................................................
 
-*P78753A02632*
+*P71945RA02428*
 DO NOT WRITE IN THIS AREA 	
 	DO NOT WRITE IN THIS AREA		
 	
 	 	
 	DO NOT WRITE IN THIS AREA
-26
+24
  
  
 	
-(b)	 After taking the bicycle off the rack, the student lifts the rail back to its 
-original position.
+	
+(ii)	 The actor has a mass of 77 kg and is lifted vertically from the ground with an 
+acceleration of 2.1 m s–2. 
 	
 	
-(i)	 The uniform rail has a length of 1.40 m and a weight of 95 N.
-	
-	
-	 The student applies a force F to the handle, perpendicular to the rail. The piston 
-applies a force of 160 N to the rail.
-	
-	
-	 The diagram shows these forces acting on the rail.
-pivot
-F
-42
-18
-Not to scale
-160 N
-95 N
-0.37 m
-	
-	
-	 Determine the minimum value of F needed to lift the end of the rail off 
-the ground. 
-(5)
-...................................................................................................................................................................................................................................................
-...................................................................................................................................................................................................................................................
-...................................................................................................................................................................................................................................................
-...................................................................................................................................................................................................................................................
-...................................................................................................................................................................................................................................................
-...................................................................................................................................................................................................................................................
-...................................................................................................................................................................................................................................................
-...................................................................................................................................................................................................................................................
-...................................................................................................................................................................................................................................................
-...................................................................................................................................................................................................................................................
-Minimum value of F = ......................................................
-
-IS AREA		
-	
-	 	
-	DO NOT WRITE IN THIS AREA
-	
-	
-(ii)	 The student could have lifted the rail by applying a vertical upwards force to 
-the handle. 
-	
-	
-	 The force needed to lift the rail is different when the force is vertical compared 
-with when the force is perpendicular to the rail. 
-	
-	
-	 Explain how the minimum vertical force needed is different.
-	
-	
-	 You do not need to include any further calculations.
+	 Show that the tension in the cable is about 920 N.
 (3)
 ..................................................................................................................................................................................................................................................
 ..................................................................................................................................................................................................................................................
@@ -861,30 +847,18 @@ with when the force is perpendicular to the rail.
 ..................................................................................................................................................................................................................................................
 ..................................................................................................................................................................................................................................................
 ..................................................................................................................................................................................................................................................
-(Total for Question 19 = 9 marks)
-
-
-===== 2025jun Q20 (structured) =====
-*P78753A02832*
-DO NOT WRITE IN THIS AREA 	
-	DO NOT WRITE IN THIS AREA		
 	
-	 	
-	DO NOT WRITE IN THIS AREA
-28
- 
- 
-20:	A skydiver jumped from an aeroplane.
+	 (iii)	 To make sure the actor is safe, the stress in the cable must be less than 15% of 
+the yield point stress. 
 	
-(a)	 The initial vertical velocity of the skydiver was zero.
 	
-	 During the first 1.5 s, the skydiver moved a vertical distance of 11 m.
+	 The cable has a yield point stress of 2.5 × 108 Pa.
 	
-	 Air resistance may be considered negligible if the mean acceleration of the skydiver 
-is greater than 0.95 g.
 	
-	 Deduce whether the air resistance acting on the skydiver was negligible during the 
-first 1.5 s.
+	 The diameter of the cable is 7.6 × 10–3 m. 
+	
+	
+	 Deduce whether it is safe to lift the actor with an acceleration of 2.1 m s–2.
 (4)
 ..................................................................................................................................................................................................................................................
 ..................................................................................................................................................................................................................................................
@@ -895,64 +869,22 @@ first 1.5 s.
 ..................................................................................................................................................................................................................................................
 ..................................................................................................................................................................................................................................................
 
-*P78753A02932*
-Turn over     
-29
- 
- 
-DO NOT WRITE IN THIS AREA 	
-	DO NOT WRITE IN THIS AREA		
+		DO NOT WRITE IN THIS AREA		
 	
 	 	
 	DO NOT WRITE IN THIS AREA
 	
-(b)	 The displacement‑time graph for the skydiver between jumping from the aeroplane 
-and opening his parachute is shown.
-0
-5
-10
-15
-20
-25
-0
-–200
-–400
-–600
-–800
-–1000
-Time / s
-Vertical 
-displacement 
-/ m
+(c)	 The original cable is replaced with a new cable made from a different material.  
+This material has a lower Young modulus than the material used to make the 
+original cable.  
 	
-	 Sketch the velocity‑time graph, on the axes below, for the skydiver between jumping 
-from the aeroplane and opening his parachute.
-(2)
-0
-5
-10
-15
-20
-25
-Time / s
-Vertical 
-velocity
-
-*P78753A03032*
-DO NOT WRITE IN THIS AREA 	
-	DO NOT WRITE IN THIS AREA		
+	 The new cable is the same length as the original cable but has a greater diameter.
 	
-	 	
-	DO NOT WRITE IN THIS AREA
-30
- 
- 
+	 The breaking stress is the same for both cables.
 	
-(c)	 After jumping from the aeroplane, the skydiver accelerated and then reached a 
-terminal velocity before opening his parachute. 
-	
-	 Explain how energy conservation applies to the skydiver before opening 
-his parachute.
+	 Explain how the work done to break the new cable is different from the work done 
+to break the original cable. Assume that both materials obey Hooke’s law up to the 
+breaking point.
 (4)
 ..................................................................................................................................................................................................................................................
 ..................................................................................................................................................................................................................................................
@@ -962,27 +894,7 @@ his parachute.
 ..................................................................................................................................................................................................................................................
 ..................................................................................................................................................................................................................................................
 ..................................................................................................................................................................................................................................................
-
-WRITE IN THIS AREA		
-	
-	 	
-	DO NOT WRITE IN THIS AREA
-	
-(d)	 The skydiver opened his parachute and his speed changed. After a time, he reached 
-a terminal velocity.
-	
-	 Explain how the forces on the skydiver caused his acceleration to vary after his 
-parachute opened.
-(5)
 ..................................................................................................................................................................................................................................................
 ..................................................................................................................................................................................................................................................
-..................................................................................................................................................................................................................................................
-..................................................................................................................................................................................................................................................
-..................................................................................................................................................................................................................................................
-..................................................................................................................................................................................................................................................
-..................................................................................................................................................................................................................................................
-..................................................................................................................................................................................................................................................
-..................................................................................................................................................................................................................................................
-..................................................................................................................................................................................................................................................
-(Total for Question 20 = 15 marks)
+(Total for Question 20 = 14 marks)
 

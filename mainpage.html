@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abi's Physics Question Bank</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background: #e9e6e1; color: #56524c; line-height: 1.6; padding: 20px; max-width: 960px; margin: 0 auto; }
+.header { text-align: center; margin-bottom: 24px; padding-bottom: 16px; border-bottom: 2px solid #d3cec5; }
+.header h1 { font-family: "Didot","Bodoni 72","Playfair Display",Georgia,serif; font-style: italic;
+  font-size: 32px; font-weight: 700; letter-spacing: 1px; color: #403d38; margin-bottom: 6px; }
+.header p { font-size: 13px; color: #8d877b; }
+.theme-toggle { position: fixed; top: 14px; right: 14px; height: 34px; padding: 0 14px; border-radius: 17px;
+  border: 1px solid #d3cec5; background: #f7f5f1; color: #56524c; font-size: 13px; font-weight: 600; cursor: pointer; z-index: 100; }
+.theme-toggle:hover { transform: translateY(-2px); }
+.hub { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+.card { display: flex; align-items: center; gap: 14px; text-decoration: none;
+  background: #f7f5f1; border: 1px solid #dbd7cf; border-radius: 12px; padding: 18px 20px;
+  box-shadow: 0 1px 3px rgba(91,83,76,0.08); transition: transform 0.12s, box-shadow 0.12s, border-color 0.12s; }
+.card:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(91,83,76,0.16); border-color: #bcc7cd; }
+.card .icon { font-size: 30px; flex-shrink: 0; }
+.card .t { display: flex; flex-direction: column; }
+.card .t .name { font-family: "Didot","Bodoni 72","Playfair Display",Georgia,serif;
+  font-size: 17px; font-weight: 500; color: #403d38; letter-spacing: 0.3px; }
+.card .t .sub { font-size: 12px; color: #8d877b; margin-top: 1px; }
+.footer { text-align: center; margin-top: 26px; padding-top: 14px; border-top: 1px solid #d3cec5;
+  font-size: 12px; color: #a19b90; }
+
+body.dark { background: #24221e; color: #cfc9bc; }
+body.dark .header { border-bottom-color: #423e36; }
+body.dark .header h1 { color: #e7e3d8; }
+body.dark .theme-toggle { background: #312e28; border-color: #423e36; color: #cfc9bc; }
+body.dark .card { background: #2e2b26; border-color: #423e36; }
+body.dark .card:hover { border-color: #56626b; }
+body.dark .card .t .name { color: #e7e3d8; }
+body.dark .card .t .sub { color: #8d877b; }
+body.dark .footer { border-top-color: #423e36; color: #8d877b; }
+@media (max-width: 640px) { .hub { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<script>try{if(localStorage.getItem('ppTheme')==='dark')document.body.classList.add('dark');}catch(e){}</script>
+<button type="button" id="theme-toggle" class="theme-toggle" title="Toggle night mode">Dark</button>
+
+<div class="header">
+  <h1>Abi's Physics Question Bank</h1>
+  <p>luoxuanni98@gmail.com</p>
+</div>
+
+<div class="hub">
+  <a class="card" href="cie-9702.html">
+    <span class="t"><span class="name"><b>CIE</b> A-Level Physics 9702</span><span class="sub">Question organizer by topic · Paper 1/2/4/5</span></span>
+  </a>
+  <a class="card" href="igcse-0625.html">
+    <span class="t"><span class="name"><b>IGCSE</b> Physics 0625</span><span class="sub">Question organizer by topic · Paper 2 &amp; 4</span></span>
+  </a>
+  <a class="card" href="edexcel-student.html">
+    <span class="t"><span class="name"><b>Edexcel</b> IAL Unit 1 — Student</span><span class="sub">Topic cards · no answers shown</span></span>
+  </a>
+  <a class="card" href="edexcel-teaching.html">
+    <span class="t"><span class="name"><b>Edexcel</b> IAL Unit 1 — Teaching</span><span class="sub">2-D matrix · with mark schemes</span></span>
+  </a>
+  <a class="card" href="physicsbowl.html">
+    <span class="t"><span class="name">Physics Bowl</span><span class="sub">2019–2026 · by topic</span></span>
+  </a>
+  <a class="card" href="glossary.html">
+    <span class="t"><span class="name">Glossary</span><span class="sub">AS definitions &amp; formulas</span></span>
+  </a>
+  <a class="card" href="revision-notes.html">
+    <span class="t"><span class="name">Revision Notes</span><span class="sub">Definitions, formulas &amp; graphs</span></span>
+  </a>
+  <a class="card" href="study-guides.html">
+    <span class="t"><span class="name">Study Guides</span><span class="sub">Exam technique &amp; advice</span></span>
+  </a>
+</div>
+
+<div class="footer">Physics past-paper organizer &middot; Cambridge 9702 / 0625 &middot; Edexcel IAL &middot; Physics Bowl</div>
+
+<script>
+var themeToggleBtn = document.getElementById('theme-toggle');
+function applyTheme(mode) {
+  document.body.classList.toggle('dark', mode === 'dark');
+  if (themeToggleBtn) themeToggleBtn.textContent = mode === 'dark' ? 'Light' : 'Dark';
+  try { localStorage.setItem('ppTheme', mode); } catch (e) {}
+}
+if (themeToggleBtn) {
+  themeToggleBtn.addEventListener('click', function() {
+    applyTheme(document.body.classList.contains('dark') ? 'light' : 'dark');
+  });
+  applyTheme(document.body.classList.contains('dark') ? 'dark' : 'light');
+}
+</script>
+</body>
+</html>

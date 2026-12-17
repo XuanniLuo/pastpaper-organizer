@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Physics Bowl · Topic 14 &amp; 15 公式速查</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { -webkit-text-size-adjust: 100%; }
+body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: #eceae5; color: #2b2a27; line-height: 1.5; }
+
+.slide { background: #fff; border-radius: 14px; box-shadow: 0 2px 10px rgba(40,36,30,0.12);
+  max-width: 800px; margin: 20px auto; padding: 40px 48px; min-height: 90vh; }
+
+.slide .kicker { font-size: 12px; letter-spacing: 2px; font-weight: 700; color: #8a6d3b; text-transform: uppercase; margin-bottom: 6px; }
+.slide h1 { font-family: "Didot","Bodoni 72","Playfair Display",Georgia,serif; font-style: italic;
+  font-size: 30px; font-weight: 700; color: #1f1d1a; margin-bottom: 4px; }
+.slide h2 { font-family: "Didot","Bodoni 72","Playfair Display",Georgia,serif;
+  font-size: 22px; font-weight: 700; color: #3a382f; border-bottom: 2px solid #d8d2c4; padding-bottom: 8px; margin: 18px 0 12px; }
+.slide .sub { color: #7d786c; font-size: 13px; margin-top: 4px; }
+
+/* equation blocks */
+.eq { display: flex; align-items: baseline; gap: 12px; margin: 10px 0; padding: 8px 12px;
+  border-left: 3px solid #b08d57; background: #faf7f1; border-radius: 0 8px 8px 0; }
+.eq .name { flex: 0 0 180px; font-size: 13px; font-weight: 700; color: #5b564b; }
+.eq .formula { font-family: "SF Mono", "Menlo", "Consolas", monospace; font-size: 15px; color: #1f3a4d; font-weight: 600; }
+.eq .zh { display: block; font-size: 12px; color: #8a8478; font-weight: 400; margin-top: 1px; }
+
+.note { font-size: 12.5px; color: #6b6559; margin: 6px 2px; padding: 6px 10px; background: #f2efe8; border-radius: 6px; }
+
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0 24px; }
+
+/* title slide */
+.cover { text-align: center; display: flex; flex-direction: column; justify-content: center; }
+.cover .brand { letter-spacing: 4px; font-weight: 800; color: #8a6d3b; font-size: 14px; margin-bottom: 18px; }
+.cover h1 { font-size: 40px; margin-bottom: 10px; }
+.cover .t14 { font-size: 20px; font-weight: 700; color: #7c4a3a; }
+.cover .t15 { font-size: 20px; font-weight: 700; color: #3a5a6d; }
+.cover .count { margin-top: 26px; font-size: 14px; color: #7d786c; }
+
+.page-no { text-align: right; font-size: 11px; color: #b4aea0; margin-top: 22px; }
+
+var { font-style: italic; }
+b { color: #1f1d1a; }
+
+@media print {
+  body { background: #fff; }
+  .slide { box-shadow: none; border-radius: 0; max-width: none; margin: 0; min-height: 0;
+    page-break-after: always; padding: 32px 40px; }
+  .slide:last-child { page-break-after: auto; }
+}
+</style>
+</head>
+<body>
+
+<!-- Slide 1 : cover -->
+<section class="slide cover">
+  <div class="brand">PHYSICS BOWL · 物理碗</div>
+  <h1>Topic 14 &amp; 15<br>公式速查</h1>
+  <div class="t14">Thermodynamics &amp; Heat · 热力学与热</div>
+  <div class="t15">Fluids · 流体</div>
+  <div class="count">共 39 题 · 28（热力学）+ 11（流体）</div>
+</section>
+
+<!-- Slide 2 : kinetic theory -->
+<section class="slide">
+  <div class="kicker">Topic 14 · Thermodynamics &amp; Heat</div>
+  <h1>气体分子动理论</h1>
+  <div class="sub">Kinetic Theory of Gases</div>
+  <div class="eq"><span class="name">平均平动动能</span><span class="formula">½m<var>v</var>² = (3/2)<var>kT</var></span></div>
+  <div class="eq"><span class="name">方均根速率</span><span class="formula"><var>v</var><sub>rms</sub> = √(3<var>kT</var>/<var>m</var>) = √(3<var>RT</var>/<var>M</var>)</span></div>
+  <div class="note">轻分子速率更大：<span class="formula" style="font-size:13px"><var>v</var><sub>rms</sub> ∝ 1/√<var>m</var></span>（例如 H₂ 比同温下重气体更快）</div>
+  <div class="note">温度升高 ⇒ 分子平动动能↑ ⇒ 温度与压强都升高</div>
+</section>
+
+<!-- Slide 3 : ideal gas -->
+<section class="slide">
+  <div class="kicker">Topic 14 · Thermodynamics &amp; Heat</div>
+  <h1>理想气体状态方程</h1>
+  <div class="sub">Ideal Gas Law</div>
+  <div class="eq"><span class="name">状态方程</span><span class="formula"><var>PV</var> = <var>nRT</var></span></div>
+  <div class="eq"><span class="name">两态关系</span><span class="formula"><var>P</var>₁<var>V</var>₁/<var>T</var>₁ = <var>P</var>₂<var>V</var>₂/<var>T</var>₂</span></div>
+  <div class="note">等温时 <var>PV</var> = 常数（<var>T</var> 不变）；温度用开尔文 <b>K</b></div>
+</section>
+
+<!-- Slide 4 : processes -->
+<section class="slide">
+  <div class="kicker">Topic 14 · Thermodynamics &amp; Heat</div>
+  <h1>热力学过程</h1>
+  <div class="sub">Thermodynamic Processes</div>
+  <div class="eq"><span class="name">等容 <span class="zh">(V 不变)</span></span><span class="formula"><var>W</var> = 0，<var>Q</var> = <var>nC<sub>V</sub></var>Δ<var>T</var></span></div>
+  <div class="eq"><span class="name">等压 <span class="zh">(P 不变)</span></span><span class="formula"><var>W</var> = <var>P</var>Δ<var>V</var>，<var>Q</var> = <var>nC<sub>P</sub></var>Δ<var>T</var></span></div>
+  <div class="eq"><span class="name">等温 <span class="zh">(T 不变)</span></span><span class="formula">Δ<var>U</var> = 0，<var>Q</var> = <var>W</var> = <var>nRT</var>·ln(<var>V</var>₂/<var>V</var>₁)</span></div>
+  <div class="eq"><span class="name">绝热 <span class="zh">(Q = 0)</span></span><span class="formula">Δ<var>U</var> = −<var>W</var></span></div>
+  <div class="note">绝热膨胀对外做功 ⇒ 内能减小、温度降低</div>
+  <div class="note">绝热自由膨胀：<var>W</var> = 0 ⇒ Δ<var>U</var> = 0 ⇒ 温度不变</div>
+</section>
+
+<!-- Slide 5 : first law + engine -->
+<section class="slide">
+  <div class="kicker">Topic 14 · Thermodynamics &amp; Heat</div>
+  <h1>第一定律 &amp; 热机效率</h1>
+  <div class="sub">First Law · Heat Engines</div>
+  <div class="eq"><span class="name">热力学第一定律</span><span class="formula">Δ<var>U</var> = <var>Q</var> − <var>W</var></span></div>
+  <div class="eq"><span class="name">热机效率</span><span class="formula"><var>η</var> = <var>W</var>/<var>Q</var><sub>in</sub> = 1 − <var>Q</var><sub>L</sub>/<var>Q</var><sub>H</sub></span></div>
+  <div class="eq"><span class="name">卡诺效率</span><span class="formula"><var>η</var><sub>c</sub> = 1 − <var>T</var><sub>L</sub>/<var>T</var><sub>H</sub></span></div>
+  <div class="note">温度用开尔文；排热量 <var>Q</var><sub>exhaust</sub> = <var>Q</var><sub>in</sub>(1 − <var>η</var>)</div>
+</section>
+
+<!-- Slide 6 : heat transfer -->
+<section class="slide">
+  <div class="kicker">Topic 14 · Thermodynamics &amp; Heat</div>
+  <h1>热传递</h1>
+  <div class="sub">Heat Transfer</div>
+  <div class="eq"><span class="name">热传导 <span class="zh">傅里叶</span></span><span class="formula"><var>P</var> = <var>kA</var>Δ<var>T</var>/<var>L</var></span></div>
+  <div class="eq"><span class="name">黑体辐射 <span class="zh">斯特藩–玻尔兹曼</span></span><span class="formula"><var>P</var> = <var>σAT</var>⁴</span></div>
+  <div class="note"><var>T</var> 翻倍 ⇒ 辐射功率 ×16</div>
+  <div class="eq"><span class="name">维恩位移 <span class="zh">Wien</span></span><span class="formula"><var>λ</var><sub>max</sub> = <var>b</var>/<var>T</var>（∝ 1/<var>T</var>）</span></div>
+  <div class="note">温度升高 ⇒ 峰值波长向短波移动</div>
+  <div class="eq"><span class="name">潜热 <span class="zh">相变</span></span><span class="formula"><var>Q</var> = <var>mL<sub>f</sub></var>（熔化）/ <var>mL<sub>v</sub></var>（汽化）</span></div>
+</section>
+
+<!-- Slide 7 : expansion + misc -->
+<section class="slide">
+  <div class="kicker">Topic 14 · Thermodynamics &amp; Heat</div>
+  <h1>热膨胀 &amp; 其他</h1>
+  <div class="sub">Expansion &amp; Misc</div>
+  <div class="eq"><span class="name">线膨胀</span><span class="formula">Δ<var>L</var> = <var>L</var>₀<var>α</var>Δ<var>T</var></span></div>
+  <div class="eq"><span class="name">体膨胀</span><span class="formula">Δ<var>V</var> = <var>V</var>₀<var>β</var>Δ<var>T</var></span></div>
+  <div class="eq"><span class="name">比热比 <span class="zh">双原子</span></span><span class="formula"><var>γ</var> = <var>C<sub>P</sub></var>/<var>C<sub>V</sub></var> = 1.4</span></div>
+  <div class="eq"><span class="name">道尔顿分压</span><span class="formula"><var>P</var> = (<var>P</var>₁<var>V</var>₁ + <var>P</var>₂<var>V</var>₂)/<var>V</var><sub>total</sub></span></div>
+  <div class="note">水的密度异常：水在 <b>4 °C</b> 时密度最大</div>
+</section>
+
+<!-- Slide 8 : pressure + buoyancy -->
+<section class="slide">
+  <div class="kicker">Topic 15 · Fluids</div>
+  <h1>压强 &amp; 浮力</h1>
+  <div class="sub">Pressure &amp; Buoyancy</div>
+  <div class="eq"><span class="name">压强</span><span class="formula"><var>P</var> = <var>F</var>/<var>A</var> = <var>mg</var>/<var>A</var></span></div>
+  <div class="eq"><span class="name">浮力 <span class="zh">阿基米德</span></span><span class="formula"><var>F</var><sub>b</sub> = <var>ρ</var><sub>fluid</sub><var>gV</var><sub>排</sub></span></div>
+  <div class="eq"><span class="name">漂浮条件</span><span class="formula"><var>ρ</var><sub>液</sub><var>V</var><sub>浸</sub><var>g</var> = <var>mg</var></span></div>
+  <div class="note">浸没体积 <var>V</var><sub>浸</sub> ∝ 1/<var>ρ</var><sub>液</sub>（液体越密，浸入越少）</div>
+  <div class="note">排开液体总体积不变 ⇒ 液面高度不变</div>
+</section>
+
+<!-- Slide 9 : fluid dynamics -->
+<section class="slide">
+  <div class="kicker">Topic 15 · Fluids</div>
+  <h1>流体动力学</h1>
+  <div class="sub">Fluid Dynamics</div>
+  <div class="eq"><span class="name">连续性方程</span><span class="formula"><var>A</var>₁<var>v</var>₁ = <var>A</var>₂<var>v</var>₂</span></div>
+  <div class="eq"><span class="name">伯努利方程</span><span class="formula"><var>P</var> + ½<var>ρv</var>² + <var>ρgh</var> = 常数</span></div>
+  <div class="eq"><span class="name">水平流压差</span><span class="formula">Δ<var>P</var> = ½<var>ρ</var>(<var>v</var>₂² − <var>v</var>₁²)</span></div>
+  <div class="eq"><span class="name">托里拆利 <span class="zh">小孔流速</span></span><span class="formula"><var>v</var> = √(2<var>gh</var>)</span></div>
+  <div class="note">文丘里管：用伯努利 + 连续性方程测流速（流速↑ ⇒ 压强↓）</div>
+</section>
+
+</body>
+</html>

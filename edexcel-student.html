@@ -103,6 +103,15 @@ body.dark .answer-btn:hover { background: #333a3e; border-color: #56626b; color:
 body.dark .answer-reveal { color: #cfc9bc; }
 body.dark .answer-letter { background: #94a5af; color: #24221e; }
 body.dark .ms-title { color: #9cd09c; }
+.q-sub { font-size: 11.5px; font-weight: 700; color: #a19b90; margin: 12px 0 5px; padding-left: 2px; }
+.q-sub .sub-count { font-weight: 600; opacity: 0.8; }
+body.dark .q-sub { color: #8d877b; }
+.toggle-row { display: flex; gap: 6px; margin: 10px 0 6px; }
+.toggle-btn { font-size: 12px; font-weight: 700; padding: 4px 12px; border-radius: 6px; border: 1px solid #d5e0e4; background: #e8edf0; color: #5c7a8a; cursor: pointer; transition: background 0.12s, border-color 0.12s; }
+.toggle-btn.active { background: #7c8d97; border-color: #7c8d97; color: #fff; }
+.view-group.hidden { display: none; }
+body.dark .toggle-btn { background: #333a3e; border-color: #4a565e; color: #9fb0ba; }
+body.dark .toggle-btn.active { background: #94a5af; border-color: #94a5af; color: #24221e; }
 </style>
 </head>
 <body class="dark">
@@ -121,7 +130,117 @@ body.dark .ms-title { color: #9cd09c; }
   <h1>Edexcel IAL Physics &mdash; Unit 1</h1>
   <div class="years">Mechanics and Materials (WPH11/01) &middot; 2019&ndash;2026 &middot; 共 393 题</div>
 </div>
-<div class="topic-card"><div class="topic-header"><div class="topic-num" style="background:#8fa3ad">1</div><div class="topic-info"><div class="topic-name">1. Motion, Units &amp; Kinematics · 运动学·单位·矢量</div><div class="topic-count"><span class="q-count">100</span> 题 · MCQ <span class="q-count">64</span> / 大题 <span class="q-count">36</span></div></div><div class="chevron">&#9660;</div></div><div class="sub-list"><div class="q-viewer"></div><div class="q-section">选择题 · MCQ <span class="sub-count">(64)</span></div><div class="q-grid"><button type="button" class="q-chip" data-qid="2019jan-mcq-Q01"><span class="chip-year">19Jan</span><span class="chip-q">Q01</span></button>
+<div class="topic-card"><div class="topic-header"><div class="topic-num" style="background:#8fa3ad">1</div><div class="topic-info"><div class="topic-name">1. Motion, Units &amp; Kinematics · 运动学·单位·矢量</div><div class="topic-count"><span class="q-count">99</span> 题 · MCQ <span class="q-count">64</span> / 大题 <span class="q-count">35</span></div></div><div class="chevron">&#9660;</div></div><div class="sub-list"><div class="q-viewer"></div><div class="toggle-row"><button type="button" class="toggle-btn" data-view="sub">按细分</button><button type="button" class="toggle-btn active" data-view="year">按年份</button></div><div class="view-group by-sub hidden"><div class="q-section">选择题 · MCQ <span class="sub-count">(64)</span></div>
+<div class="q-sub">vector/scalar quantities · 矢量/标量 <span class="sub-count">(16)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2019jan-mcq-Q01"><span class="chip-year">19Jan</span><span class="chip-q">Q01</span></button>
+<button type="button" class="q-chip" data-qid="2019may-mcq-Q01"><span class="chip-year">19May</span><span class="chip-q">Q01</span></button>
+<button type="button" class="q-chip" data-qid="2020may-mcq-Q01"><span class="chip-year">20May</span><span class="chip-q">Q01</span></button>
+<button type="button" class="q-chip" data-qid="2021jan-mcq-Q08"><span class="chip-year">21Jan</span><span class="chip-q">Q08</span></button>
+<button type="button" class="q-chip" data-qid="2021may-mcq-Q01"><span class="chip-year">21May</span><span class="chip-q">Q01</span></button>
+<button type="button" class="q-chip" data-qid="2022jan-mcq-Q02"><span class="chip-year">22Jan</span><span class="chip-q">Q02</span></button>
+<button type="button" class="q-chip" data-qid="2022may-mcq-Q03"><span class="chip-year">22May</span><span class="chip-q">Q03</span></button>
+<button type="button" class="q-chip" data-qid="2022oct-mcq-Q02"><span class="chip-year">22Oct</span><span class="chip-q">Q02</span></button>
+<button type="button" class="q-chip" data-qid="2023jan-mcq-Q01"><span class="chip-year">23Jan</span><span class="chip-q">Q01</span></button>
+<button type="button" class="q-chip" data-qid="2023may-mcq-Q01"><span class="chip-year">23May</span><span class="chip-q">Q01</span></button>
+<button type="button" class="q-chip" data-qid="2023oct-mcq-Q01"><span class="chip-year">23Oct</span><span class="chip-q">Q01</span></button>
+<button type="button" class="q-chip" data-qid="2024jan-mcq-Q02"><span class="chip-year">24Jan</span><span class="chip-q">Q02</span></button>
+<button type="button" class="q-chip" data-qid="2024may-mcq-Q04"><span class="chip-year">24May</span><span class="chip-q">Q04</span></button>
+<button type="button" class="q-chip" data-qid="2024oct-mcq-Q02"><span class="chip-year">24Oct</span><span class="chip-q">Q02</span></button>
+<button type="button" class="q-chip" data-qid="2025jan-mcq-Q03"><span class="chip-year">25Jan</span><span class="chip-q">Q03</span></button>
+<button type="button" class="q-chip" data-qid="sam-mcq-Q01"><span class="chip-year">SAM</span><span class="chip-q">Q01</span></button></div>
+<div class="q-sub">vector addition · 矢量加法 <span class="sub-count">(5)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2019may-mcq-Q09"><span class="chip-year">19May</span><span class="chip-q">Q09</span></button>
+<button type="button" class="q-chip" data-qid="2020jan-mcq-Q03"><span class="chip-year">20Jan</span><span class="chip-q">Q03</span></button>
+<button type="button" class="q-chip" data-qid="2020may-mcq-Q04"><span class="chip-year">20May</span><span class="chip-q">Q04</span></button>
+<button type="button" class="q-chip" data-qid="2021oct-mcq-Q04"><span class="chip-year">21Oct</span><span class="chip-q">Q04</span></button>
+<button type="button" class="q-chip" data-qid="2022jan-mcq-Q04"><span class="chip-year">22Jan</span><span class="chip-q">Q04</span></button></div>
+<div class="q-sub">vector resolution · 矢量分解 <span class="sub-count">(1)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2019oct-mcq-Q05"><span class="chip-year">19Oct</span><span class="chip-q">Q05</span></button></div>
+<div class="q-sub">kinematics equations (suvat) · 运动学公式 <span class="sub-count">(21)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2019jan-mcq-Q06"><span class="chip-year">19Jan</span><span class="chip-q">Q06</span></button>
+<button type="button" class="q-chip" data-qid="2019may-mcq-Q04"><span class="chip-year">19May</span><span class="chip-q">Q04</span></button>
+<button type="button" class="q-chip" data-qid="2019oct-mcq-Q09"><span class="chip-year">19Oct</span><span class="chip-q">Q09</span></button>
+<button type="button" class="q-chip" data-qid="2020may-mcq-Q07"><span class="chip-year">20May</span><span class="chip-q">Q07</span></button>
+<button type="button" class="q-chip" data-qid="2021jan-mcq-Q01"><span class="chip-year">21Jan</span><span class="chip-q">Q01</span></button>
+<button type="button" class="q-chip" data-qid="2021jan-mcq-Q04"><span class="chip-year">21Jan</span><span class="chip-q">Q04</span></button>
+<button type="button" class="q-chip" data-qid="2021may-mcq-Q07"><span class="chip-year">21May</span><span class="chip-q">Q07</span></button>
+<button type="button" class="q-chip" data-qid="2021oct-mcq-Q07"><span class="chip-year">21Oct</span><span class="chip-q">Q07</span></button>
+<button type="button" class="q-chip" data-qid="2022jan-mcq-Q05"><span class="chip-year">22Jan</span><span class="chip-q">Q05</span></button>
+<button type="button" class="q-chip" data-qid="2022may-mcq-Q05"><span class="chip-year">22May</span><span class="chip-q">Q05</span></button>
+<button type="button" class="q-chip" data-qid="2023jan-mcq-Q04"><span class="chip-year">23Jan</span><span class="chip-q">Q04</span></button>
+<button type="button" class="q-chip" data-qid="2023jan-mcq-Q05"><span class="chip-year">23Jan</span><span class="chip-q">Q05</span></button>
+<button type="button" class="q-chip" data-qid="2023may-mcq-Q06"><span class="chip-year">23May</span><span class="chip-q">Q06</span></button>
+<button type="button" class="q-chip" data-qid="2023may-mcq-Q07"><span class="chip-year">23May</span><span class="chip-q">Q07</span></button>
+<button type="button" class="q-chip" data-qid="2024jan-mcq-Q05"><span class="chip-year">24Jan</span><span class="chip-q">Q05</span></button>
+<button type="button" class="q-chip" data-qid="2024may-mcq-Q08"><span class="chip-year">24May</span><span class="chip-q">Q08</span></button>
+<button type="button" class="q-chip" data-qid="2025jan-mcq-Q02"><span class="chip-year">25Jan</span><span class="chip-q">Q02</span></button>
+<button type="button" class="q-chip" data-qid="2025jan-mcq-Q07"><span class="chip-year">25Jan</span><span class="chip-q">Q07</span></button>
+<button type="button" class="q-chip" data-qid="2025may-mcq-Q03"><span class="chip-year">25May</span><span class="chip-q">Q03</span></button>
+<button type="button" class="q-chip" data-qid="2026may-mcq-Q04"><span class="chip-year">26May</span><span class="chip-q">Q04</span></button>
+<button type="button" class="q-chip" data-qid="sam-mcq-Q06"><span class="chip-year">SAM</span><span class="chip-q">Q06</span></button></div>
+<div class="q-sub">kinematics graphs · 运动图线 <span class="sub-count">(19)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2020jan-mcq-Q05"><span class="chip-year">20Jan</span><span class="chip-q">Q05</span></button>
+<button type="button" class="q-chip" data-qid="2020may-mcq-Q09"><span class="chip-year">20May</span><span class="chip-q">Q09</span></button>
+<button type="button" class="q-chip" data-qid="2020may-mcq-Q10"><span class="chip-year">20May</span><span class="chip-q">Q10</span></button>
+<button type="button" class="q-chip" data-qid="2021jan-mcq-Q03"><span class="chip-year">21Jan</span><span class="chip-q">Q03</span></button>
+<button type="button" class="q-chip" data-qid="2021oct-mcq-Q01"><span class="chip-year">21Oct</span><span class="chip-q">Q01</span></button>
+<button type="button" class="q-chip" data-qid="2022jan-mcq-Q01"><span class="chip-year">22Jan</span><span class="chip-q">Q01</span></button>
+<button type="button" class="q-chip" data-qid="2022jan-mcq-Q03"><span class="chip-year">22Jan</span><span class="chip-q">Q03</span></button>
+<button type="button" class="q-chip" data-qid="2022may-mcq-Q08"><span class="chip-year">22May</span><span class="chip-q">Q08</span></button>
+<button type="button" class="q-chip" data-qid="2022oct-mcq-Q01"><span class="chip-year">22Oct</span><span class="chip-q">Q01</span></button>
+<button type="button" class="q-chip" data-qid="2022oct-mcq-Q04"><span class="chip-year">22Oct</span><span class="chip-q">Q04</span></button>
+<button type="button" class="q-chip" data-qid="2023jan-mcq-Q07"><span class="chip-year">23Jan</span><span class="chip-q">Q07</span></button>
+<button type="button" class="q-chip" data-qid="2023oct-mcq-Q04"><span class="chip-year">23Oct</span><span class="chip-q">Q04</span></button>
+<button type="button" class="q-chip" data-qid="2024jan-mcq-Q10"><span class="chip-year">24Jan</span><span class="chip-q">Q10</span></button>
+<button type="button" class="q-chip" data-qid="2024may-mcq-Q02"><span class="chip-year">24May</span><span class="chip-q">Q02</span></button>
+<button type="button" class="q-chip" data-qid="2024oct-mcq-Q03"><span class="chip-year">24Oct</span><span class="chip-q">Q03</span></button>
+<button type="button" class="q-chip" data-qid="2025jan-mcq-Q05"><span class="chip-year">25Jan</span><span class="chip-q">Q05</span></button>
+<button type="button" class="q-chip" data-qid="2025jan-mcq-Q08"><span class="chip-year">25Jan</span><span class="chip-q">Q08</span></button>
+<button type="button" class="q-chip" data-qid="2025may-mcq-Q06"><span class="chip-year">25May</span><span class="chip-q">Q06</span></button>
+<button type="button" class="q-chip" data-qid="2026may-mcq-Q06"><span class="chip-year">26May</span><span class="chip-q">Q06</span></button></div>
+<div class="q-sub">unit prefixes · 单位词头 <span class="sub-count">(1)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2019oct-mcq-Q01"><span class="chip-year">19Oct</span><span class="chip-q">Q01</span></button></div>
+<div class="q-sub">units · 单位 <span class="sub-count">(1)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2022jan-mcq-Q10"><span class="chip-year">22Jan</span><span class="chip-q">Q10</span></button></div><div class="q-section">大题 · Structured <span class="sub-count">(35)</span></div>
+<div class="q-sub">vector/scalar quantities · 矢量/标量 <span class="sub-count">(1)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2025may-structured-Q12"><span class="chip-year">25May</span><span class="chip-q">Q12</span></button></div>
+<div class="q-sub">vector resolution · 矢量分解 <span class="sub-count">(3)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2022jan-structured-Q18"><span class="chip-year">22Jan</span><span class="chip-q">Q18</span></button>
+<button type="button" class="q-chip" data-qid="2022may-structured-Q18"><span class="chip-year">22May</span><span class="chip-q">Q18</span></button>
+<button type="button" class="q-chip" data-qid="2026may-structured-Q18"><span class="chip-year">26May</span><span class="chip-q">Q18</span></button></div>
+<div class="q-sub">kinematics equations (suvat) · 运动学公式 <span class="sub-count">(25)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2019jan-structured-Q12"><span class="chip-year">19Jan</span><span class="chip-q">Q12</span></button>
+<button type="button" class="q-chip" data-qid="2019jan-structured-Q16"><span class="chip-year">19Jan</span><span class="chip-q">Q16</span></button>
+<button type="button" class="q-chip" data-qid="2019may-structured-Q14"><span class="chip-year">19May</span><span class="chip-q">Q14</span></button>
+<button type="button" class="q-chip" data-qid="2019oct-structured-Q13"><span class="chip-year">19Oct</span><span class="chip-q">Q13</span></button>
+<button type="button" class="q-chip" data-qid="2020jan-structured-Q11"><span class="chip-year">20Jan</span><span class="chip-q">Q11</span></button>
+<button type="button" class="q-chip" data-qid="2020jan-structured-Q15"><span class="chip-year">20Jan</span><span class="chip-q">Q15</span></button>
+<button type="button" class="q-chip" data-qid="2020jan-structured-Q16"><span class="chip-year">20Jan</span><span class="chip-q">Q16</span></button>
+<button type="button" class="q-chip" data-qid="2020may-structured-Q17"><span class="chip-year">20May</span><span class="chip-q">Q17</span></button>
+<button type="button" class="q-chip" data-qid="2021jan-structured-Q13"><span class="chip-year">21Jan</span><span class="chip-q">Q13</span></button>
+<button type="button" class="q-chip" data-qid="2021may-structured-Q12"><span class="chip-year">21May</span><span class="chip-q">Q12</span></button>
+<button type="button" class="q-chip" data-qid="2021may-structured-Q14"><span class="chip-year">21May</span><span class="chip-q">Q14</span></button>
+<button type="button" class="q-chip" data-qid="2021oct-structured-Q16"><span class="chip-year">21Oct</span><span class="chip-q">Q16</span></button>
+<button type="button" class="q-chip" data-qid="2022oct-structured-Q15"><span class="chip-year">22Oct</span><span class="chip-q">Q15</span></button>
+<button type="button" class="q-chip" data-qid="2023jan-structured-Q11"><span class="chip-year">23Jan</span><span class="chip-q">Q11</span></button>
+<button type="button" class="q-chip" data-qid="2023may-structured-Q11"><span class="chip-year">23May</span><span class="chip-q">Q11</span></button>
+<button type="button" class="q-chip" data-qid="2023may-structured-Q14"><span class="chip-year">23May</span><span class="chip-q">Q14</span></button>
+<button type="button" class="q-chip" data-qid="2023oct-structured-Q13"><span class="chip-year">23Oct</span><span class="chip-q">Q13</span></button>
+<button type="button" class="q-chip" data-qid="2024jan-structured-Q12"><span class="chip-year">24Jan</span><span class="chip-q">Q12</span></button>
+<button type="button" class="q-chip" data-qid="2024may-structured-Q13"><span class="chip-year">24May</span><span class="chip-q">Q13</span></button>
+<button type="button" class="q-chip" data-qid="2024may-structured-Q17"><span class="chip-year">24May</span><span class="chip-q">Q17</span></button>
+<button type="button" class="q-chip" data-qid="2024oct-structured-Q14"><span class="chip-year">24Oct</span><span class="chip-q">Q14</span></button>
+<button type="button" class="q-chip" data-qid="2025jan-structured-Q19"><span class="chip-year">25Jan</span><span class="chip-q">Q19</span></button>
+<button type="button" class="q-chip" data-qid="2025may-structured-Q13"><span class="chip-year">25May</span><span class="chip-q">Q13</span></button>
+<button type="button" class="q-chip" data-qid="2025may-structured-Q20"><span class="chip-year">25May</span><span class="chip-q">Q20</span></button>
+<button type="button" class="q-chip" data-qid="sam-structured-Q13"><span class="chip-year">SAM</span><span class="chip-q">Q13</span></button></div>
+<div class="q-sub">kinematics graphs · 运动图线 <span class="sub-count">(6)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2019jan-structured-Q11"><span class="chip-year">19Jan</span><span class="chip-q">Q11</span></button>
+<button type="button" class="q-chip" data-qid="2019may-structured-Q13"><span class="chip-year">19May</span><span class="chip-q">Q13</span></button>
+<button type="button" class="q-chip" data-qid="2019oct-structured-Q17"><span class="chip-year">19Oct</span><span class="chip-q">Q17</span></button>
+<button type="button" class="q-chip" data-qid="2023may-structured-Q12"><span class="chip-year">23May</span><span class="chip-q">Q12</span></button>
+<button type="button" class="q-chip" data-qid="2026may-structured-Q15"><span class="chip-year">26May</span><span class="chip-q">Q15</span></button>
+<button type="button" class="q-chip" data-qid="sam-structured-Q16"><span class="chip-year">SAM</span><span class="chip-q">Q16</span></button></div></div><div class="view-group by-year"><div class="q-section">选择题 · MCQ <span class="sub-count">(64)</span></div><div class="q-grid"><button type="button" class="q-chip" data-qid="2019jan-mcq-Q01"><span class="chip-year">19Jan</span><span class="chip-q">Q01</span></button>
 <button type="button" class="q-chip" data-qid="2019jan-mcq-Q06"><span class="chip-year">19Jan</span><span class="chip-q">Q06</span></button>
 <button type="button" class="q-chip" data-qid="2019may-mcq-Q01"><span class="chip-year">19May</span><span class="chip-q">Q01</span></button>
 <button type="button" class="q-chip" data-qid="2019may-mcq-Q04"><span class="chip-year">19May</span><span class="chip-q">Q04</span></button>
@@ -184,8 +303,7 @@ body.dark .ms-title { color: #9cd09c; }
 <button type="button" class="q-chip" data-qid="2026may-mcq-Q04"><span class="chip-year">26May</span><span class="chip-q">Q04</span></button>
 <button type="button" class="q-chip" data-qid="2026may-mcq-Q06"><span class="chip-year">26May</span><span class="chip-q">Q06</span></button>
 <button type="button" class="q-chip" data-qid="sam-mcq-Q01"><span class="chip-year">SAM</span><span class="chip-q">Q01</span></button>
-<button type="button" class="q-chip" data-qid="sam-mcq-Q06"><span class="chip-year">SAM</span><span class="chip-q">Q06</span></button></div>
-<div class="q-section">大题 · Structured <span class="sub-count">(36)</span></div><div class="q-grid"><button type="button" class="q-chip" data-qid="2019jan-structured-Q11"><span class="chip-year">19Jan</span><span class="chip-q">Q11</span></button>
+<button type="button" class="q-chip" data-qid="sam-mcq-Q06"><span class="chip-year">SAM</span><span class="chip-q">Q06</span></button></div><div class="q-section">大题 · Structured <span class="sub-count">(35)</span></div><div class="q-grid"><button type="button" class="q-chip" data-qid="2019jan-structured-Q11"><span class="chip-year">19Jan</span><span class="chip-q">Q11</span></button>
 <button type="button" class="q-chip" data-qid="2019jan-structured-Q12"><span class="chip-year">19Jan</span><span class="chip-q">Q12</span></button>
 <button type="button" class="q-chip" data-qid="2019jan-structured-Q16"><span class="chip-year">19Jan</span><span class="chip-q">Q16</span></button>
 <button type="button" class="q-chip" data-qid="2019may-structured-Q13"><span class="chip-year">19May</span><span class="chip-q">Q13</span></button>
@@ -212,7 +330,6 @@ body.dark .ms-title { color: #9cd09c; }
 <button type="button" class="q-chip" data-qid="2024may-structured-Q13"><span class="chip-year">24May</span><span class="chip-q">Q13</span></button>
 <button type="button" class="q-chip" data-qid="2024may-structured-Q17"><span class="chip-year">24May</span><span class="chip-q">Q17</span></button>
 <button type="button" class="q-chip" data-qid="2024oct-structured-Q14"><span class="chip-year">24Oct</span><span class="chip-q">Q14</span></button>
-<button type="button" class="q-chip" data-qid="2024oct-structured-Q15"><span class="chip-year">24Oct</span><span class="chip-q">Q15</span></button>
 <button type="button" class="q-chip" data-qid="2025jan-structured-Q19"><span class="chip-year">25Jan</span><span class="chip-q">Q19</span></button>
 <button type="button" class="q-chip" data-qid="2025may-structured-Q12"><span class="chip-year">25May</span><span class="chip-q">Q12</span></button>
 <button type="button" class="q-chip" data-qid="2025may-structured-Q13"><span class="chip-year">25May</span><span class="chip-q">Q13</span></button>
@@ -220,7 +337,7 @@ body.dark .ms-title { color: #9cd09c; }
 <button type="button" class="q-chip" data-qid="2026may-structured-Q15"><span class="chip-year">26May</span><span class="chip-q">Q15</span></button>
 <button type="button" class="q-chip" data-qid="2026may-structured-Q18"><span class="chip-year">26May</span><span class="chip-q">Q18</span></button>
 <button type="button" class="q-chip" data-qid="sam-structured-Q13"><span class="chip-year">SAM</span><span class="chip-q">Q13</span></button>
-<button type="button" class="q-chip" data-qid="sam-structured-Q16"><span class="chip-year">SAM</span><span class="chip-q">Q16</span></button></div><div class="q-templates" style="display:none"><div class="q-detail" data-qid="2019jan-mcq-Q01">
+<button type="button" class="q-chip" data-qid="sam-structured-Q16"><span class="chip-year">SAM</span><span class="chip-q">Q16</span></button></div></div><div class="q-templates" style="display:none"><div class="q-detail" data-qid="2019jan-mcq-Q01">
   <div class="q-card">
     <div class="q-meta"><span class="q-tag paper">19Jan</span><span class="q-tag qnum">Q01</span><span class="q-tag marks">1 mark</span></div>
     <img class="q-img" src="edexcel-png/2019jan_Q01_p0.png" loading="lazy" alt="">
@@ -1186,19 +1303,7 @@ body.dark .ms-title { color: #9cd09c; }
     </div>
   </div>
 </div>
-<div class="q-detail" data-qid="2024oct-structured-Q15">
-  <div class="q-card">
-    <div class="q-meta"><span class="q-tag paper">24Oct</span><span class="q-tag qnum">Q15</span><span class="q-tag marks">11 mark</span></div>
-    <img class="q-img" src="edexcel-png/2024oct_Q15_p0.png" loading="lazy" alt="">
-<img class="q-img" src="edexcel-png/2024oct_Q15_p1.png" loading="lazy" alt="">
-    <div class="answer-row"><button type="button" class="answer-btn">查看答案</button></div>
-    <div class="answer-block">
-      <div class="ms-title">Mark Scheme</div>
-      <img class="q-img" src="edexcel-png/2024oct_M15_p0.png" loading="lazy" alt="">
-<img class="q-img" src="edexcel-png/2024oct_M15_p1.png" loading="lazy" alt="">
-    </div>
-  </div>
-</div>
+
 <div class="q-detail" data-qid="2025jan-mcq-Q02">
   <div class="q-card">
     <div class="q-meta"><span class="q-tag paper">25Jan</span><span class="q-tag qnum">Q02</span><span class="q-tag marks">1 mark</span></div>
@@ -1408,7 +1513,78 @@ body.dark .ms-title { color: #9cd09c; }
     </div>
   </div>
 </div></div></div></div>
-<div class="topic-card"><div class="topic-header"><div class="topic-num" style="background:#c08974">2</div><div class="topic-info"><div class="topic-name">2. Forces &amp; Newton's Laws · 力与牛顿定律</div><div class="topic-count"><span class="q-count">60</span> 题 · MCQ <span class="q-count">38</span> / 大题 <span class="q-count">22</span></div></div><div class="chevron">&#9660;</div></div><div class="sub-list"><div class="q-viewer"></div><div class="q-section">选择题 · MCQ <span class="sub-count">(38)</span></div><div class="q-grid"><button type="button" class="q-chip" data-qid="2019jan-mcq-Q05"><span class="chip-year">19Jan</span><span class="chip-q">Q05</span></button>
+<div class="topic-card"><div class="topic-header"><div class="topic-num" style="background:#c08974">2</div><div class="topic-info"><div class="topic-name">2. Forces &amp; Newton's Laws · 力与牛顿定律</div><div class="topic-count"><span class="q-count">61</span> 题 · MCQ <span class="q-count">38</span> / 大题 <span class="q-count">23</span></div></div><div class="chevron">&#9660;</div></div><div class="sub-list"><div class="q-viewer"></div><div class="toggle-row"><button type="button" class="toggle-btn" data-view="sub">按细分</button><button type="button" class="toggle-btn active" data-view="year">按年份</button></div><div class="view-group by-sub hidden"><div class="q-section">选择题 · MCQ <span class="sub-count">(38)</span></div>
+<div class="q-sub">Newton's first law · 牛顿第一定律 <span class="sub-count">(1)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2019may-mcq-Q02"><span class="chip-year">19May</span><span class="chip-q">Q02</span></button></div>
+<div class="q-sub">Newton's second law (F=ma) · 牛顿第二定律 <span class="sub-count">(7)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2019may-mcq-Q08"><span class="chip-year">19May</span><span class="chip-q">Q08</span></button>
+<button type="button" class="q-chip" data-qid="2019may-mcq-Q10"><span class="chip-year">19May</span><span class="chip-q">Q10</span></button>
+<button type="button" class="q-chip" data-qid="2020jan-mcq-Q04"><span class="chip-year">20Jan</span><span class="chip-q">Q04</span></button>
+<button type="button" class="q-chip" data-qid="2021oct-mcq-Q10"><span class="chip-year">21Oct</span><span class="chip-q">Q10</span></button>
+<button type="button" class="q-chip" data-qid="2022may-mcq-Q06"><span class="chip-year">22May</span><span class="chip-q">Q06</span></button>
+<button type="button" class="q-chip" data-qid="2024may-mcq-Q10"><span class="chip-year">24May</span><span class="chip-q">Q10</span></button>
+<button type="button" class="q-chip" data-qid="2026may-mcq-Q10"><span class="chip-year">26May</span><span class="chip-q">Q10</span></button></div>
+<div class="q-sub">Newton's third law · 牛顿第三定律 <span class="sub-count">(11)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2019jan-mcq-Q05"><span class="chip-year">19Jan</span><span class="chip-q">Q05</span></button>
+<button type="button" class="q-chip" data-qid="2019oct-mcq-Q07"><span class="chip-year">19Oct</span><span class="chip-q">Q07</span></button>
+<button type="button" class="q-chip" data-qid="2021jan-mcq-Q09"><span class="chip-year">21Jan</span><span class="chip-q">Q09</span></button>
+<button type="button" class="q-chip" data-qid="2021oct-mcq-Q02"><span class="chip-year">21Oct</span><span class="chip-q">Q02</span></button>
+<button type="button" class="q-chip" data-qid="2022jan-mcq-Q07"><span class="chip-year">22Jan</span><span class="chip-q">Q07</span></button>
+<button type="button" class="q-chip" data-qid="2023jan-mcq-Q10"><span class="chip-year">23Jan</span><span class="chip-q">Q10</span></button>
+<button type="button" class="q-chip" data-qid="2023may-mcq-Q05"><span class="chip-year">23May</span><span class="chip-q">Q05</span></button>
+<button type="button" class="q-chip" data-qid="2024oct-mcq-Q04"><span class="chip-year">24Oct</span><span class="chip-q">Q04</span></button>
+<button type="button" class="q-chip" data-qid="2025may-mcq-Q04"><span class="chip-year">25May</span><span class="chip-q">Q04</span></button>
+<button type="button" class="q-chip" data-qid="2026may-mcq-Q05"><span class="chip-year">26May</span><span class="chip-q">Q05</span></button>
+<button type="button" class="q-chip" data-qid="sam-mcq-Q04"><span class="chip-year">SAM</span><span class="chip-q">Q04</span></button></div>
+<div class="q-sub">weight & gravity (W=mg) · 重力与g <span class="sub-count">(2)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2020jan-mcq-Q02"><span class="chip-year">20Jan</span><span class="chip-q">Q02</span></button>
+<button type="button" class="q-chip" data-qid="2023jan-mcq-Q02"><span class="chip-year">23Jan</span><span class="chip-q">Q02</span></button></div>
+<div class="q-sub">resolving forces · 力的分解 <span class="sub-count">(11)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2020may-mcq-Q05"><span class="chip-year">20May</span><span class="chip-q">Q05</span></button>
+<button type="button" class="q-chip" data-qid="2021may-mcq-Q10"><span class="chip-year">21May</span><span class="chip-q">Q10</span></button>
+<button type="button" class="q-chip" data-qid="2021oct-mcq-Q06"><span class="chip-year">21Oct</span><span class="chip-q">Q06</span></button>
+<button type="button" class="q-chip" data-qid="2022oct-mcq-Q07"><span class="chip-year">22Oct</span><span class="chip-q">Q07</span></button>
+<button type="button" class="q-chip" data-qid="2024jan-mcq-Q06"><span class="chip-year">24Jan</span><span class="chip-q">Q06</span></button>
+<button type="button" class="q-chip" data-qid="2024oct-mcq-Q05"><span class="chip-year">24Oct</span><span class="chip-q">Q05</span></button>
+<button type="button" class="q-chip" data-qid="2024oct-mcq-Q09"><span class="chip-year">24Oct</span><span class="chip-q">Q09</span></button>
+<button type="button" class="q-chip" data-qid="2025jan-mcq-Q10"><span class="chip-year">25Jan</span><span class="chip-q">Q10</span></button>
+<button type="button" class="q-chip" data-qid="2025may-mcq-Q07"><span class="chip-year">25May</span><span class="chip-q">Q07</span></button>
+<button type="button" class="q-chip" data-qid="2025may-mcq-Q08"><span class="chip-year">25May</span><span class="chip-q">Q08</span></button>
+<button type="button" class="q-chip" data-qid="2026may-mcq-Q08"><span class="chip-year">26May</span><span class="chip-q">Q08</span></button></div>
+<div class="q-sub">equilibrium & free-body diagrams · 平衡与受力分析 <span class="sub-count">(6)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2019oct-mcq-Q06"><span class="chip-year">19Oct</span><span class="chip-q">Q06</span></button>
+<button type="button" class="q-chip" data-qid="2020may-mcq-Q02"><span class="chip-year">20May</span><span class="chip-q">Q02</span></button>
+<button type="button" class="q-chip" data-qid="2021may-mcq-Q03"><span class="chip-year">21May</span><span class="chip-q">Q03</span></button>
+<button type="button" class="q-chip" data-qid="2023jan-mcq-Q06"><span class="chip-year">23Jan</span><span class="chip-q">Q06</span></button>
+<button type="button" class="q-chip" data-qid="2023oct-mcq-Q09"><span class="chip-year">23Oct</span><span class="chip-q">Q09</span></button>
+<button type="button" class="q-chip" data-qid="2025may-mcq-Q05"><span class="chip-year">25May</span><span class="chip-q">Q05</span></button></div><div class="q-section">大题 · Structured <span class="sub-count">(23)</span></div>
+<div class="q-sub">Newton's second law (F=ma) · 牛顿第二定律 <span class="sub-count">(6)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2022jan-structured-Q14"><span class="chip-year">22Jan</span><span class="chip-q">Q14</span></button>
+<button type="button" class="q-chip" data-qid="2023jan-structured-Q15"><span class="chip-year">23Jan</span><span class="chip-q">Q15</span></button>
+<button type="button" class="q-chip" data-qid="2023oct-structured-Q11"><span class="chip-year">23Oct</span><span class="chip-q">Q11</span></button>
+<button type="button" class="q-chip" data-qid="2025jan-structured-Q11"><span class="chip-year">25Jan</span><span class="chip-q">Q11</span></button>
+<button type="button" class="q-chip" data-qid="2025may-structured-Q11"><span class="chip-year">25May</span><span class="chip-q">Q11</span></button>
+<button type="button" class="q-chip" data-qid="sam-structured-Q19"><span class="chip-year">SAM</span><span class="chip-q">Q19</span></button></div>
+<div class="q-sub">Newton's third law · 牛顿第三定律 <span class="sub-count">(5)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2020may-structured-Q12"><span class="chip-year">20May</span><span class="chip-q">Q12</span></button>
+<button type="button" class="q-chip" data-qid="2021may-structured-Q15"><span class="chip-year">21May</span><span class="chip-q">Q15</span></button>
+<button type="button" class="q-chip" data-qid="2022may-structured-Q11"><span class="chip-year">22May</span><span class="chip-q">Q11</span></button>
+<button type="button" class="q-chip" data-qid="2023may-structured-Q18"><span class="chip-year">23May</span><span class="chip-q">Q18</span></button>
+<button type="button" class="q-chip" data-qid="2024oct-structured-Q15"><span class="chip-year">24Oct</span><span class="chip-q">Q15</span></button></div>
+<div class="q-sub">resolving forces · 力的分解 <span class="sub-count">(8)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2019jan-structured-Q18"><span class="chip-year">19Jan</span><span class="chip-q">Q18</span></button>
+<button type="button" class="q-chip" data-qid="2020may-structured-Q19"><span class="chip-year">20May</span><span class="chip-q">Q19</span></button>
+<button type="button" class="q-chip" data-qid="2021jan-structured-Q17"><span class="chip-year">21Jan</span><span class="chip-q">Q17</span></button>
+<button type="button" class="q-chip" data-qid="2021oct-structured-Q13"><span class="chip-year">21Oct</span><span class="chip-q">Q13</span></button>
+<button type="button" class="q-chip" data-qid="2022may-structured-Q16"><span class="chip-year">22May</span><span class="chip-q">Q16</span></button>
+<button type="button" class="q-chip" data-qid="2024may-structured-Q19"><span class="chip-year">24May</span><span class="chip-q">Q19</span></button>
+<button type="button" class="q-chip" data-qid="2024oct-structured-Q11"><span class="chip-year">24Oct</span><span class="chip-q">Q11</span></button>
+<button type="button" class="q-chip" data-qid="sam-structured-Q15"><span class="chip-year">SAM</span><span class="chip-q">Q15</span></button></div>
+<div class="q-sub">equilibrium & free-body diagrams · 平衡与受力分析 <span class="sub-count">(4)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2022oct-structured-Q11"><span class="chip-year">22Oct</span><span class="chip-q">Q11</span></button>
+<button type="button" class="q-chip" data-qid="2022oct-structured-Q18"><span class="chip-year">22Oct</span><span class="chip-q">Q18</span></button>
+<button type="button" class="q-chip" data-qid="2023oct-structured-Q14"><span class="chip-year">23Oct</span><span class="chip-q">Q14</span></button>
+<button type="button" class="q-chip" data-qid="2026may-structured-Q20"><span class="chip-year">26May</span><span class="chip-q">Q20</span></button></div></div><div class="view-group by-year"><div class="q-section">选择题 · MCQ <span class="sub-count">(38)</span></div><div class="q-grid"><button type="button" class="q-chip" data-qid="2019jan-mcq-Q05"><span class="chip-year">19Jan</span><span class="chip-q">Q05</span></button>
 <button type="button" class="q-chip" data-qid="2019may-mcq-Q02"><span class="chip-year">19May</span><span class="chip-q">Q02</span></button>
 <button type="button" class="q-chip" data-qid="2019may-mcq-Q08"><span class="chip-year">19May</span><span class="chip-q">Q08</span></button>
 <button type="button" class="q-chip" data-qid="2019may-mcq-Q10"><span class="chip-year">19May</span><span class="chip-q">Q10</span></button>
@@ -1445,8 +1621,7 @@ body.dark .ms-title { color: #9cd09c; }
 <button type="button" class="q-chip" data-qid="2026may-mcq-Q05"><span class="chip-year">26May</span><span class="chip-q">Q05</span></button>
 <button type="button" class="q-chip" data-qid="2026may-mcq-Q08"><span class="chip-year">26May</span><span class="chip-q">Q08</span></button>
 <button type="button" class="q-chip" data-qid="2026may-mcq-Q10"><span class="chip-year">26May</span><span class="chip-q">Q10</span></button>
-<button type="button" class="q-chip" data-qid="sam-mcq-Q04"><span class="chip-year">SAM</span><span class="chip-q">Q04</span></button></div>
-<div class="q-section">大题 · Structured <span class="sub-count">(22)</span></div><div class="q-grid"><button type="button" class="q-chip" data-qid="2019jan-structured-Q18"><span class="chip-year">19Jan</span><span class="chip-q">Q18</span></button>
+<button type="button" class="q-chip" data-qid="sam-mcq-Q04"><span class="chip-year">SAM</span><span class="chip-q">Q04</span></button></div><div class="q-section">大题 · Structured <span class="sub-count">(23)</span></div><div class="q-grid"><button type="button" class="q-chip" data-qid="2019jan-structured-Q18"><span class="chip-year">19Jan</span><span class="chip-q">Q18</span></button>
 <button type="button" class="q-chip" data-qid="2020may-structured-Q12"><span class="chip-year">20May</span><span class="chip-q">Q12</span></button>
 <button type="button" class="q-chip" data-qid="2020may-structured-Q19"><span class="chip-year">20May</span><span class="chip-q">Q19</span></button>
 <button type="button" class="q-chip" data-qid="2021jan-structured-Q17"><span class="chip-year">21Jan</span><span class="chip-q">Q17</span></button>
@@ -1463,11 +1638,24 @@ body.dark .ms-title { color: #9cd09c; }
 <button type="button" class="q-chip" data-qid="2023oct-structured-Q14"><span class="chip-year">23Oct</span><span class="chip-q">Q14</span></button>
 <button type="button" class="q-chip" data-qid="2024may-structured-Q19"><span class="chip-year">24May</span><span class="chip-q">Q19</span></button>
 <button type="button" class="q-chip" data-qid="2024oct-structured-Q11"><span class="chip-year">24Oct</span><span class="chip-q">Q11</span></button>
+<button type="button" class="q-chip" data-qid="2024oct-structured-Q15"><span class="chip-year">24Oct</span><span class="chip-q">Q15</span></button>
 <button type="button" class="q-chip" data-qid="2025jan-structured-Q11"><span class="chip-year">25Jan</span><span class="chip-q">Q11</span></button>
 <button type="button" class="q-chip" data-qid="2025may-structured-Q11"><span class="chip-year">25May</span><span class="chip-q">Q11</span></button>
 <button type="button" class="q-chip" data-qid="2026may-structured-Q20"><span class="chip-year">26May</span><span class="chip-q">Q20</span></button>
 <button type="button" class="q-chip" data-qid="sam-structured-Q15"><span class="chip-year">SAM</span><span class="chip-q">Q15</span></button>
-<button type="button" class="q-chip" data-qid="sam-structured-Q19"><span class="chip-year">SAM</span><span class="chip-q">Q19</span></button></div><div class="q-templates" style="display:none"><div class="q-detail" data-qid="2019jan-mcq-Q05">
+<button type="button" class="q-chip" data-qid="sam-structured-Q19"><span class="chip-year">SAM</span><span class="chip-q">Q19</span></button></div></div><div class="q-templates" style="display:none"><div class="q-detail" data-qid="2024oct-structured-Q15">
+  <div class="q-card">
+    <div class="q-meta"><span class="q-tag paper">24Oct</span><span class="q-tag qnum">Q15</span><span class="q-tag marks">11 mark</span></div>
+    <img class="q-img" src="edexcel-png/2024oct_Q15_p0.png" loading="lazy" alt="">
+<img class="q-img" src="edexcel-png/2024oct_Q15_p1.png" loading="lazy" alt="">
+    <div class="answer-row"><button type="button" class="answer-btn">查看答案</button></div>
+    <div class="answer-block">
+      <div class="ms-title">Mark Scheme</div>
+      <img class="q-img" src="edexcel-png/2024oct_M15_p0.png" loading="lazy" alt="">
+<img class="q-img" src="edexcel-png/2024oct_M15_p1.png" loading="lazy" alt="">
+    </div>
+  </div>
+</div><div class="q-detail" data-qid="2019jan-mcq-Q05">
   <div class="q-card">
     <div class="q-meta"><span class="q-tag paper">19Jan</span><span class="q-tag qnum">Q05</span><span class="q-tag marks">1 mark</span></div>
     <img class="q-img" src="edexcel-png/2019jan_Q05_p0.png" loading="lazy" alt="">
@@ -2171,13 +2359,44 @@ body.dark .ms-title { color: #9cd09c; }
     </div>
   </div>
 </div></div></div></div>
-<div class="topic-card"><div class="topic-header"><div class="topic-num" style="background:#93a382">3</div><div class="topic-info"><div class="topic-name">3. Moments &amp; Centre of Gravity · 力矩与重心</div><div class="topic-count"><span class="q-count">26</span> 题 · MCQ <span class="q-count">6</span> / 大题 <span class="q-count">20</span></div></div><div class="chevron">&#9660;</div></div><div class="sub-list"><div class="q-viewer"></div><div class="q-section">选择题 · MCQ <span class="sub-count">(6)</span></div><div class="q-grid"><button type="button" class="q-chip" data-qid="2019oct-mcq-Q02"><span class="chip-year">19Oct</span><span class="chip-q">Q02</span></button>
+<div class="topic-card"><div class="topic-header"><div class="topic-num" style="background:#93a382">3</div><div class="topic-info"><div class="topic-name">3. Moments &amp; Centre of Gravity · 力矩与重心</div><div class="topic-count"><span class="q-count">26</span> 题 · MCQ <span class="q-count">6</span> / 大题 <span class="q-count">20</span></div></div><div class="chevron">&#9660;</div></div><div class="sub-list"><div class="q-viewer"></div><div class="toggle-row"><button type="button" class="toggle-btn" data-view="sub">按细分</button><button type="button" class="toggle-btn active" data-view="year">按年份</button></div><div class="view-group by-sub hidden"><div class="q-section">选择题 · MCQ <span class="sub-count">(6)</span></div>
+<div class="q-sub">moment of a force · 力矩 <span class="sub-count">(1)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2019oct-mcq-Q02"><span class="chip-year">19Oct</span><span class="chip-q">Q02</span></button></div>
+<div class="q-sub">principle of moments · 力矩平衡 <span class="sub-count">(4)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2021oct-mcq-Q05"><span class="chip-year">21Oct</span><span class="chip-q">Q05</span></button>
+<button type="button" class="q-chip" data-qid="2022jan-mcq-Q09"><span class="chip-year">22Jan</span><span class="chip-q">Q09</span></button>
+<button type="button" class="q-chip" data-qid="2024oct-mcq-Q10"><span class="chip-year">24Oct</span><span class="chip-q">Q10</span></button>
+<button type="button" class="q-chip" data-qid="2025may-mcq-Q02"><span class="chip-year">25May</span><span class="chip-q">Q02</span></button></div>
+<div class="q-sub">centre of gravity & stability · 重心与稳定 <span class="sub-count">(1)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2024may-mcq-Q07"><span class="chip-year">24May</span><span class="chip-q">Q07</span></button></div><div class="q-section">大题 · Structured <span class="sub-count">(20)</span></div>
+<div class="q-sub">moment of a force · 力矩 <span class="sub-count">(7)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2019may-structured-Q15"><span class="chip-year">19May</span><span class="chip-q">Q15</span></button>
+<button type="button" class="q-chip" data-qid="2021oct-structured-Q19"><span class="chip-year">21Oct</span><span class="chip-q">Q19</span></button>
+<button type="button" class="q-chip" data-qid="2022may-structured-Q13"><span class="chip-year">22May</span><span class="chip-q">Q13</span></button>
+<button type="button" class="q-chip" data-qid="2022oct-structured-Q13"><span class="chip-year">22Oct</span><span class="chip-q">Q13</span></button>
+<button type="button" class="q-chip" data-qid="2024jan-structured-Q18"><span class="chip-year">24Jan</span><span class="chip-q">Q18</span></button>
+<button type="button" class="q-chip" data-qid="2024oct-structured-Q13"><span class="chip-year">24Oct</span><span class="chip-q">Q13</span></button>
+<button type="button" class="q-chip" data-qid="2025may-structured-Q19"><span class="chip-year">25May</span><span class="chip-q">Q19</span></button></div>
+<div class="q-sub">principle of moments · 力矩平衡 <span class="sub-count">(9)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2019jan-structured-Q13"><span class="chip-year">19Jan</span><span class="chip-q">Q13</span></button>
+<button type="button" class="q-chip" data-qid="2020may-structured-Q13"><span class="chip-year">20May</span><span class="chip-q">Q13</span></button>
+<button type="button" class="q-chip" data-qid="2021jan-structured-Q11"><span class="chip-year">21Jan</span><span class="chip-q">Q11</span></button>
+<button type="button" class="q-chip" data-qid="2021may-structured-Q16"><span class="chip-year">21May</span><span class="chip-q">Q16</span></button>
+<button type="button" class="q-chip" data-qid="2023jan-structured-Q13"><span class="chip-year">23Jan</span><span class="chip-q">Q13</span></button>
+<button type="button" class="q-chip" data-qid="2023may-structured-Q19"><span class="chip-year">23May</span><span class="chip-q">Q19</span></button>
+<button type="button" class="q-chip" data-qid="2024may-structured-Q18"><span class="chip-year">24May</span><span class="chip-q">Q18</span></button>
+<button type="button" class="q-chip" data-qid="2025jan-structured-Q16"><span class="chip-year">25Jan</span><span class="chip-q">Q16</span></button>
+<button type="button" class="q-chip" data-qid="2026may-structured-Q16"><span class="chip-year">26May</span><span class="chip-q">Q16</span></button></div>
+<div class="q-sub">centre of gravity & stability · 重心与稳定 <span class="sub-count">(4)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2019oct-structured-Q14"><span class="chip-year">19Oct</span><span class="chip-q">Q14</span></button>
+<button type="button" class="q-chip" data-qid="2020jan-structured-Q13"><span class="chip-year">20Jan</span><span class="chip-q">Q13</span></button>
+<button type="button" class="q-chip" data-qid="2023oct-structured-Q15"><span class="chip-year">23Oct</span><span class="chip-q">Q15</span></button>
+<button type="button" class="q-chip" data-qid="sam-structured-Q14"><span class="chip-year">SAM</span><span class="chip-q">Q14</span></button></div></div><div class="view-group by-year"><div class="q-section">选择题 · MCQ <span class="sub-count">(6)</span></div><div class="q-grid"><button type="button" class="q-chip" data-qid="2019oct-mcq-Q02"><span class="chip-year">19Oct</span><span class="chip-q">Q02</span></button>
 <button type="button" class="q-chip" data-qid="2021oct-mcq-Q05"><span class="chip-year">21Oct</span><span class="chip-q">Q05</span></button>
 <button type="button" class="q-chip" data-qid="2022jan-mcq-Q09"><span class="chip-year">22Jan</span><span class="chip-q">Q09</span></button>
 <button type="button" class="q-chip" data-qid="2024may-mcq-Q07"><span class="chip-year">24May</span><span class="chip-q">Q07</span></button>
 <button type="button" class="q-chip" data-qid="2024oct-mcq-Q10"><span class="chip-year">24Oct</span><span class="chip-q">Q10</span></button>
-<button type="button" class="q-chip" data-qid="2025may-mcq-Q02"><span class="chip-year">25May</span><span class="chip-q">Q02</span></button></div>
-<div class="q-section">大题 · Structured <span class="sub-count">(20)</span></div><div class="q-grid"><button type="button" class="q-chip" data-qid="2019jan-structured-Q13"><span class="chip-year">19Jan</span><span class="chip-q">Q13</span></button>
+<button type="button" class="q-chip" data-qid="2025may-mcq-Q02"><span class="chip-year">25May</span><span class="chip-q">Q02</span></button></div><div class="q-section">大题 · Structured <span class="sub-count">(20)</span></div><div class="q-grid"><button type="button" class="q-chip" data-qid="2019jan-structured-Q13"><span class="chip-year">19Jan</span><span class="chip-q">Q13</span></button>
 <button type="button" class="q-chip" data-qid="2019may-structured-Q15"><span class="chip-year">19May</span><span class="chip-q">Q15</span></button>
 <button type="button" class="q-chip" data-qid="2019oct-structured-Q14"><span class="chip-year">19Oct</span><span class="chip-q">Q14</span></button>
 <button type="button" class="q-chip" data-qid="2020jan-structured-Q13"><span class="chip-year">20Jan</span><span class="chip-q">Q13</span></button>
@@ -2196,7 +2415,7 @@ body.dark .ms-title { color: #9cd09c; }
 <button type="button" class="q-chip" data-qid="2025jan-structured-Q16"><span class="chip-year">25Jan</span><span class="chip-q">Q16</span></button>
 <button type="button" class="q-chip" data-qid="2025may-structured-Q19"><span class="chip-year">25May</span><span class="chip-q">Q19</span></button>
 <button type="button" class="q-chip" data-qid="2026may-structured-Q16"><span class="chip-year">26May</span><span class="chip-q">Q16</span></button>
-<button type="button" class="q-chip" data-qid="sam-structured-Q14"><span class="chip-year">SAM</span><span class="chip-q">Q14</span></button></div><div class="q-templates" style="display:none"><div class="q-detail" data-qid="2019jan-structured-Q13">
+<button type="button" class="q-chip" data-qid="sam-structured-Q14"><span class="chip-year">SAM</span><span class="chip-q">Q14</span></button></div></div><div class="q-templates" style="display:none"><div class="q-detail" data-qid="2019jan-structured-Q13">
   <div class="q-card">
     <div class="q-meta"><span class="q-tag paper">19Jan</span><span class="q-tag qnum">Q13</span><span class="q-tag marks">7 mark</span></div>
     <img class="q-img" src="edexcel-png/2019jan_Q13_p0.png" loading="lazy" alt="">
@@ -2513,14 +2732,44 @@ body.dark .ms-title { color: #9cd09c; }
     </div>
   </div>
 </div></div></div></div>
-<div class="topic-card"><div class="topic-header"><div class="topic-num" style="background:#9891ab">4</div><div class="topic-info"><div class="topic-name">4. Momentum &amp; Impulse · 动量与冲量</div><div class="topic-count"><span class="q-count">26</span> 题 · MCQ <span class="q-count">7</span> / 大题 <span class="q-count">19</span></div></div><div class="chevron">&#9660;</div></div><div class="sub-list"><div class="q-viewer"></div><div class="q-section">选择题 · MCQ <span class="sub-count">(7)</span></div><div class="q-grid"><button type="button" class="q-chip" data-qid="2020jan-mcq-Q06"><span class="chip-year">20Jan</span><span class="chip-q">Q06</span></button>
+<div class="topic-card"><div class="topic-header"><div class="topic-num" style="background:#9891ab">4</div><div class="topic-info"><div class="topic-name">4. Momentum &amp; Impulse · 动量与冲量</div><div class="topic-count"><span class="q-count">26</span> 题 · MCQ <span class="q-count">7</span> / 大题 <span class="q-count">19</span></div></div><div class="chevron">&#9660;</div></div><div class="sub-list"><div class="q-viewer"></div><div class="toggle-row"><button type="button" class="toggle-btn" data-view="sub">按细分</button><button type="button" class="toggle-btn active" data-view="year">按年份</button></div><div class="view-group by-sub hidden"><div class="q-section">选择题 · MCQ <span class="sub-count">(7)</span></div>
+<div class="q-sub">momentum (p=mv) · 动量 <span class="sub-count">(2)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2023oct-mcq-Q02"><span class="chip-year">23Oct</span><span class="chip-q">Q02</span></button>
+<button type="button" class="q-chip" data-qid="2026may-mcq-Q02"><span class="chip-year">26May</span><span class="chip-q">Q02</span></button></div>
+<div class="q-sub">impulse & change in momentum · 冲量与动量变化 <span class="sub-count">(2)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2020jan-mcq-Q06"><span class="chip-year">20Jan</span><span class="chip-q">Q06</span></button>
+<button type="button" class="q-chip" data-qid="2024oct-mcq-Q08"><span class="chip-year">24Oct</span><span class="chip-q">Q08</span></button></div>
+<div class="q-sub">conservation of momentum · 动量守恒 <span class="sub-count">(3)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2020jan-mcq-Q07"><span class="chip-year">20Jan</span><span class="chip-q">Q07</span></button>
+<button type="button" class="q-chip" data-qid="2021jan-mcq-Q06"><span class="chip-year">21Jan</span><span class="chip-q">Q06</span></button>
+<button type="button" class="q-chip" data-qid="2025may-mcq-Q10"><span class="chip-year">25May</span><span class="chip-q">Q10</span></button></div><div class="q-section">大题 · Structured <span class="sub-count">(19)</span></div>
+<div class="q-sub">impulse & change in momentum · 冲量与动量变化 <span class="sub-count">(4)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2019oct-structured-Q12"><span class="chip-year">19Oct</span><span class="chip-q">Q12</span></button>
+<button type="button" class="q-chip" data-qid="2021jan-structured-Q14"><span class="chip-year">21Jan</span><span class="chip-q">Q14</span></button>
+<button type="button" class="q-chip" data-qid="2024jan-structured-Q16"><span class="chip-year">24Jan</span><span class="chip-q">Q16</span></button>
+<button type="button" class="q-chip" data-qid="2026may-structured-Q13"><span class="chip-year">26May</span><span class="chip-q">Q13</span></button></div>
+<div class="q-sub">conservation of momentum · 动量守恒 <span class="sub-count">(15)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2019jan-structured-Q15"><span class="chip-year">19Jan</span><span class="chip-q">Q15</span></button>
+<button type="button" class="q-chip" data-qid="2019may-structured-Q11"><span class="chip-year">19May</span><span class="chip-q">Q11</span></button>
+<button type="button" class="q-chip" data-qid="2020may-structured-Q18"><span class="chip-year">20May</span><span class="chip-q">Q18</span></button>
+<button type="button" class="q-chip" data-qid="2021may-structured-Q11"><span class="chip-year">21May</span><span class="chip-q">Q11</span></button>
+<button type="button" class="q-chip" data-qid="2021oct-structured-Q12"><span class="chip-year">21Oct</span><span class="chip-q">Q12</span></button>
+<button type="button" class="q-chip" data-qid="2022jan-structured-Q11"><span class="chip-year">22Jan</span><span class="chip-q">Q11</span></button>
+<button type="button" class="q-chip" data-qid="2022may-structured-Q17"><span class="chip-year">22May</span><span class="chip-q">Q17</span></button>
+<button type="button" class="q-chip" data-qid="2022oct-structured-Q16"><span class="chip-year">22Oct</span><span class="chip-q">Q16</span></button>
+<button type="button" class="q-chip" data-qid="2023jan-structured-Q16"><span class="chip-year">23Jan</span><span class="chip-q">Q16</span></button>
+<button type="button" class="q-chip" data-qid="2023may-structured-Q15"><span class="chip-year">23May</span><span class="chip-q">Q15</span></button>
+<button type="button" class="q-chip" data-qid="2023oct-structured-Q12"><span class="chip-year">23Oct</span><span class="chip-q">Q12</span></button>
+<button type="button" class="q-chip" data-qid="2024may-structured-Q15"><span class="chip-year">24May</span><span class="chip-q">Q15</span></button>
+<button type="button" class="q-chip" data-qid="2025jan-structured-Q14"><span class="chip-year">25Jan</span><span class="chip-q">Q14</span></button>
+<button type="button" class="q-chip" data-qid="2025may-structured-Q18"><span class="chip-year">25May</span><span class="chip-q">Q18</span></button>
+<button type="button" class="q-chip" data-qid="sam-structured-Q12"><span class="chip-year">SAM</span><span class="chip-q">Q12</span></button></div></div><div class="view-group by-year"><div class="q-section">选择题 · MCQ <span class="sub-count">(7)</span></div><div class="q-grid"><button type="button" class="q-chip" data-qid="2020jan-mcq-Q06"><span class="chip-year">20Jan</span><span class="chip-q">Q06</span></button>
 <button type="button" class="q-chip" data-qid="2020jan-mcq-Q07"><span class="chip-year">20Jan</span><span class="chip-q">Q07</span></button>
 <button type="button" class="q-chip" data-qid="2021jan-mcq-Q06"><span class="chip-year">21Jan</span><span class="chip-q">Q06</span></button>
 <button type="button" class="q-chip" data-qid="2023oct-mcq-Q02"><span class="chip-year">23Oct</span><span class="chip-q">Q02</span></button>
 <button type="button" class="q-chip" data-qid="2024oct-mcq-Q08"><span class="chip-year">24Oct</span><span class="chip-q">Q08</span></button>
 <button type="button" class="q-chip" data-qid="2025may-mcq-Q10"><span class="chip-year">25May</span><span class="chip-q">Q10</span></button>
-<button type="button" class="q-chip" data-qid="2026may-mcq-Q02"><span class="chip-year">26May</span><span class="chip-q">Q02</span></button></div>
-<div class="q-section">大题 · Structured <span class="sub-count">(19)</span></div><div class="q-grid"><button type="button" class="q-chip" data-qid="2019jan-structured-Q15"><span class="chip-year">19Jan</span><span class="chip-q">Q15</span></button>
+<button type="button" class="q-chip" data-qid="2026may-mcq-Q02"><span class="chip-year">26May</span><span class="chip-q">Q02</span></button></div><div class="q-section">大题 · Structured <span class="sub-count">(19)</span></div><div class="q-grid"><button type="button" class="q-chip" data-qid="2019jan-structured-Q15"><span class="chip-year">19Jan</span><span class="chip-q">Q15</span></button>
 <button type="button" class="q-chip" data-qid="2019may-structured-Q11"><span class="chip-year">19May</span><span class="chip-q">Q11</span></button>
 <button type="button" class="q-chip" data-qid="2019oct-structured-Q12"><span class="chip-year">19Oct</span><span class="chip-q">Q12</span></button>
 <button type="button" class="q-chip" data-qid="2020may-structured-Q18"><span class="chip-year">20May</span><span class="chip-q">Q18</span></button>
@@ -2538,7 +2787,7 @@ body.dark .ms-title { color: #9cd09c; }
 <button type="button" class="q-chip" data-qid="2025jan-structured-Q14"><span class="chip-year">25Jan</span><span class="chip-q">Q14</span></button>
 <button type="button" class="q-chip" data-qid="2025may-structured-Q18"><span class="chip-year">25May</span><span class="chip-q">Q18</span></button>
 <button type="button" class="q-chip" data-qid="2026may-structured-Q13"><span class="chip-year">26May</span><span class="chip-q">Q13</span></button>
-<button type="button" class="q-chip" data-qid="sam-structured-Q12"><span class="chip-year">SAM</span><span class="chip-q">Q12</span></button></div><div class="q-templates" style="display:none"><div class="q-detail" data-qid="2019jan-structured-Q15">
+<button type="button" class="q-chip" data-qid="sam-structured-Q12"><span class="chip-year">SAM</span><span class="chip-q">Q12</span></button></div></div><div class="q-templates" style="display:none"><div class="q-detail" data-qid="2019jan-structured-Q15">
   <div class="q-card">
     <div class="q-meta"><span class="q-tag paper">19Jan</span><span class="q-tag qnum">Q15</span><span class="q-tag marks">8 mark</span></div>
     <img class="q-img" src="edexcel-png/2019jan_Q15_p0.png" loading="lazy" alt="">
@@ -2837,7 +3086,69 @@ body.dark .ms-title { color: #9cd09c; }
     </div>
   </div>
 </div></div></div></div>
-<div class="topic-card"><div class="topic-header"><div class="topic-num" style="background:#c2a878">5</div><div class="topic-info"><div class="topic-name">5. Work, Energy &amp; Power · 功、能量与功率</div><div class="topic-count"><span class="q-count">54</span> 题 · MCQ <span class="q-count">33</span> / 大题 <span class="q-count">21</span></div></div><div class="chevron">&#9660;</div></div><div class="sub-list"><div class="q-viewer"></div><div class="q-section">选择题 · MCQ <span class="sub-count">(33)</span></div><div class="q-grid"><button type="button" class="q-chip" data-qid="2019jan-mcq-Q02"><span class="chip-year">19Jan</span><span class="chip-q">Q02</span></button>
+<div class="topic-card"><div class="topic-header"><div class="topic-num" style="background:#c2a878">5</div><div class="topic-info"><div class="topic-name">5. Work, Energy &amp; Power · 功、能量与功率</div><div class="topic-count"><span class="q-count">54</span> 题 · MCQ <span class="q-count">33</span> / 大题 <span class="q-count">21</span></div></div><div class="chevron">&#9660;</div></div><div class="sub-list"><div class="q-viewer"></div><div class="toggle-row"><button type="button" class="toggle-btn" data-view="sub">按细分</button><button type="button" class="toggle-btn active" data-view="year">按年份</button></div><div class="view-group by-sub hidden"><div class="q-section">选择题 · MCQ <span class="sub-count">(33)</span></div>
+<div class="q-sub">work done (W=Fd) · 功 <span class="sub-count">(6)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2019oct-mcq-Q04"><span class="chip-year">19Oct</span><span class="chip-q">Q04</span></button>
+<button type="button" class="q-chip" data-qid="2022may-mcq-Q09"><span class="chip-year">22May</span><span class="chip-q">Q09</span></button>
+<button type="button" class="q-chip" data-qid="2023may-mcq-Q02"><span class="chip-year">23May</span><span class="chip-q">Q02</span></button>
+<button type="button" class="q-chip" data-qid="2023oct-mcq-Q10"><span class="chip-year">23Oct</span><span class="chip-q">Q10</span></button>
+<button type="button" class="q-chip" data-qid="2026may-mcq-Q07"><span class="chip-year">26May</span><span class="chip-q">Q07</span></button>
+<button type="button" class="q-chip" data-qid="sam-mcq-Q03"><span class="chip-year">SAM</span><span class="chip-q">Q03</span></button></div>
+<div class="q-sub">kinetic & potential energy · 动能与势能 <span class="sub-count">(5)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2019jan-mcq-Q08"><span class="chip-year">19Jan</span><span class="chip-q">Q08</span></button>
+<button type="button" class="q-chip" data-qid="2021oct-mcq-Q08"><span class="chip-year">21Oct</span><span class="chip-q">Q08</span></button>
+<button type="button" class="q-chip" data-qid="2022oct-mcq-Q09"><span class="chip-year">22Oct</span><span class="chip-q">Q09</span></button>
+<button type="button" class="q-chip" data-qid="2023oct-mcq-Q05"><span class="chip-year">23Oct</span><span class="chip-q">Q05</span></button>
+<button type="button" class="q-chip" data-qid="2023oct-mcq-Q06"><span class="chip-year">23Oct</span><span class="chip-q">Q06</span></button></div>
+<div class="q-sub">conservation of energy · 能量守恒 <span class="sub-count">(3)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2020may-mcq-Q03"><span class="chip-year">20May</span><span class="chip-q">Q03</span></button>
+<button type="button" class="q-chip" data-qid="2021jan-mcq-Q02"><span class="chip-year">21Jan</span><span class="chip-q">Q02</span></button>
+<button type="button" class="q-chip" data-qid="2023may-mcq-Q08"><span class="chip-year">23May</span><span class="chip-q">Q08</span></button></div>
+<div class="q-sub">power & efficiency · 功率与效率 <span class="sub-count">(19)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2019jan-mcq-Q02"><span class="chip-year">19Jan</span><span class="chip-q">Q02</span></button>
+<button type="button" class="q-chip" data-qid="2019jan-mcq-Q04"><span class="chip-year">19Jan</span><span class="chip-q">Q04</span></button>
+<button type="button" class="q-chip" data-qid="2019may-mcq-Q07"><span class="chip-year">19May</span><span class="chip-q">Q07</span></button>
+<button type="button" class="q-chip" data-qid="2019oct-mcq-Q08"><span class="chip-year">19Oct</span><span class="chip-q">Q08</span></button>
+<button type="button" class="q-chip" data-qid="2020jan-mcq-Q01"><span class="chip-year">20Jan</span><span class="chip-q">Q01</span></button>
+<button type="button" class="q-chip" data-qid="2020jan-mcq-Q08"><span class="chip-year">20Jan</span><span class="chip-q">Q08</span></button>
+<button type="button" class="q-chip" data-qid="2020may-mcq-Q06"><span class="chip-year">20May</span><span class="chip-q">Q06</span></button>
+<button type="button" class="q-chip" data-qid="2021jan-mcq-Q10"><span class="chip-year">21Jan</span><span class="chip-q">Q10</span></button>
+<button type="button" class="q-chip" data-qid="2021may-mcq-Q04"><span class="chip-year">21May</span><span class="chip-q">Q04</span></button>
+<button type="button" class="q-chip" data-qid="2021may-mcq-Q06"><span class="chip-year">21May</span><span class="chip-q">Q06</span></button>
+<button type="button" class="q-chip" data-qid="2022may-mcq-Q01"><span class="chip-year">22May</span><span class="chip-q">Q01</span></button>
+<button type="button" class="q-chip" data-qid="2022oct-mcq-Q10"><span class="chip-year">22Oct</span><span class="chip-q">Q10</span></button>
+<button type="button" class="q-chip" data-qid="2023jan-mcq-Q08"><span class="chip-year">23Jan</span><span class="chip-q">Q08</span></button>
+<button type="button" class="q-chip" data-qid="2023oct-mcq-Q07"><span class="chip-year">23Oct</span><span class="chip-q">Q07</span></button>
+<button type="button" class="q-chip" data-qid="2024jan-mcq-Q04"><span class="chip-year">24Jan</span><span class="chip-q">Q04</span></button>
+<button type="button" class="q-chip" data-qid="2024may-mcq-Q01"><span class="chip-year">24May</span><span class="chip-q">Q01</span></button>
+<button type="button" class="q-chip" data-qid="2024oct-mcq-Q01"><span class="chip-year">24Oct</span><span class="chip-q">Q01</span></button>
+<button type="button" class="q-chip" data-qid="2024oct-mcq-Q06"><span class="chip-year">24Oct</span><span class="chip-q">Q06</span></button>
+<button type="button" class="q-chip" data-qid="2025may-mcq-Q09"><span class="chip-year">25May</span><span class="chip-q">Q09</span></button></div><div class="q-section">大题 · Structured <span class="sub-count">(21)</span></div>
+<div class="q-sub">work done (W=Fd) · 功 <span class="sub-count">(3)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2019oct-structured-Q11"><span class="chip-year">19Oct</span><span class="chip-q">Q11</span></button>
+<button type="button" class="q-chip" data-qid="2021oct-structured-Q18"><span class="chip-year">21Oct</span><span class="chip-q">Q18</span></button>
+<button type="button" class="q-chip" data-qid="2022oct-structured-Q19"><span class="chip-year">22Oct</span><span class="chip-q">Q19</span></button></div>
+<div class="q-sub">kinetic & potential energy · 动能与势能 <span class="sub-count">(5)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2021oct-structured-Q11"><span class="chip-year">21Oct</span><span class="chip-q">Q11</span></button>
+<button type="button" class="q-chip" data-qid="2023may-structured-Q13"><span class="chip-year">23May</span><span class="chip-q">Q13</span></button>
+<button type="button" class="q-chip" data-qid="2024may-structured-Q11"><span class="chip-year">24May</span><span class="chip-q">Q11</span></button>
+<button type="button" class="q-chip" data-qid="2026may-structured-Q11"><span class="chip-year">26May</span><span class="chip-q">Q11</span></button>
+<button type="button" class="q-chip" data-qid="sam-structured-Q17"><span class="chip-year">SAM</span><span class="chip-q">Q17</span></button></div>
+<div class="q-sub">conservation of energy · 能量守恒 <span class="sub-count">(6)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2021jan-structured-Q15"><span class="chip-year">21Jan</span><span class="chip-q">Q15</span></button>
+<button type="button" class="q-chip" data-qid="2023jan-structured-Q17"><span class="chip-year">23Jan</span><span class="chip-q">Q17</span></button>
+<button type="button" class="q-chip" data-qid="2024jan-structured-Q14"><span class="chip-year">24Jan</span><span class="chip-q">Q14</span></button>
+<button type="button" class="q-chip" data-qid="2025jan-structured-Q12"><span class="chip-year">25Jan</span><span class="chip-q">Q12</span></button>
+<button type="button" class="q-chip" data-qid="2025jan-structured-Q13"><span class="chip-year">25Jan</span><span class="chip-q">Q13</span></button>
+<button type="button" class="q-chip" data-qid="2025may-structured-Q14"><span class="chip-year">25May</span><span class="chip-q">Q14</span></button></div>
+<div class="q-sub">power & efficiency · 功率与效率 <span class="sub-count">(7)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2019may-structured-Q12"><span class="chip-year">19May</span><span class="chip-q">Q12</span></button>
+<button type="button" class="q-chip" data-qid="2020may-structured-Q11"><span class="chip-year">20May</span><span class="chip-q">Q11</span></button>
+<button type="button" class="q-chip" data-qid="2021jan-structured-Q12"><span class="chip-year">21Jan</span><span class="chip-q">Q12</span></button>
+<button type="button" class="q-chip" data-qid="2022jan-structured-Q12"><span class="chip-year">22Jan</span><span class="chip-q">Q12</span></button>
+<button type="button" class="q-chip" data-qid="2022may-structured-Q14"><span class="chip-year">22May</span><span class="chip-q">Q14</span></button>
+<button type="button" class="q-chip" data-qid="2025jan-structured-Q15"><span class="chip-year">25Jan</span><span class="chip-q">Q15</span></button>
+<button type="button" class="q-chip" data-qid="2026may-structured-Q14"><span class="chip-year">26May</span><span class="chip-q">Q14</span></button></div></div><div class="view-group by-year"><div class="q-section">选择题 · MCQ <span class="sub-count">(33)</span></div><div class="q-grid"><button type="button" class="q-chip" data-qid="2019jan-mcq-Q02"><span class="chip-year">19Jan</span><span class="chip-q">Q02</span></button>
 <button type="button" class="q-chip" data-qid="2019jan-mcq-Q04"><span class="chip-year">19Jan</span><span class="chip-q">Q04</span></button>
 <button type="button" class="q-chip" data-qid="2019jan-mcq-Q08"><span class="chip-year">19Jan</span><span class="chip-q">Q08</span></button>
 <button type="button" class="q-chip" data-qid="2019may-mcq-Q07"><span class="chip-year">19May</span><span class="chip-q">Q07</span></button>
@@ -2869,8 +3180,7 @@ body.dark .ms-title { color: #9cd09c; }
 <button type="button" class="q-chip" data-qid="2024oct-mcq-Q06"><span class="chip-year">24Oct</span><span class="chip-q">Q06</span></button>
 <button type="button" class="q-chip" data-qid="2025may-mcq-Q09"><span class="chip-year">25May</span><span class="chip-q">Q09</span></button>
 <button type="button" class="q-chip" data-qid="2026may-mcq-Q07"><span class="chip-year">26May</span><span class="chip-q">Q07</span></button>
-<button type="button" class="q-chip" data-qid="sam-mcq-Q03"><span class="chip-year">SAM</span><span class="chip-q">Q03</span></button></div>
-<div class="q-section">大题 · Structured <span class="sub-count">(21)</span></div><div class="q-grid"><button type="button" class="q-chip" data-qid="2019may-structured-Q12"><span class="chip-year">19May</span><span class="chip-q">Q12</span></button>
+<button type="button" class="q-chip" data-qid="sam-mcq-Q03"><span class="chip-year">SAM</span><span class="chip-q">Q03</span></button></div><div class="q-section">大题 · Structured <span class="sub-count">(21)</span></div><div class="q-grid"><button type="button" class="q-chip" data-qid="2019may-structured-Q12"><span class="chip-year">19May</span><span class="chip-q">Q12</span></button>
 <button type="button" class="q-chip" data-qid="2019oct-structured-Q11"><span class="chip-year">19Oct</span><span class="chip-q">Q11</span></button>
 <button type="button" class="q-chip" data-qid="2020may-structured-Q11"><span class="chip-year">20May</span><span class="chip-q">Q11</span></button>
 <button type="button" class="q-chip" data-qid="2021jan-structured-Q12"><span class="chip-year">21Jan</span><span class="chip-q">Q12</span></button>
@@ -2890,7 +3200,7 @@ body.dark .ms-title { color: #9cd09c; }
 <button type="button" class="q-chip" data-qid="2025may-structured-Q14"><span class="chip-year">25May</span><span class="chip-q">Q14</span></button>
 <button type="button" class="q-chip" data-qid="2026may-structured-Q11"><span class="chip-year">26May</span><span class="chip-q">Q11</span></button>
 <button type="button" class="q-chip" data-qid="2026may-structured-Q14"><span class="chip-year">26May</span><span class="chip-q">Q14</span></button>
-<button type="button" class="q-chip" data-qid="sam-structured-Q17"><span class="chip-year">SAM</span><span class="chip-q">Q17</span></button></div><div class="q-templates" style="display:none"><div class="q-detail" data-qid="2019jan-mcq-Q02">
+<button type="button" class="q-chip" data-qid="sam-structured-Q17"><span class="chip-year">SAM</span><span class="chip-q">Q17</span></button></div></div><div class="q-templates" style="display:none"><div class="q-detail" data-qid="2019jan-mcq-Q02">
   <div class="q-card">
     <div class="q-meta"><span class="q-tag paper">19Jan</span><span class="q-tag qnum">Q02</span><span class="q-tag marks">1 mark</span></div>
     <img class="q-img" src="edexcel-png/2019jan_Q02_p0.png" loading="lazy" alt="">
@@ -3513,7 +3823,68 @@ body.dark .ms-title { color: #9cd09c; }
     </div>
   </div>
 </div></div></div></div>
-<div class="topic-card"><div class="topic-header"><div class="topic-num" style="background:#7fa39a">6</div><div class="topic-info"><div class="topic-name">6. Fluids, Viscosity &amp; Terminal Velocity · 材料·流体·终端速度</div><div class="topic-count"><span class="q-count">55</span> 题 · MCQ <span class="q-count">22</span> / 大题 <span class="q-count">33</span></div></div><div class="chevron">&#9660;</div></div><div class="sub-list"><div class="q-viewer"></div><div class="q-section">选择题 · MCQ <span class="sub-count">(22)</span></div><div class="q-grid"><button type="button" class="q-chip" data-qid="2019jan-mcq-Q03"><span class="chip-year">19Jan</span><span class="chip-q">Q03</span></button>
+<div class="topic-card"><div class="topic-header"><div class="topic-num" style="background:#7fa39a">6</div><div class="topic-info"><div class="topic-name">6. Fluids, Viscosity &amp; Terminal Velocity · 材料·流体·终端速度</div><div class="topic-count"><span class="q-count">55</span> 题 · MCQ <span class="q-count">22</span> / 大题 <span class="q-count">33</span></div></div><div class="chevron">&#9660;</div></div><div class="sub-list"><div class="q-viewer"></div><div class="toggle-row"><button type="button" class="toggle-btn" data-view="sub">按细分</button><button type="button" class="toggle-btn active" data-view="year">按年份</button></div><div class="view-group by-sub hidden"><div class="q-section">选择题 · MCQ <span class="sub-count">(22)</span></div>
+<div class="q-sub">density & upthrust · 密度与浮力 <span class="sub-count">(6)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2019jan-mcq-Q10"><span class="chip-year">19Jan</span><span class="chip-q">Q10</span></button>
+<button type="button" class="q-chip" data-qid="2019may-mcq-Q03"><span class="chip-year">19May</span><span class="chip-q">Q03</span></button>
+<button type="button" class="q-chip" data-qid="2021may-mcq-Q02"><span class="chip-year">21May</span><span class="chip-q">Q02</span></button>
+<button type="button" class="q-chip" data-qid="2024jan-mcq-Q08"><span class="chip-year">24Jan</span><span class="chip-q">Q08</span></button>
+<button type="button" class="q-chip" data-qid="2025may-mcq-Q01"><span class="chip-year">25May</span><span class="chip-q">Q01</span></button>
+<button type="button" class="q-chip" data-qid="2026may-mcq-Q09"><span class="chip-year">26May</span><span class="chip-q">Q09</span></button></div>
+<div class="q-sub">viscosity & Stokes' law · 粘性与斯托克斯定律 <span class="sub-count">(7)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2019jan-mcq-Q03"><span class="chip-year">19Jan</span><span class="chip-q">Q03</span></button>
+<button type="button" class="q-chip" data-qid="2019may-mcq-Q05"><span class="chip-year">19May</span><span class="chip-q">Q05</span></button>
+<button type="button" class="q-chip" data-qid="2021oct-mcq-Q09"><span class="chip-year">21Oct</span><span class="chip-q">Q09</span></button>
+<button type="button" class="q-chip" data-qid="2022oct-mcq-Q03"><span class="chip-year">22Oct</span><span class="chip-q">Q03</span></button>
+<button type="button" class="q-chip" data-qid="2024may-mcq-Q03"><span class="chip-year">24May</span><span class="chip-q">Q03</span></button>
+<button type="button" class="q-chip" data-qid="sam-mcq-Q02"><span class="chip-year">SAM</span><span class="chip-q">Q02</span></button>
+<button type="button" class="q-chip" data-qid="sam-mcq-Q05"><span class="chip-year">SAM</span><span class="chip-q">Q05</span></button></div>
+<div class="q-sub">terminal velocity · 终极速度 <span class="sub-count">(9)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2020jan-mcq-Q10"><span class="chip-year">20Jan</span><span class="chip-q">Q10</span></button>
+<button type="button" class="q-chip" data-qid="2021jan-mcq-Q07"><span class="chip-year">21Jan</span><span class="chip-q">Q07</span></button>
+<button type="button" class="q-chip" data-qid="2021may-mcq-Q08"><span class="chip-year">21May</span><span class="chip-q">Q08</span></button>
+<button type="button" class="q-chip" data-qid="2022jan-mcq-Q06"><span class="chip-year">22Jan</span><span class="chip-q">Q06</span></button>
+<button type="button" class="q-chip" data-qid="2022may-mcq-Q02"><span class="chip-year">22May</span><span class="chip-q">Q02</span></button>
+<button type="button" class="q-chip" data-qid="2023may-mcq-Q09"><span class="chip-year">23May</span><span class="chip-q">Q09</span></button>
+<button type="button" class="q-chip" data-qid="2025jan-mcq-Q09"><span class="chip-year">25Jan</span><span class="chip-q">Q09</span></button>
+<button type="button" class="q-chip" data-qid="sam-mcq-Q09"><span class="chip-year">SAM</span><span class="chip-q">Q09</span></button>
+<button type="button" class="q-chip" data-qid="sam-mcq-Q10"><span class="chip-year">SAM</span><span class="chip-q">Q10</span></button></div><div class="q-section">大题 · Structured <span class="sub-count">(33)</span></div>
+<div class="q-sub">density & upthrust · 密度与浮力 <span class="sub-count">(13)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2019jan-structured-Q14"><span class="chip-year">19Jan</span><span class="chip-q">Q14</span></button>
+<button type="button" class="q-chip" data-qid="2020jan-structured-Q19"><span class="chip-year">20Jan</span><span class="chip-q">Q19</span></button>
+<button type="button" class="q-chip" data-qid="2021jan-structured-Q18"><span class="chip-year">21Jan</span><span class="chip-q">Q18</span></button>
+<button type="button" class="q-chip" data-qid="2021may-structured-Q13"><span class="chip-year">21May</span><span class="chip-q">Q13</span></button>
+<button type="button" class="q-chip" data-qid="2022jan-structured-Q15"><span class="chip-year">22Jan</span><span class="chip-q">Q15</span></button>
+<button type="button" class="q-chip" data-qid="2022may-structured-Q15"><span class="chip-year">22May</span><span class="chip-q">Q15</span></button>
+<button type="button" class="q-chip" data-qid="2022oct-structured-Q14"><span class="chip-year">22Oct</span><span class="chip-q">Q14</span></button>
+<button type="button" class="q-chip" data-qid="2023may-structured-Q17"><span class="chip-year">23May</span><span class="chip-q">Q17</span></button>
+<button type="button" class="q-chip" data-qid="2023oct-structured-Q17"><span class="chip-year">23Oct</span><span class="chip-q">Q17</span></button>
+<button type="button" class="q-chip" data-qid="2024jan-structured-Q13"><span class="chip-year">24Jan</span><span class="chip-q">Q13</span></button>
+<button type="button" class="q-chip" data-qid="2024may-structured-Q12"><span class="chip-year">24May</span><span class="chip-q">Q12</span></button>
+<button type="button" class="q-chip" data-qid="2024oct-structured-Q16"><span class="chip-year">24Oct</span><span class="chip-q">Q16</span></button>
+<button type="button" class="q-chip" data-qid="2025jan-structured-Q18"><span class="chip-year">25Jan</span><span class="chip-q">Q18</span></button></div>
+<div class="q-sub">viscosity & Stokes' law · 粘性与斯托克斯定律 <span class="sub-count">(13)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2019oct-structured-Q15"><span class="chip-year">19Oct</span><span class="chip-q">Q15</span></button>
+<button type="button" class="q-chip" data-qid="2020jan-structured-Q12"><span class="chip-year">20Jan</span><span class="chip-q">Q12</span></button>
+<button type="button" class="q-chip" data-qid="2020may-structured-Q15"><span class="chip-year">20May</span><span class="chip-q">Q15</span></button>
+<button type="button" class="q-chip" data-qid="2021may-structured-Q18"><span class="chip-year">21May</span><span class="chip-q">Q18</span></button>
+<button type="button" class="q-chip" data-qid="2021oct-structured-Q17"><span class="chip-year">21Oct</span><span class="chip-q">Q17</span></button>
+<button type="button" class="q-chip" data-qid="2022jan-structured-Q17"><span class="chip-year">22Jan</span><span class="chip-q">Q17</span></button>
+<button type="button" class="q-chip" data-qid="2022may-structured-Q19"><span class="chip-year">22May</span><span class="chip-q">Q19</span></button>
+<button type="button" class="q-chip" data-qid="2023jan-structured-Q12"><span class="chip-year">23Jan</span><span class="chip-q">Q12</span></button>
+<button type="button" class="q-chip" data-qid="2023may-structured-Q16"><span class="chip-year">23May</span><span class="chip-q">Q16</span></button>
+<button type="button" class="q-chip" data-qid="2023oct-structured-Q18"><span class="chip-year">23Oct</span><span class="chip-q">Q18</span></button>
+<button type="button" class="q-chip" data-qid="2024jan-structured-Q15"><span class="chip-year">24Jan</span><span class="chip-q">Q15</span></button>
+<button type="button" class="q-chip" data-qid="2025may-structured-Q16"><span class="chip-year">25May</span><span class="chip-q">Q16</span></button>
+<button type="button" class="q-chip" data-qid="2026may-structured-Q17"><span class="chip-year">26May</span><span class="chip-q">Q17</span></button></div>
+<div class="q-sub">terminal velocity · 终极速度 <span class="sub-count">(7)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2019may-structured-Q18"><span class="chip-year">19May</span><span class="chip-q">Q18</span></button>
+<button type="button" class="q-chip" data-qid="2020may-structured-Q14"><span class="chip-year">20May</span><span class="chip-q">Q14</span></button>
+<button type="button" class="q-chip" data-qid="2022oct-structured-Q17"><span class="chip-year">22Oct</span><span class="chip-q">Q17</span></button>
+<button type="button" class="q-chip" data-qid="2023jan-structured-Q18"><span class="chip-year">23Jan</span><span class="chip-q">Q18</span></button>
+<button type="button" class="q-chip" data-qid="2024may-structured-Q14"><span class="chip-year">24May</span><span class="chip-q">Q14</span></button>
+<button type="button" class="q-chip" data-qid="2024oct-structured-Q19"><span class="chip-year">24Oct</span><span class="chip-q">Q19</span></button>
+<button type="button" class="q-chip" data-qid="2025jan-structured-Q20"><span class="chip-year">25Jan</span><span class="chip-q">Q20</span></button></div></div><div class="view-group by-year"><div class="q-section">选择题 · MCQ <span class="sub-count">(22)</span></div><div class="q-grid"><button type="button" class="q-chip" data-qid="2019jan-mcq-Q03"><span class="chip-year">19Jan</span><span class="chip-q">Q03</span></button>
 <button type="button" class="q-chip" data-qid="2019jan-mcq-Q10"><span class="chip-year">19Jan</span><span class="chip-q">Q10</span></button>
 <button type="button" class="q-chip" data-qid="2019may-mcq-Q03"><span class="chip-year">19May</span><span class="chip-q">Q03</span></button>
 <button type="button" class="q-chip" data-qid="2019may-mcq-Q05"><span class="chip-year">19May</span><span class="chip-q">Q05</span></button>
@@ -3534,8 +3905,7 @@ body.dark .ms-title { color: #9cd09c; }
 <button type="button" class="q-chip" data-qid="sam-mcq-Q02"><span class="chip-year">SAM</span><span class="chip-q">Q02</span></button>
 <button type="button" class="q-chip" data-qid="sam-mcq-Q05"><span class="chip-year">SAM</span><span class="chip-q">Q05</span></button>
 <button type="button" class="q-chip" data-qid="sam-mcq-Q09"><span class="chip-year">SAM</span><span class="chip-q">Q09</span></button>
-<button type="button" class="q-chip" data-qid="sam-mcq-Q10"><span class="chip-year">SAM</span><span class="chip-q">Q10</span></button></div>
-<div class="q-section">大题 · Structured <span class="sub-count">(33)</span></div><div class="q-grid"><button type="button" class="q-chip" data-qid="2019jan-structured-Q14"><span class="chip-year">19Jan</span><span class="chip-q">Q14</span></button>
+<button type="button" class="q-chip" data-qid="sam-mcq-Q10"><span class="chip-year">SAM</span><span class="chip-q">Q10</span></button></div><div class="q-section">大题 · Structured <span class="sub-count">(33)</span></div><div class="q-grid"><button type="button" class="q-chip" data-qid="2019jan-structured-Q14"><span class="chip-year">19Jan</span><span class="chip-q">Q14</span></button>
 <button type="button" class="q-chip" data-qid="2019may-structured-Q18"><span class="chip-year">19May</span><span class="chip-q">Q18</span></button>
 <button type="button" class="q-chip" data-qid="2019oct-structured-Q15"><span class="chip-year">19Oct</span><span class="chip-q">Q15</span></button>
 <button type="button" class="q-chip" data-qid="2020jan-structured-Q12"><span class="chip-year">20Jan</span><span class="chip-q">Q12</span></button>
@@ -3567,7 +3937,7 @@ body.dark .ms-title { color: #9cd09c; }
 <button type="button" class="q-chip" data-qid="2025jan-structured-Q18"><span class="chip-year">25Jan</span><span class="chip-q">Q18</span></button>
 <button type="button" class="q-chip" data-qid="2025jan-structured-Q20"><span class="chip-year">25Jan</span><span class="chip-q">Q20</span></button>
 <button type="button" class="q-chip" data-qid="2025may-structured-Q16"><span class="chip-year">25May</span><span class="chip-q">Q16</span></button>
-<button type="button" class="q-chip" data-qid="2026may-structured-Q17"><span class="chip-year">26May</span><span class="chip-q">Q17</span></button></div><div class="q-templates" style="display:none"><div class="q-detail" data-qid="2019jan-mcq-Q03">
+<button type="button" class="q-chip" data-qid="2026may-structured-Q17"><span class="chip-year">26May</span><span class="chip-q">Q17</span></button></div></div><div class="q-templates" style="display:none"><div class="q-detail" data-qid="2019jan-mcq-Q03">
   <div class="q-card">
     <div class="q-meta"><span class="q-tag paper">19Jan</span><span class="q-tag qnum">Q03</span><span class="q-tag marks">1 mark</span></div>
     <img class="q-img" src="edexcel-png/2019jan_Q03_p0.png" loading="lazy" alt="">
@@ -4223,7 +4593,87 @@ body.dark .ms-title { color: #9cd09c; }
     </div>
   </div>
 </div></div></div></div>
-<div class="topic-card"><div class="topic-header"><div class="topic-num" style="background:#a084a0">7</div><div class="topic-info"><div class="topic-name">7. Stress, Strain, Hooke's Law &amp; Young Modulus · 材料·固体·胡克定律</div><div class="topic-count"><span class="q-count">72</span> 题 · MCQ <span class="q-count">40</span> / 大题 <span class="q-count">32</span></div></div><div class="chevron">&#9660;</div></div><div class="sub-list"><div class="q-viewer"></div><div class="q-section">选择题 · MCQ <span class="sub-count">(40)</span></div><div class="q-grid"><button type="button" class="q-chip" data-qid="2019jan-mcq-Q07"><span class="chip-year">19Jan</span><span class="chip-q">Q07</span></button>
+<div class="topic-card"><div class="topic-header"><div class="topic-num" style="background:#a084a0">7</div><div class="topic-info"><div class="topic-name">7. Stress, Strain, Hooke's Law &amp; Young Modulus · 材料·固体·胡克定律</div><div class="topic-count"><span class="q-count">72</span> 题 · MCQ <span class="q-count">40</span> / 大题 <span class="q-count">32</span></div></div><div class="chevron">&#9660;</div></div><div class="sub-list"><div class="q-viewer"></div><div class="toggle-row"><button type="button" class="toggle-btn" data-view="sub">按细分</button><button type="button" class="toggle-btn active" data-view="year">按年份</button></div><div class="view-group by-sub hidden"><div class="q-section">选择题 · MCQ <span class="sub-count">(40)</span></div>
+<div class="q-sub">Hooke's law & force-extension · 胡克定律 <span class="sub-count">(8)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2019oct-mcq-Q10"><span class="chip-year">19Oct</span><span class="chip-q">Q10</span></button>
+<button type="button" class="q-chip" data-qid="2022may-mcq-Q10"><span class="chip-year">22May</span><span class="chip-q">Q10</span></button>
+<button type="button" class="q-chip" data-qid="2023may-mcq-Q03"><span class="chip-year">23May</span><span class="chip-q">Q03</span></button>
+<button type="button" class="q-chip" data-qid="2023may-mcq-Q10"><span class="chip-year">23May</span><span class="chip-q">Q10</span></button>
+<button type="button" class="q-chip" data-qid="2023oct-mcq-Q08"><span class="chip-year">23Oct</span><span class="chip-q">Q08</span></button>
+<button type="button" class="q-chip" data-qid="2024jan-mcq-Q07"><span class="chip-year">24Jan</span><span class="chip-q">Q07</span></button>
+<button type="button" class="q-chip" data-qid="2024may-mcq-Q05"><span class="chip-year">24May</span><span class="chip-q">Q05</span></button>
+<button type="button" class="q-chip" data-qid="2025jan-mcq-Q06"><span class="chip-year">25Jan</span><span class="chip-q">Q06</span></button></div>
+<div class="q-sub">stress & strain · 应力与应变 <span class="sub-count">(3)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2019jan-mcq-Q07"><span class="chip-year">19Jan</span><span class="chip-q">Q07</span></button>
+<button type="button" class="q-chip" data-qid="2022jan-mcq-Q08"><span class="chip-year">22Jan</span><span class="chip-q">Q08</span></button>
+<button type="button" class="q-chip" data-qid="2024jan-mcq-Q01"><span class="chip-year">24Jan</span><span class="chip-q">Q01</span></button></div>
+<div class="q-sub">Young modulus · 杨氏模量 <span class="sub-count">(9)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2019jan-mcq-Q09"><span class="chip-year">19Jan</span><span class="chip-q">Q09</span></button>
+<button type="button" class="q-chip" data-qid="2019oct-mcq-Q03"><span class="chip-year">19Oct</span><span class="chip-q">Q03</span></button>
+<button type="button" class="q-chip" data-qid="2021jan-mcq-Q05"><span class="chip-year">21Jan</span><span class="chip-q">Q05</span></button>
+<button type="button" class="q-chip" data-qid="2021may-mcq-Q05"><span class="chip-year">21May</span><span class="chip-q">Q05</span></button>
+<button type="button" class="q-chip" data-qid="2022may-mcq-Q04"><span class="chip-year">22May</span><span class="chip-q">Q04</span></button>
+<button type="button" class="q-chip" data-qid="2022oct-mcq-Q05"><span class="chip-year">22Oct</span><span class="chip-q">Q05</span></button>
+<button type="button" class="q-chip" data-qid="2023jan-mcq-Q09"><span class="chip-year">23Jan</span><span class="chip-q">Q09</span></button>
+<button type="button" class="q-chip" data-qid="2025jan-mcq-Q01"><span class="chip-year">25Jan</span><span class="chip-q">Q01</span></button>
+<button type="button" class="q-chip" data-qid="2026may-mcq-Q01"><span class="chip-year">26May</span><span class="chip-q">Q01</span></button></div>
+<div class="q-sub">elastic/plastic & energy stored · 弹性塑性 <span class="sub-count">(20)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2019may-mcq-Q06"><span class="chip-year">19May</span><span class="chip-q">Q06</span></button>
+<button type="button" class="q-chip" data-qid="2020jan-mcq-Q09"><span class="chip-year">20Jan</span><span class="chip-q">Q09</span></button>
+<button type="button" class="q-chip" data-qid="2020may-mcq-Q08"><span class="chip-year">20May</span><span class="chip-q">Q08</span></button>
+<button type="button" class="q-chip" data-qid="2021may-mcq-Q09"><span class="chip-year">21May</span><span class="chip-q">Q09</span></button>
+<button type="button" class="q-chip" data-qid="2021oct-mcq-Q03"><span class="chip-year">21Oct</span><span class="chip-q">Q03</span></button>
+<button type="button" class="q-chip" data-qid="2022may-mcq-Q07"><span class="chip-year">22May</span><span class="chip-q">Q07</span></button>
+<button type="button" class="q-chip" data-qid="2022oct-mcq-Q06"><span class="chip-year">22Oct</span><span class="chip-q">Q06</span></button>
+<button type="button" class="q-chip" data-qid="2022oct-mcq-Q08"><span class="chip-year">22Oct</span><span class="chip-q">Q08</span></button>
+<button type="button" class="q-chip" data-qid="2023jan-mcq-Q03"><span class="chip-year">23Jan</span><span class="chip-q">Q03</span></button>
+<button type="button" class="q-chip" data-qid="2023may-mcq-Q04"><span class="chip-year">23May</span><span class="chip-q">Q04</span></button>
+<button type="button" class="q-chip" data-qid="2023oct-mcq-Q03"><span class="chip-year">23Oct</span><span class="chip-q">Q03</span></button>
+<button type="button" class="q-chip" data-qid="2024jan-mcq-Q03"><span class="chip-year">24Jan</span><span class="chip-q">Q03</span></button>
+<button type="button" class="q-chip" data-qid="2024jan-mcq-Q09"><span class="chip-year">24Jan</span><span class="chip-q">Q09</span></button>
+<button type="button" class="q-chip" data-qid="2024may-mcq-Q06"><span class="chip-year">24May</span><span class="chip-q">Q06</span></button>
+<button type="button" class="q-chip" data-qid="2024may-mcq-Q09"><span class="chip-year">24May</span><span class="chip-q">Q09</span></button>
+<button type="button" class="q-chip" data-qid="2024oct-mcq-Q07"><span class="chip-year">24Oct</span><span class="chip-q">Q07</span></button>
+<button type="button" class="q-chip" data-qid="2025jan-mcq-Q04"><span class="chip-year">25Jan</span><span class="chip-q">Q04</span></button>
+<button type="button" class="q-chip" data-qid="2026may-mcq-Q03"><span class="chip-year">26May</span><span class="chip-q">Q03</span></button>
+<button type="button" class="q-chip" data-qid="sam-mcq-Q07"><span class="chip-year">SAM</span><span class="chip-q">Q07</span></button>
+<button type="button" class="q-chip" data-qid="sam-mcq-Q08"><span class="chip-year">SAM</span><span class="chip-q">Q08</span></button></div><div class="q-section">大题 · Structured <span class="sub-count">(32)</span></div>
+<div class="q-sub">Hooke's law & force-extension · 胡克定律 <span class="sub-count">(7)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2019may-structured-Q17"><span class="chip-year">19May</span><span class="chip-q">Q17</span></button>
+<button type="button" class="q-chip" data-qid="2020may-structured-Q16"><span class="chip-year">20May</span><span class="chip-q">Q16</span></button>
+<button type="button" class="q-chip" data-qid="2021may-structured-Q17"><span class="chip-year">21May</span><span class="chip-q">Q17</span></button>
+<button type="button" class="q-chip" data-qid="2022jan-structured-Q13"><span class="chip-year">22Jan</span><span class="chip-q">Q13</span></button>
+<button type="button" class="q-chip" data-qid="2022jan-structured-Q16"><span class="chip-year">22Jan</span><span class="chip-q">Q16</span></button>
+<button type="button" class="q-chip" data-qid="2024oct-structured-Q12"><span class="chip-year">24Oct</span><span class="chip-q">Q12</span></button>
+<button type="button" class="q-chip" data-qid="2025may-structured-Q17"><span class="chip-year">25May</span><span class="chip-q">Q17</span></button></div>
+<div class="q-sub">stress & strain · 应力与应变 <span class="sub-count">(2)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2020jan-structured-Q14"><span class="chip-year">20Jan</span><span class="chip-q">Q14</span></button>
+<button type="button" class="q-chip" data-qid="2025jan-structured-Q17"><span class="chip-year">25Jan</span><span class="chip-q">Q17</span></button></div>
+<div class="q-sub">Young modulus · 杨氏模量 <span class="sub-count">(13)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2019jan-structured-Q17"><span class="chip-year">19Jan</span><span class="chip-q">Q17</span></button>
+<button type="button" class="q-chip" data-qid="2019may-structured-Q16"><span class="chip-year">19May</span><span class="chip-q">Q16</span></button>
+<button type="button" class="q-chip" data-qid="2020jan-structured-Q18"><span class="chip-year">20Jan</span><span class="chip-q">Q18</span></button>
+<button type="button" class="q-chip" data-qid="2021jan-structured-Q16"><span class="chip-year">21Jan</span><span class="chip-q">Q16</span></button>
+<button type="button" class="q-chip" data-qid="2021oct-structured-Q14"><span class="chip-year">21Oct</span><span class="chip-q">Q14</span></button>
+<button type="button" class="q-chip" data-qid="2022oct-structured-Q12"><span class="chip-year">22Oct</span><span class="chip-q">Q12</span></button>
+<button type="button" class="q-chip" data-qid="2023may-structured-Q20"><span class="chip-year">23May</span><span class="chip-q">Q20</span></button>
+<button type="button" class="q-chip" data-qid="2024jan-structured-Q17"><span class="chip-year">24Jan</span><span class="chip-q">Q17</span></button>
+<button type="button" class="q-chip" data-qid="2024may-structured-Q16"><span class="chip-year">24May</span><span class="chip-q">Q16</span></button>
+<button type="button" class="q-chip" data-qid="2024oct-structured-Q18"><span class="chip-year">24Oct</span><span class="chip-q">Q18</span></button>
+<button type="button" class="q-chip" data-qid="2026may-structured-Q19"><span class="chip-year">26May</span><span class="chip-q">Q19</span></button>
+<button type="button" class="q-chip" data-qid="sam-structured-Q11"><span class="chip-year">SAM</span><span class="chip-q">Q11</span></button>
+<button type="button" class="q-chip" data-qid="sam-structured-Q18"><span class="chip-year">SAM</span><span class="chip-q">Q18</span></button></div>
+<div class="q-sub">elastic/plastic & energy stored · 弹性塑性 <span class="sub-count">(10)</span></div>
+<div class="q-grid"><button type="button" class="q-chip" data-qid="2019oct-structured-Q16"><span class="chip-year">19Oct</span><span class="chip-q">Q16</span></button>
+<button type="button" class="q-chip" data-qid="2020jan-structured-Q17"><span class="chip-year">20Jan</span><span class="chip-q">Q17</span></button>
+<button type="button" class="q-chip" data-qid="2021oct-structured-Q15"><span class="chip-year">21Oct</span><span class="chip-q">Q15</span></button>
+<button type="button" class="q-chip" data-qid="2022may-structured-Q12"><span class="chip-year">22May</span><span class="chip-q">Q12</span></button>
+<button type="button" class="q-chip" data-qid="2023jan-structured-Q14"><span class="chip-year">23Jan</span><span class="chip-q">Q14</span></button>
+<button type="button" class="q-chip" data-qid="2023oct-structured-Q16"><span class="chip-year">23Oct</span><span class="chip-q">Q16</span></button>
+<button type="button" class="q-chip" data-qid="2024jan-structured-Q11"><span class="chip-year">24Jan</span><span class="chip-q">Q11</span></button>
+<button type="button" class="q-chip" data-qid="2024oct-structured-Q17"><span class="chip-year">24Oct</span><span class="chip-q">Q17</span></button>
+<button type="button" class="q-chip" data-qid="2025may-structured-Q15"><span class="chip-year">25May</span><span class="chip-q">Q15</span></button>
+<button type="button" class="q-chip" data-qid="2026may-structured-Q12"><span class="chip-year">26May</span><span class="chip-q">Q12</span></button></div></div><div class="view-group by-year"><div class="q-section">选择题 · MCQ <span class="sub-count">(40)</span></div><div class="q-grid"><button type="button" class="q-chip" data-qid="2019jan-mcq-Q07"><span class="chip-year">19Jan</span><span class="chip-q">Q07</span></button>
 <button type="button" class="q-chip" data-qid="2019jan-mcq-Q09"><span class="chip-year">19Jan</span><span class="chip-q">Q09</span></button>
 <button type="button" class="q-chip" data-qid="2019may-mcq-Q06"><span class="chip-year">19May</span><span class="chip-q">Q06</span></button>
 <button type="button" class="q-chip" data-qid="2019oct-mcq-Q03"><span class="chip-year">19Oct</span><span class="chip-q">Q03</span></button>
@@ -4262,8 +4712,7 @@ body.dark .ms-title { color: #9cd09c; }
 <button type="button" class="q-chip" data-qid="2026may-mcq-Q01"><span class="chip-year">26May</span><span class="chip-q">Q01</span></button>
 <button type="button" class="q-chip" data-qid="2026may-mcq-Q03"><span class="chip-year">26May</span><span class="chip-q">Q03</span></button>
 <button type="button" class="q-chip" data-qid="sam-mcq-Q07"><span class="chip-year">SAM</span><span class="chip-q">Q07</span></button>
-<button type="button" class="q-chip" data-qid="sam-mcq-Q08"><span class="chip-year">SAM</span><span class="chip-q">Q08</span></button></div>
-<div class="q-section">大题 · Structured <span class="sub-count">(32)</span></div><div class="q-grid"><button type="button" class="q-chip" data-qid="2019jan-structured-Q17"><span class="chip-year">19Jan</span><span class="chip-q">Q17</span></button>
+<button type="button" class="q-chip" data-qid="sam-mcq-Q08"><span class="chip-year">SAM</span><span class="chip-q">Q08</span></button></div><div class="q-section">大题 · Structured <span class="sub-count">(32)</span></div><div class="q-grid"><button type="button" class="q-chip" data-qid="2019jan-structured-Q17"><span class="chip-year">19Jan</span><span class="chip-q">Q17</span></button>
 <button type="button" class="q-chip" data-qid="2019may-structured-Q16"><span class="chip-year">19May</span><span class="chip-q">Q16</span></button>
 <button type="button" class="q-chip" data-qid="2019may-structured-Q17"><span class="chip-year">19May</span><span class="chip-q">Q17</span></button>
 <button type="button" class="q-chip" data-qid="2019oct-structured-Q16"><span class="chip-year">19Oct</span><span class="chip-q">Q16</span></button>
@@ -4294,7 +4743,7 @@ body.dark .ms-title { color: #9cd09c; }
 <button type="button" class="q-chip" data-qid="2026may-structured-Q12"><span class="chip-year">26May</span><span class="chip-q">Q12</span></button>
 <button type="button" class="q-chip" data-qid="2026may-structured-Q19"><span class="chip-year">26May</span><span class="chip-q">Q19</span></button>
 <button type="button" class="q-chip" data-qid="sam-structured-Q11"><span class="chip-year">SAM</span><span class="chip-q">Q11</span></button>
-<button type="button" class="q-chip" data-qid="sam-structured-Q18"><span class="chip-year">SAM</span><span class="chip-q">Q18</span></button></div><div class="q-templates" style="display:none"><div class="q-detail" data-qid="2019jan-mcq-Q07">
+<button type="button" class="q-chip" data-qid="sam-structured-Q18"><span class="chip-year">SAM</span><span class="chip-q">Q18</span></button></div></div><div class="q-templates" style="display:none"><div class="q-detail" data-qid="2019jan-mcq-Q07">
   <div class="q-card">
     <div class="q-meta"><span class="q-tag paper">19Jan</span><span class="q-tag qnum">Q07</span><span class="q-tag marks">1 mark</span></div>
     <img class="q-img" src="edexcel-png/2019jan_Q07_p0.png" loading="lazy" alt="">
@@ -5188,6 +5637,20 @@ body.dark .ms-title { color: #9cd09c; }
     });
   }
 })();
+</script>
+<script>
+document.querySelectorAll('.toggle-btn').forEach(function (btn) {
+  btn.addEventListener('click', function () {
+    var row = btn.closest('.toggle-row');
+    row.querySelectorAll('.toggle-btn').forEach(function (b) { b.classList.remove('active'); });
+    btn.classList.add('active');
+    var sub = btn.closest('.sub-list');
+    var view = btn.getAttribute('data-view');
+    sub.querySelectorAll('.view-group').forEach(function (v) { v.classList.add('hidden'); });
+    var target = sub.querySelector('.view-group.by-' + view);
+    if (target) target.classList.remove('hidden');
+  });
+});
 </script>
 </body>
 </html>

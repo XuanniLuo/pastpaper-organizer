@@ -289,22 +289,22 @@ def _fit(text, font, size, maxw):
 
 
 def cover(c, title, subtitle, footer):
-    c.setFillColor(HexColor('#c6d1de')); c.rect(0, 0, W, H, fill=1, stroke=0)
-    c.setFillColor(NAVY); c.rect(0, H - 170, W, 170, fill=1, stroke=0)
-    c.setFillColor(GOLD); c.rect(0, H - 170, W, 5, fill=1, stroke=0)
+    c.setFillColor(HexColor('#f3ece4')); c.rect(0, 0, W, H, fill=1, stroke=0)
+    c.setFillColor(HexColor('#5b1f2e')); c.rect(0, H - 170, W, 170, fill=1, stroke=0)
+    c.setFillColor(HexColor('#d9b98c')); c.rect(0, H - 170, W, 5, fill=1, stroke=0)
     c.setFillColor(HexColor('#ffffff'))
     size = _fit(title, 'Helvetica-Bold', 30, W - 110)
     c.setFont('Helvetica-Bold', size)
     c.drawString(55, H - 100, title)
-    c.setFont('Helvetica', 12); c.setFillColor(HexColor('#d7dee6'))
+    c.setFont('Helvetica', 12); c.setFillColor(HexColor('#e9d6c2'))
     c.drawString(55, H - 130, subtitle)
-    c.setFont('Helvetica-Bold', 13); c.setFillColor(NAVY)
+    c.setFont('Helvetica-Bold', 13); c.setFillColor(HexColor('#5b1f2e'))
     c.drawString(55, H - 205, 'Name:')
     c.drawString(55, H - 250, 'Class:')
-    c.setStrokeColor(HexColor('#8f9aa8')); c.setLineWidth(1)
+    c.setStrokeColor(HexColor('#b09a85')); c.setLineWidth(1)
     c.line(130, H - 210, 520, H - 210)
     c.line(130, H - 255, 520, H - 255)
-    c.setFont('Helvetica', 10); c.setFillColor(HexColor('#4a5560'))
+    c.setFont('Helvetica', 10); c.setFillColor(HexColor('#5a4a42'))
     c.drawString(55, 70, footer)
     c.setFont(CN, 13)
     c.drawString(55, 46, 'A-Level 物理 · Paper 4 习题集')
@@ -396,13 +396,13 @@ def toc_page(c, entries):
 # answer book
 # ---------------------------------------------------------------------------
 def ans_cover(c):
-    c.setFillColor(NAVY); c.rect(0, 0, W, H, fill=1, stroke=0)
-    c.setFillColor(GOLD); c.rect(0, H - 10, W, 10, fill=1, stroke=0)
+    c.setFillColor(HexColor('#5b1f2e')); c.rect(0, 0, W, H, fill=1, stroke=0)
+    c.setFillColor(HexColor('#d9b98c')); c.rect(0, H - 10, W, 10, fill=1, stroke=0)
     c.setFillColor(HexColor('#ffffff')); c.setFont('Helvetica-Bold', 36)
     c.drawString(55, H - 180, 'Answer Key')
-    c.setFont('Helvetica', 14); c.setFillColor(HexColor('#d7dee6'))
+    c.setFont('Helvetica', 14); c.setFillColor(HexColor('#e9d6c2'))
     c.drawString(55, H - 216, '9702 Physics · Paper 4 · 2024–2026 · By Topic')
-    c.setFont(CN, 16); c.setFillColor(HexColor('#e8d9b0'))
+    c.setFont(CN, 16); c.setFillColor(HexColor('#e9d6c2'))
     c.drawString(55, H - 256, '答案册（按 topic 分）')
 
 
@@ -414,7 +414,7 @@ def answers_page(c, topic, title, qs):
     y -= 30
     for q in sorted(qs, key=q_sort_key):
         head = f"{q['_paper']}   {q['qnum']}   —   {html_to_text(q.get('title', ''))}   [{q['marks']} marks]"
-        for ln in wrap(head, 98):
+        for ln in wrap(head, 78):
             if y < 70:
                 c.showPage(); y = H - 60
             c.setFont(MATH_FONT_B, 10); c.setFillColor(NAVY)
@@ -429,7 +429,7 @@ def answers_page(c, topic, title, qs):
             labelstr = f'{label}  [{marks}]'
             lw = stringWidth(labelstr + '  ', MATH_FONT_B, 9.5)
             # first segment carries the bold label prefix
-            for j, ln in enumerate(wrap(segs[0], 96)):
+            for j, ln in enumerate(wrap(segs[0], 88)):
                 if y < 60:
                     c.showPage(); y = H - 60
                 if j == 0:
@@ -442,7 +442,7 @@ def answers_page(c, topic, title, qs):
                     c.drawString(70 + lw, y, ln)
                 y -= 13
             for seg in segs[1:]:
-                for ln in wrap(seg, 96):
+                for ln in wrap(seg, 88):
                     if y < 60:
                         c.showPage(); y = H - 60
                     c.setFont(MATH_FONT, 9.5); c.setFillColor(INK)

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>热力学笔记整理</title>
+<style>
+  :root{--bg:#f6f8fb;--card:#fff;--ink:#1f2937;--muted:#6b7280;--accent:#2563eb;--accent2:#059669;--line:#e5e7eb;--warn:#d97706;}
+  *{box-sizing:border-box}
+  body{margin:0;padding:24px 14px;background:var(--bg);color:var(--ink);font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.7}
+  .wrap{max-width:960px;margin:0 auto}
+  h1{font-size:26px;margin:0 0 6px}
+  .sub{color:var(--muted);font-size:13px;margin-bottom:22px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin:16px 0}
+  h2{font-size:19px;margin:0 0 12px;padding-left:10px;border-left:4px solid var(--accent)}
+  h3{font-size:15px;margin:14px 0 6px;color:var(--accent)}
+  .formula{background:#eef4ff;border-left:4px solid var(--accent);border-radius:8px;padding:9px 13px;margin:8px 0;font-family:Georgia,serif;font-size:16px;overflow-x:auto}
+  .note{background:#f0fdf4;border-left:4px solid var(--accent2);border-radius:8px;padding:9px 13px;margin:8px 0;font-size:13px;color:#065f46}
+  .warn{background:#fffbeb;border-left:4px solid var(--warn);border-radius:8px;padding:9px 13px;margin:8px 0;font-size:13px;color:#92400e}
+  table{width:100%;border-collapse:collapse;margin:10px 0;font-size:13px}
+  th,td{border:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}
+  th{background:#f1f5f9}
+  tr:nth-child(even) td{background:#fafbfc}
+  .fig{background:#fbfdff;border:1px solid var(--line);border-radius:10px;padding:10px;margin:10px 0;text-align:center}
+  .fig svg{max-width:100%;height:auto}
+  .cap{font-size:12px;color:var(--muted);margin-top:5px}
+  sub,sup{font-size:.72em;line-height:0}
+  .map{display:flex;flex-direction:column;gap:8px}
+  .row{display:flex;gap:10px;flex-wrap:wrap}
+  .node{flex:1 1 240px;background:#f8fafc;border:1px solid var(--line);border-radius:10px;padding:10px 12px;display:flex;gap:8px}
+  .badge{flex:0 0 30px;height:30px;border-radius:8px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;color:#fff}
+  .b0{background:#475569}.ba{background:#2563eb}.bb{background:#0891b2}.bc{background:#7c3aed}.bd{background:#db2777}.be{background:#059669}.bf{background:#d97706}.bg{background:#64748b}
+  .t{font-size:13px;font-weight:700}
+  .f{font-size:12px;color:#1e40af;font-family:Georgia,serif}
+  .s{font-size:11px;color:var(--muted)}
+  .chip{display:inline-block;background:#e0e7ff;color:#3730a3;border-radius:999px;padding:1px 8px;font-size:11px;margin:2px 3px 0 0}
+  .footer{color:var(--muted);font-size:12px;text-align:center;margin-top:22px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>热力学笔记整理</h1>
+<div class="sub">整合截图新增内容 · 角标正常 · 可直接打印 PDF</div>
+
+<div class="card">
+<h2>一、知识地图</h2>
+<div class="map">
+  <div class="row">
+    <div class="node"><div class="badge b0">0</div><div><div class="t">基础概念</div><div class="f">T(K)=θ(°C)+273；U=ΣK.E.+ΣP.E.</div><div class="s">热平衡·温标·三态·布朗·比热·潜热</div></div></div>
+    <div class="node"><div class="badge ba">A</div><div><div class="t">第一定律</div><div class="f">ΔU=W+Q（原版）；ΔU=Q−W（截图版）</div><div class="s">+Q吸/−Q放；+W系统对外/−W外界对系统</div></div></div>
+  </div>
+  <div class="row">
+    <div class="node"><div class="badge bb">B</div><div><div class="t">状态方程</div><div class="f">PV=nRT=Nk<sub>B</sub>T</div><div class="s">R=N<sub>A</sub>k<sub>B</sub>，N=nN<sub>A</sub></div></div></div>
+    <div class="node"><div class="badge bc">C</div><div><div class="t">内能&amp;热容</div><div class="f">U=nC<sub>V</sub>T；ΔU=nC<sub>V</sub>ΔT</div><div class="s">单原子C<sub>V</sub>=3/2R；双原子5/2R</div></div></div>
+  </div>
+  <div class="row">
+    <div class="node"><div class="badge bd">D</div><div><div class="t">热容&amp;潜热</div><div class="f">E=mcΔθ；E=mL；Q=nC<sub>V</sub>ΔT/nC<sub>P</sub>ΔT</div><div class="s">C<sub>P</sub>=C<sub>V</sub>+R</div></div></div>
+    <div class="node"><div class="badge be">E</div><div><div class="t">四种过程（核心）</div><div><span class="chip">等容 W=0</span><span class="chip">等压 W=−PΔV</span><span class="chip">等温 ΔU=0</span><span class="chip">绝热 Q=0</span></div><div class="f">W=∫P dV</div></div></div>
+  </div>
+  <div class="row">
+    <div class="node"><div class="badge bf">F</div><div><div class="t">热机效率</div><div class="f">η=W/Q<sub>h</sub>≤(T<sub>h</sub>−T<sub>c</sub>)/T<sub>h</sub></div><div class="s">T 用 K</div></div></div>
+    <div class="node"><div class="badge bg">G</div><div><div class="t">分贝（附记）</div><div class="f">dB=10 lg(P<sub>1</sub>/P<sub>2</sub>)</div><div class="s">声学，非主线</div></div></div>
+  </div>
+</div>
+</div>
+
+<div class="card">
+<h2>0 基础概念（截图新增）</h2>
+<h3>① 热平衡 Thermal Equilibrium</h3>
+<div class="note">能量从高温流向低温，直到温度相同。</div>
+<h3>② 绝对温标 Kelvin Scale</h3>
+<div class="formula">T(K) = θ(°C) + 273</div>
+<div class="warn">热机效率中 T 必须用 K。</div>
+<h3>③ 三态 Three States</h3>
+<table>
+<tr><th>性质</th><th>Solid</th><th>Liquid</th><th>Gas</th></tr>
+<tr><td>排列</td><td>规则</td><td>较近无序</td><td>远离无序</td></tr>
+<tr><td>间距</td><td>小</td><td>较小</td><td>大</td></tr>
+<tr><td>运动</td><td>振动</td><td>滑动</td><td>自由</td></tr>
+<tr><td>引力</td><td>强</td><td>较强</td><td>极弱</td></tr>
+</table>
+<h3>④ 布朗运动</h3>
+<div class="note">Random irregular motion：微粒无规则运动，是分子热运动证据。</div>
+<h3>⑤ 内能 Internal Energy</h3>
+<div class="formula">U = ΣK.E. + ΣP.E.</div>
+<div class="note">所有微粒随机动能与势能之和。</div>
+<h3>⑦ 比热容 Specific Heat Capacity</h3>
+<div class="formula">E = mcΔθ ⇒ c = E/(mΔθ)</div>
+<div class="note">1 kg 升高 1 K 所需能量。</div>
+<h3>⑧ 比潜热 Specific Latent Heat</h3>
+<div class="formula">E = mL ⇒ L = E/m</div>
+<div class="note">单位质量相变所需能量，温度不变。</div>
+</div>
+
+<div class="card">
+<h2>A 第一定律</h2>
+<div class="formula">原版：ΔU = W + Q（W 外界对系统做功为正）</div>
+<div class="formula">截图版：ΔU = Q − W</div>
+<table>
+<tr><th>符号</th><th>意义</th></tr>
+<tr><td>+Q / −Q</td><td>吸热 / 放热</td></tr>
+<tr><td>+W / −W</td><td>系统对外做功 / 外界对系统做功</td></tr>
+</table>
+<div class="warn">两套约定差一个符号，做题看清用哪套。</div>
+</div>
+
+<div class="card">
+<h2>B 状态方程</h2>
+<div class="formula">PV = nRT = Nk<sub>B</sub>T ； R = N<sub>A</sub>k<sub>B</sub> ； N = nN<sub>A</sub></div>
+<div class="note">P 压强 · V 体积 · n 物质的量 · T 温度 · R 气体常数 · k<sub>B</sub> 玻尔兹曼常数 · N<sub>A</sub> 阿伏伽德罗常数</div>
+</div>
+
+<div class="card">
+<h2>C 内能与热容</h2>
+<div class="formula">U = nC<sub>V</sub>T ； ΔU = nC<sub>V</sub>ΔT</div>
+<div class="formula">⟨K.E.⟩ = ½mv<sub>rms</sub><sup>2</sup> = 3/2k<sub>B</sub>T</div>
+<div class="formula">U = 3/2Nk<sub>B</sub>T = 3/2nRT</div>
+<table>
+<tr><th>类型</th><th>C<sub>V</sub></th><th>C<sub>P</sub></th><th>γ</th></tr>
+<tr><td>单原子</td><td>3/2R</td><td>5/2R</td><td>5/3</td></tr>
+<tr><td>双原子</td><td>5/2R</td><td>7/2R</td><td>7/5</td></tr>
+</table>
+<div class="formula">C<sub>P</sub> = C<sub>V</sub> + R</div>
+</div>
+
+<div class="card">
+<h2>D 热容与潜热</h2>
+<table>
+<tr><th>场景</th><th>公式</th></tr>
+<tr><td>固体/液体</td><td>E = mcΔθ</td></tr>
+<tr><td>相变</td><td>E = mL</td></tr>
+<tr><td>气体定容</td><td>Q = nC<sub>V</sub>ΔT</td></tr>
+<tr><td>气体定压</td><td>Q = nC<sub>P</sub>ΔT</td></tr>
+</table>
+</div>
+
+<div class="card">
+<h2>E 四种过程（核心）</h2>
+<div class="fig">
+<svg viewBox="0 0 600 340" width="600" height="340">
+<line x1="60" y1="290" x2="570" y2="290" stroke="#1f2937" stroke-width="2"/>
+<line x1="60" y1="290" x2="60" y2="30" stroke="#1f2937" stroke-width="2"/>
+<text x="575" y="295" font-size="13">V</text><text x="45" y="30" font-size="13">P</text>
+<line x1="140" y1="70" x2="140" y2="270" stroke="#2563eb" stroke-width="2.5"/>
+<text x="148" y="62" font-size="11" fill="#2563eb">等容</text>
+<line x1="170" y1="100" x2="500" y2="100" stroke="#059669" stroke-width="2.5"/>
+<text x="410" y="92" font-size="11" fill="#059669">等压</text>
+<path d="M200,60 C230,120 280,180 410,225 C460,240 500,248 540,252" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
+<text x="290" y="165" font-size="11" fill="#7c3aed">等温</text>
+<path d="M220,80 C235,140 255,190 290,230 C315,252 340,262 370,268" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="6 4"/>
+<text x="240" y="240" font-size="11" fill="#dc2626">绝热（更陡）</text>
+</svg>
+<div class="cap">P-V 图：等容竖直线、等压水平线、等温双曲线、绝热更陡</div>
+</div>
+<table>
+<tr><th>过程</th><th>条件</th><th>W</th><th>Q</th><th>ΔU</th><th>关系</th></tr>
+<tr><td>等容</td><td>ΔV=0</td><td>0</td><td>nC<sub>V</sub>ΔT</td><td>Q</td><td>P/T=常数</td></tr>
+<tr><td>等压</td><td>ΔP=0</td><td>−PΔV</td><td>nC<sub>P</sub>ΔT</td><td>nC<sub>V</sub>ΔT</td><td>V/T=常数</td></tr>
+<tr><td>等温</td><td>ΔT=0</td><td>−nRTln(V<sub>B</sub>/V<sub>A</sub>)</td><td>−W</td><td>0</td><td>PV=常数</td></tr>
+<tr><td>绝热</td><td>Q=0</td><td>ΔU</td><td>0</td><td>W</td><td>PV<sup>γ</sup>=常数</td></tr>
+</table>
+<div class="formula">W = ∫P dV（曲线下面积）</div>
+<div class="formula">等温：W = nRT ln(V<sub>B</sub>/V<sub>A</sub>)</div>
+<div class="formula">等容温度变化：ΔT = (P<sub>2</sub>−P<sub>1</sub>)V/(nR)</div>
+<div class="note">绝热三形式：PV<sup>γ</sup>=常数；TV<sup>γ−1</sup>=常数；P<sup>1−γ</sup>T<sup>γ</sup>=常数。</div>
+</div>
+
+<div class="card">
+<h2>F 热机与效率</h2>
+<div class="formula">η = W/Q<sub>h</sub> = (Q<sub>h</sub>−Q<sub>c</sub>)/Q<sub>h</sub></div>
+<div class="formula">卡诺：η ≤ (T<sub>h</sub>−T<sub>c</sub>)/T<sub>h</sub></div>
+<div class="warn">T 必须用 K。</div>
+</div>
+
+<div class="card">
+<h2>G 分贝（附记）</h2>
+<div class="formula">dB = 10 lg(P<sub>1</sub>/P<sub>2</sub>)</div>
+</div>
+
+<div class="card">
+<h2>速记卡</h2>
+<div class="formula">温标：T(K)=θ(°C)+273</div>
+<div class="formula">内能：U=ΣK.E.+ΣP.E.</div>
+<div class="formula">比热：E=mcΔθ；潜热：E=mL</div>
+<div class="formula">第一定律：ΔU=W+Q；ΔU=Q−W（两套约定）</div>
+<div class="formula">状态方程：PV=nRT=Nk<sub>B</sub>T</div>
+<div class="formula">内能：U=nC<sub>V</sub>T；K.E.=½mv<sub>rms</sub><sup>2</sup>=3/2k<sub>B</sub>T</div>
+<div class="formula">热容：单原子C<sub>V</sub>=3/2R,C<sub>P</sub>=5/2R；双原子C<sub>V</sub>=5/2R,C<sub>P</sub>=7/2R；C<sub>P</sub>=C<sub>V</sub>+R</div>
+<div class="formula">四过程：等容W=0；等压W=−PΔV；等温ΔU=0；绝热Q=0,PV<sup>γ</sup>=常数</div>
+<div class="formula">热机：η=W/Q<sub>h</sub>≤(T<sub>h</sub>−T<sub>c</sub>)/T<sub>h</sub></div>
+</div>
+
+<div class="footer">热力学笔记整理 · 单文件完整版</div>
+</div>
+</body>
+</html>

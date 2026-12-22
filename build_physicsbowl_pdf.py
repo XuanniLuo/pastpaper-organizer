@@ -263,16 +263,24 @@ def add_toc(flow, by_topic, topics):
     return positions
 
 
-def fill_toc(positions, topic_pages):
+def fill_toc(positions, topic_pages, answer_pages):
     doc = pymupdf.open(OUT)
     p = doc[1]
     for code, y in positions:
         pg = topic_pages.get(code)
         if pg is None:
             continue
+        apg = answer_pages.get(code)
+        # topic start page (right-aligned, bold)
         s = str(pg)
         w = pymupdf.get_text_length(s, fontname="hebo", fontsize=11.5)
-        p.insert_text((PAGE_W - MARGIN - w, y), s, fontname="hebo", fontsize=11.5, color=ACCENT_DARK)
+        x_topic = PAGE_W - MARGIN - w
+        p.insert_text((x_topic, y), s, fontname="hebo", fontsize=11.5, color=ACCENT_DARK)
+        # answer page (grey, left of topic page)
+        if apg is not None:
+            astr = f"答案 {apg}"
+            aw = tlen(astr, CJK, 10)
+            p.insert_text((x_topic - aw - 14, y + 1), astr, fontname=CJK, fontfile=CJK_FILE, fontsize=10, color=GREY)
     tmp = OUT + ".tmp"
     doc.save(tmp, deflate=True, garbage=3)
     doc.close()
@@ -317,6 +325,8 @@ def add_divider(flow, code, en, zh, count, concepts):
 def add_question_header(flow, y, year, qnum, answer):
     p = flow.page
     p.insert_text((MARGIN, y + 14), f"{year} · Q{qnum:02d}", fontname=LATIN_B, fontsize=12, color=INK)
+    if not answer:
+        return
     box_w, box_h = 30, 20
     bx = PAGE_W - MARGIN - box_w
     p.draw_rect(pymupdf.Rect(bx, y, bx + box_w, y + box_h), color=ANSWER_GREEN, fill=ANSWER_GREEN)
@@ -327,14 +337,14 @@ def add_question_header(flow, y, year, qnum, answer):
     p.insert_text((bx - lw2 - 6, y + 14), "答案", fontname=CJK, fontfile=CJK_FILE, fontsize=9, color=GREY)
 
 
-def render_question(flow, q):
+def render_question(flow, q, full=True):
     qd = flow.get_slice(q["pdf"])
     qh = qd[0].rect.height
-    has_sol = bool(q.get("ans_pdf"))
+    has_sol = full and bool(q.get("ans_pdf"))
     sd = flow.get_slice(q["ans_pdf"]) if has_sol else None
     sh = sd[0].rect.height if has_sol else 0
 
-    trans = q.get("translation", "").strip()
+    trans = q.get("translation", "").strip() if full else ""
     content_w = PAGE_W - 2 * MARGIN
     trans_lw = tlen("翻译：", CJK, 10)
     trans_w = PAGE_W - MARGIN - (MARGIN + trans_lw)
@@ -357,7 +367,7 @@ def render_question(flow, q):
     flow.y += SEP_H
 
     y = flow.y
-    add_question_header(flow, y, q["year"], q["qnum"], q["answer"])
+    add_question_header(flow, y, q["year"], q["qnum"], q["answer"] if full else "")
     y += HEADER_H
 
     qw = PAGE_W * scale
@@ -386,6 +396,59 @@ def render_question(flow, q):
     flow.y = y + BLANK_H
 
 
+def render_answer_entry(flow, q):
+    trans = q.get("translation", "").strip()
+    trans_lw = tlen("翻译：", CJK, 10)
+    trans_w = PAGE_W - MARGIN - (MARGIN + trans_lw)
+    trans_h = rich_height(trans, trans_w, 10) + 4 if trans else 0
+    has_sol = bool(q.get("ans_pdf"))
+    sd = flow.get_slice(q["ans_pdf"]) if has_sol else None
+    sh = sd[0].rect.height if has_sol else 0
+    usable = PAGE_H - TOP_MARGIN - BOTTOM_MARGIN
+    scale = min(1.0, (usable - 24 - trans_h - 18) / max(sh, 1)) if has_sol else 1.0
+    rsh = sh * scale if has_sol else 0
+
+    total = 24 + trans_h + (18 + rsh if has_sol else 0) + 12
+    flow.ensure(total)
+
+    y = flow.y
+    p = flow.page
+    head = f"{q['year']} · Q{q['qnum']:02d} · 答案"
+    p.insert_text((MARGIN, y + 12), head, fontname=CJK, fontfile=CJK_FILE, fontsize=12, color=INK)
+    p.insert_text((MARGIN + tlen(head, CJK, 12) + 6, y + 12), q.get("answer", "?"),
+                  fontname=LATIN_B, fontsize=12, color=ANSWER_GREEN)
+    y += 24
+
+    if trans:
+        p = flow.page
+        p.insert_text((MARGIN, y + 9), "翻译：", fontname=CJK, fontfile=CJK_FILE, fontsize=10, color=LABEL)
+        y = render_rich(flow, MARGIN + trans_lw, y, trans_w, trans, 10, INK) + 6
+
+    if has_sol:
+        p = flow.page
+        p.insert_text((MARGIN, y + 9), "官方解析", fontname=CJK, fontfile=CJK_FILE, fontsize=10, color=ANSWER_GREEN)
+        y += 16
+        sw = PAGE_W * scale
+        x = (PAGE_W - sw) / 2
+        flow.page.show_pdf_page(pymupdf.Rect(x, y, x + sw, y + rsh), sd, 0)
+        y += rsh + 14
+    else:
+        y += 6
+    flow.y = y
+
+
+def add_answer_section(flow, qs):
+    flow._new_page()
+    p = flow.page
+    p.insert_text((MARGIN, TOP_MARGIN), "答案与解析", fontname=CJK, fontfile=CJK_FILE, fontsize=18, color=ACCENT_DARK)
+    p.insert_text((MARGIN + tlen("答案与解析", CJK, 18) + 14, TOP_MARGIN), "Answers & Solutions",
+                  fontname=LATIN_B, fontsize=18, color=ACCENT_DARK)
+    flow.y = TOP_MARGIN + 34
+    for q in qs:
+        render_answer_entry(flow, q)
+    return flow.n
+
+
 def build():
     topics = topic_list()
     by_topic, _ = load_questions()
@@ -395,6 +458,7 @@ def build():
     toc_positions = add_toc(flow, by_topic, topics)
 
     topic_pages = {}
+    answer_pages = {}
     for code, en, zh in topics:
         qs = by_topic.get(code, [])
         if not qs:
@@ -403,11 +467,21 @@ def build():
         add_divider(flow, code, en, zh, len(qs), concepts)
         topic_pages[code] = flow.n
         flow._new_page()
-        for q in qs:
-            render_question(flow, q)
+        examples, practice = qs[:4], qs[4:]
+        for q in examples:
+            render_question(flow, q, full=True)
+        if practice:
+            lab = "练 习"
+            flow.ensure(30)
+            flow.page.insert_text(((PAGE_W - tlen(lab, CJK, 12)) / 2, flow.y + 12),
+                                  lab, fontname=CJK, fontfile=CJK_FILE, fontsize=12, color=GREY)
+            flow.y += 28
+            for q in practice:
+                render_question(flow, q, full=False)
+            answer_pages[code] = add_answer_section(flow, practice)
 
     flow.finish()
-    fill_toc(toc_positions, topic_pages)
+    fill_toc(toc_positions, topic_pages, answer_pages)
     print("Wrote", OUT, "with", flow.n, "pages")
 
 

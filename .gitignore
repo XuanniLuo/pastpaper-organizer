@@ -17,3 +17,14 @@ Edexcel pastpaper/
 # intermediate per-question slice PDFs (PNGs are what gets served)
 edexcel-slices/
 edexcel-ms/
+
+# intermediate Physics Bowl slice PDFs (PNGs served from physicsbowl-png/)
+physicsbowl-slices/
+physicsbowl-solutions/
+
+# 超过 GitHub 100MB 限制的合并 PDF
+（Abi）PhysicsBowl_2019-2026_按知识点合集.pdf
+PhysicsBowl_2019-2026_classified by xuanni.pdf
+PhysicsBowl_讲义test.pdf
+PhysicsBowl_2019-2026_物理碗题目整合test.pdf
+igcse-2025/（upgrated）0625 2025 March MS P4.pdf

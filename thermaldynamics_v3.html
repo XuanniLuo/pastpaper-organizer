@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thermodynamics · 热力学</title>
+<style>
+  :root{
+    --bg:#f8fafc; --card:#ffffff; --ink:#1e293b; --muted:#64748b;
+    --accent:#0284c7; --accent2:#059669; --line:#e2e8f0; --warn:#d97706;
+    --formula:#f8fafc; --formulaline:#94a3b8;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;padding:28px 14px 40px;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8}
+  .wrap{max-width:940px;margin:0 auto}
+
+  header{text-align:center;padding:8px 0 4px}
+  h1{font-size:30px;margin:0 0 6px;letter-spacing:.5px}
+
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;
+    padding:22px 26px;margin:18px 0;box-shadow:0 1px 2px rgba(15,23,42,.04)}
+  h2{font-size:20px;margin:0 0 14px;padding-left:12px;border-left:4px solid var(--accent);
+    display:flex;align-items:center;gap:10px}
+  h2 .cn{font-size:14px;color:var(--muted);font-weight:400}
+  h3{font-size:15px;margin:16px 0 6px;color:var(--accent)}
+  .cn{color:var(--muted);font-size:13px;font-weight:400}
+
+  .formula{background:var(--formula);border:1px solid var(--line);border-left:4px solid var(--formulaline);
+    border-radius:10px;padding:10px 14px;margin:10px 0 0;font-family:Georgia,"Times New Roman",serif;
+    font-size:16.5px;overflow-x:auto;letter-spacing:.2px}
+  .formula .cn{font-family:-apple-system,"PingFang SC",sans-serif}
+  .sym{font-size:11.5px;color:var(--muted);margin:2px 0 12px 4px}
+
+  /* 水平分数线（分数） */
+  .frac{display:inline-flex;flex-direction:column;vertical-align:middle;align-items:center;text-align:center;line-height:1.15;margin:0 2px}
+  .frac .num{border-bottom:1px solid currentColor;padding:0 4px}
+  .frac .den{padding:0 4px}
+  .frac sub,.frac sup{line-height:normal}
+
+  table{width:100%;border-collapse:collapse;margin:12px 0;font-size:13.5px}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+  th{background:#f1f5f9;font-weight:600}
+  tr:nth-child(even) td{background:#fafbfc}
+  .c{text-align:center}
+  td .cn,th .cn{color:var(--muted);font-size:12px}
+
+  .fig{background:#fbfdff;border:1px solid var(--line);border-radius:12px;padding:14px;margin:12px 0;text-align:center}
+  .fig svg{max-width:100%;height:auto}
+  .cap{font-size:12.5px;color:var(--muted);margin-top:7px}
+
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+  @media(max-width:760px){.grid,.grid4{grid-template-columns:1fr}}
+
+  .flow{display:flex;align-items:stretch;flex-wrap:wrap;gap:8px;margin:8px 0 4px}
+  .step{flex:1 1 150px;background:linear-gradient(180deg,#f0f9ff,#ffffff);border:1px solid var(--line);
+    border-radius:12px;padding:12px 10px;text-align:center;min-width:120px}
+  .step .k{font-weight:700;font-size:13.5px;color:var(--accent)}
+  .step .v{font-size:11.5px;color:var(--muted);margin-top:3px}
+  .arrow{align-self:center;color:#94a3b8;font-size:20px;flex:0 0 auto}
+
+  sub,sup{font-size:.72em;line-height:0}
+  .footer{color:var(--muted);font-size:12px;text-align:center;margin-top:26px}
+  .tiny{color:var(--muted);font-size:12px}
+
+  @media print{body{background:#fff;padding:0}.card{box-shadow:none;break-inside:avoid}}
+</style>
+</head>
+<body>
+
+<!-- 全局箭头定义 -->
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <marker id="arr" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" fill="#2563eb"/></marker>
+    <marker id="arrR" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" fill="#dc2626"/></marker>
+    <marker id="arrG" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" fill="#059669"/></marker>
+  </defs>
+</svg>
+
+<div class="wrap">
+
+<header>
+  <h1>Thermodynamics <span class="cn">热力学</span></h1>
+</header>
+
+<!-- 主线 -->
+<div class="card">
+  <div class="flow">
+    <div class="step"><div class="k">Temperature <span class="cn">温度</span></div><div class="v">avg molecular K.E. <span class="cn">分子平均动能</span></div></div>
+    <div class="arrow">→</div>
+    <div class="step"><div class="k">Internal Energy <span class="cn">内能</span></div><div class="v">Σ K.E. + Σ P.E.</div></div>
+    <div class="arrow">→</div>
+    <div class="step"><div class="k">Equation of State <span class="cn">状态方程</span></div><div class="v">PV = nRT</div></div>
+    <div class="arrow">→</div>
+    <div class="step"><div class="k">First Law <span class="cn">第一定律</span></div><div class="v">ΔU = Q + W</div></div>
+    <div class="arrow">→</div>
+    <div class="step"><div class="k">Four Processes <span class="cn">四种过程</span></div><div class="v">iso·iso·iso·adia</div></div>
+    <div class="arrow">→</div>
+    <div class="step"><div class="k">Engine Efficiency <span class="cn">热机效率</span></div><div class="v">η = <span class="frac"><span class="num">W</span><span class="den">Q<sub>h</sub></span></span></div></div>
+  </div>
+</div>
+
+<!-- 1 温度 -->
+<div class="card">
+  <h2>1 · Temperature <span class="cn">温度</span></h2>
+  <h3>Thermal Equilibrium <span class="cn">热平衡</span></h3>
+  <div class="fig">
+    <svg viewBox="0 0 460 100" width="460" height="100">
+      <rect x="30" y="30" width="150" height="55" rx="12" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+      <text x="105" y="53" text-anchor="middle" font-size="13" fill="#991b1b" font-weight="600">Hot 高温</text>
+      <text x="105" y="71" text-anchor="middle" font-size="11" fill="#b91c1c">High T</text>
+      <rect x="280" y="30" width="150" height="55" rx="12" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+      <text x="355" y="53" text-anchor="middle" font-size="13" fill="#065f46" font-weight="600">Cold 低温</text>
+      <text x="355" y="71" text-anchor="middle" font-size="11" fill="#047857">Low T</text>
+      <line x1="185" y1="57" x2="275" y2="57" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arr)"/>
+      <text x="230" y="44" text-anchor="middle" font-size="12" fill="#2563eb">Energy 能量</text>
+    </svg>
+    <div class="cap">Thermal equilibrium <span class="cn">热平衡</span></div>
+  </div>
+  <h3>Kelvin Scale <span class="cn">开尔文温标</span></h3>
+  <div class="formula">T(K) = θ(°C) + 273</div>
+  <div class="sym">T temperature (K) 热力学温度 · θ Celsius temperature (°C) 摄氏温度</div>
+</div>
+
+<!-- 2 分子动理论 -->
+<div class="card">
+  <h2>2 · Kinetic Theory <span class="cn">分子动理论</span></h2>
+  <div class="formula">⟨K.E.⟩ = ½m⟨v²⟩ = ½mv<sub>rms</sub><sup>2</sup> = <span class="frac"><span class="num">3</span><span class="den">2</span></span>k<sub>B</sub>T</div>
+  <div class="sym">⟨K.E.⟩ average kinetic energy 平均动能 · m mass of molecule 分子质量 · v speed 速率 · v<sub>rms</sub> root-mean-square speed 方均根速率 · k<sub>B</sub> Boltzmann constant 玻尔兹曼常数 · T temperature 温度</div>
+  <div class="formula">v<sub>rms</sub> = √(<span class="frac"><span class="num">3k<sub>B</sub>T</span><span class="den">m</span></span>) = √(<span class="frac"><span class="num">3RT</span><span class="den">M</span></span>)</div>
+  <div class="sym">R molar gas constant 摩尔气体常数 · M molar mass 摩尔质量</div>
+  <h3>Brownian Motion <span class="cn">布朗运动</span></h3>
+  <div class="fig">
+    <svg viewBox="0 0 460 180" width="460" height="180">
+      <rect x="8" y="8" width="444" height="150" rx="10" fill="#f0f9ff" stroke="#e0f2fe"/>
+      <g fill="#60a5fa">
+        <circle cx="60" cy="45" r="4"/><circle cx="120" cy="140" r="4"/><circle cx="200" cy="30" r="4"/>
+        <circle cx="280" cy="150" r="4"/><circle cx="360" cy="40" r="4"/><circle cx="410" cy="120" r="4"/>
+        <circle cx="90" cy="100" r="4"/><circle cx="330" cy="120" r="4"/><circle cx="170" cy="70" r="4"/>
+        <circle cx="400" cy="70" r="4"/><circle cx="50" cy="120" r="4"/><circle cx="300" cy="60" r="4"/>
+      </g>
+      <circle cx="220" cy="88" r="13" fill="#b45309" stroke="#78350f" stroke-width="1.5"/>
+      <path d="M120,88 l12,-8 8,12 14,-14 10,10 16,-6 12,-12 14,6 14,-8" fill="none" stroke="#b45309" stroke-width="2" opacity=".6"/>
+      <text x="150" y="18" font-size="11" fill="#0369a1">water molecules 水分子</text>
+      <text x="252" y="118" font-size="11" fill="#78350f">pollen particle 花粉微粒</text>
+    </svg>
+    <div class="cap">Brownian motion <span class="cn">布朗运动</span></div>
+  </div>
+</div>
+
+<!-- 3 三态与内能 -->
+<div class="card">
+  <h2>3 · States &amp; Internal Energy <span class="cn">三态与内能</span></h2>
+  <h3>Three States <span class="cn">三态</span></h3>
+  <div class="fig">
+    <svg viewBox="0 0 460 180" width="460" height="180">
+      <text x="80" y="20" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">Solid 固</text>
+      <text x="230" y="20" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">Liquid 液</text>
+      <text x="380" y="20" text-anchor="middle" font-size="13" font-weight="600" fill="#334155">Gas 气</text>
+      <g fill="#475569">
+        <circle cx="45" cy="55" r="9"/><circle cx="70" cy="55" r="9"/><circle cx="95" cy="55" r="9"/>
+        <circle cx="45" cy="85" r="9"/><circle cx="70" cy="85" r="9"/><circle cx="95" cy="85" r="9"/>
+        <circle cx="45" cy="115" r="9"/><circle cx="70" cy="115" r="9"/><circle cx="95" cy="115" r="9"/>
+        <circle cx="180" cy="50" r="9"/><circle cx="205" cy="72" r="9"/><circle cx="235" cy="48" r="9"/>
+        <circle cx="258" cy="70" r="9"/><circle cx="182" cy="98" r="9"/><circle cx="215" cy="118" r="9"/>
+        <circle cx="245" cy="95" r="9"/><circle cx="272" cy="112" r="9"/>
+        <circle cx="335" cy="45" r="9"/><circle cx="375" cy="120" r="9"/><circle cx="415" cy="55" r="9"/>
+        <circle cx="345" cy="130" r="9"/><circle cx="398" cy="95" r="9"/>
+      </g>
+      <text x="80" y="150" text-anchor="middle" font-size="11" fill="#64748b">regular · vibrate</text>
+      <text x="230" y="150" text-anchor="middle" font-size="11" fill="#64748b">close · slide</text>
+      <text x="380" y="150" text-anchor="middle" font-size="11" fill="#64748b">far · free</text>
+    </svg>
+    <div class="cap">Solid 固 · Liquid 液 · Gas 气</div>
+  </div>
+  <table>
+    <tr><th>Property <span class="cn">性质</span></th><th class="c">Solid <span class="cn">固</span></th><th class="c">Liquid <span class="cn">液</span></th><th class="c">Gas <span class="cn">气</span></th></tr>
+    <tr><td>Arrangement <span class="cn">排列</span></td><td class="c">regular 规则</td><td class="c">disorderly 无序</td><td class="c">disorderly, far 远离无序</td></tr>
+    <tr><td>Separation <span class="cn">间距</span></td><td class="c">small 小</td><td class="c">fairly small 较小</td><td class="c">large 大</td></tr>
+    <tr><td>Motion <span class="cn">运动</span></td><td class="c">vibrate 振动</td><td class="c">slide 滑动</td><td class="c">free 自由</td></tr>
+    <tr><td>Attractive force <span class="cn">引力</span></td><td class="c">strong 强</td><td class="c">fairly strong 较强</td><td class="c">very weak 极弱</td></tr>
+  </table>
+  <h3>Internal Energy <span class="cn">内能</span></h3>
+  <div class="formula">U = ΣK.E. + ΣP.E.</div>
+  <div class="sym">U internal energy 内能 · Σ sum 求和 · K.E. kinetic energy 动能 · P.E. potential energy 势能</div>
+  <div class="fig">
+    <svg viewBox="0 0 460 120" width="460" height="120">
+      <circle cx="70" cy="55" r="14" fill="#2563eb" stroke="#1e40af" stroke-width="1.5"/>
+      <line x1="90" y1="55" x2="130" y2="55" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arr)"/>
+      <text x="110" y="42" text-anchor="middle" font-size="11" fill="#2563eb">K.E. 动能 (temperature 温度)</text>
+      <circle cx="250" cy="55" r="14" fill="#059669" stroke="#065f46" stroke-width="1.5"/>
+      <circle cx="330" cy="55" r="14" fill="#059669" stroke="#065f46" stroke-width="1.5"/>
+      <path d="M264,55 h10 l4,-8 h8 l4,8 h8 l4,-8 h8 l4,8 h6" fill="none" stroke="#059669" stroke-width="2"/>
+      <text x="290" y="42" text-anchor="middle" font-size="11" fill="#059669">P.E. 势能 (state 相态)</text>
+      <text x="410" y="60" font-size="15" fill="#334155" font-weight="700">U</text>
+    </svg>
+    <div class="cap">U = ΣK.E. + ΣP.E.</div>
+  </div>
+  <div class="formula">Monatomic 单原子: U = <span class="frac"><span class="num">3</span><span class="den">2</span></span>nRT&nbsp;&nbsp;·&nbsp;&nbsp;Diatomic 双原子: U = <span class="frac"><span class="num">5</span><span class="den">2</span></span>nRT</div>
+  <div class="sym">n amount of substance 物质的量 · R gas constant 气体常数 · T temperature 温度</div>
+  <div class="formula">U = nC<sub>V</sub>T ，ΔU = nC<sub>V</sub>ΔT</div>
+  <div class="sym">C<sub>V</sub> molar heat capacity (const. volume) 定容摩尔热容 · Δ change 变化量</div>
+  <div class="formula">Ideal gas 理想气体: U ∝ T</div>
+  <div class="sym">∝ proportional to 成正比</div>
+</div>
+
+<!-- 4 状态方程 -->
+<div class="card">
+  <h2>4 · Equation of State <span class="cn">状态方程</span></h2>
+  <div class="formula">PV = nRT = Nk<sub>B</sub>T</div>
+  <div class="sym">P pressure 压强 · V volume 体积 · n amount 物质的量 · R gas constant 气体常数 · N no. of molecules 分子总数 · k<sub>B</sub> Boltzmann constant 玻尔兹曼常数 · T temperature 温度</div>
+  <div class="formula">R = N<sub>A</sub>k<sub>B</sub> ，N = n·N<sub>A</sub></div>
+  <div class="sym">N<sub>A</sub> Avogadro constant 阿伏伽德罗常数</div>
+  <div class="fig">
+    <svg viewBox="0 0 460 190" width="460" height="190">
+      <rect x="130" y="50" width="200" height="110" rx="8" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+      <g fill="#94a3b8">
+        <circle cx="175" cy="90" r="6"/><circle cx="215" cy="120" r="6"/><circle cx="260" cy="80" r="6"/>
+        <circle cx="300" cy="115" r="6"/><circle cx="190" cy="140" r="6"/><circle cx="280" cy="145" r="6"/>
+        <circle cx="230" cy="95" r="6"/><circle cx="250" cy="140" r="6"/>
+      </g>
+      <line x1="130" y1="105" x2="105" y2="105" stroke="#2563eb" stroke-width="2" marker-end="url(#arr)"/>
+      <line x1="230" y1="50" x2="230" y2="25" stroke="#2563eb" stroke-width="2" marker-end="url(#arr)"/>
+      <line x1="330" y1="105" x2="355" y2="105" stroke="#2563eb" stroke-width="2" marker-end="url(#arr)"/>
+      <text x="70" y="103" font-size="12" fill="#2563eb" font-weight="600">P</text>
+      <text x="235" y="20" font-size="12" fill="#2563eb" font-weight="600">P</text>
+      <text x="362" y="109" font-size="12" fill="#2563eb" font-weight="600">P</text>
+      <text x="230" y="175" text-anchor="middle" font-size="12" fill="#334155">V</text>
+      <text x="150" y="175" font-size="11" fill="#64748b">n</text>
+      <text x="312" y="175" font-size="11" fill="#64748b">T</text>
+    </svg>
+    <div class="cap">P · V · T · n</div>
+  </div>
+  <table>
+    <tr><th>Symbol <span class="cn">符号</span></th><th>Meaning <span class="cn">含义</span></th><th>Symbol <span class="cn">符号</span></th><th>Meaning <span class="cn">含义</span></th></tr>
+    <tr><td>P</td><td>Pressure 压强</td><td>V</td><td>Volume 体积</td></tr>
+    <tr><td>n</td><td>Amount (mol) 物质的量</td><td>T</td><td>Temperature (K) 温度</td></tr>
+    <tr><td>R</td><td>Gas constant 气体常数 8.31 J·mol⁻¹·K⁻¹</td><td>k<sub>B</sub></td><td>Boltzmann constant 玻尔兹曼常数</td></tr>
+    <tr><td>N</td><td>No. of molecules 分子总数</td><td>N<sub>A</sub></td><td>Avogadro constant 阿伏伽德罗常数</td></tr>
+  </table>
+</div>
+
+<!-- 5 第一定律 -->
+<div class="card">
+  <h2>5 · First Law <span class="cn">第一定律</span></h2>
+  <div class="formula">ΔU = Q + W&nbsp;&nbsp;<span class="cn">（W = work done on gas 外界对气体做功）</span></div>
+  <div class="sym">ΔU change in internal energy 内能变化 · Q heat 热量 · W work done on gas 外界对气体做功</div>
+  <div class="fig">
+    <svg viewBox="0 0 460 210" width="460" height="210">
+      <rect x="150" y="80" width="160" height="90" rx="14" fill="#eef4ff" stroke="#2563eb" stroke-width="2"/>
+      <text x="230" y="120" text-anchor="middle" font-size="16" fill="#1e3a8a" font-weight="700">System 系统</text>
+      <text x="230" y="145" text-anchor="middle" font-size="14" fill="#2563eb">ΔU = Q + W</text>
+      <line x1="230" y1="18" x2="230" y2="76" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arr)"/>
+      <text x="240" y="48" font-size="12" fill="#2563eb">W (work on system 外界对系统)</text>
+      <line x1="380" y1="125" x2="314" y2="125" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+      <text x="316" y="112" font-size="12" fill="#059669">Q (heat in 吸热)</text>
+    </svg>
+    <div class="cap">ΔU = Q + W</div>
+  </div>
+  <table>
+    <tr><th>Quantity <span class="cn">量</span></th><th>+ positive <span class="cn">正</span></th><th>− negative <span class="cn">负</span></th></tr>
+    <tr><td>Q heat <span class="cn">热量</span></td><td>absorbed 吸热</td><td>released 放热</td></tr>
+    <tr><td>W work <span class="cn">功</span></td><td>on gas · compression 压缩</td><td>by gas · expansion 膨胀</td></tr>
+    <tr><td>ΔU internal energy <span class="cn">内能</span></td><td>temperature rises 升温</td><td>temperature falls 降温</td></tr>
+  </table>
+  <h3>Compression 压缩 / Expansion 膨胀</h3>
+  <div class="fig">
+    <svg viewBox="0 0 460 200" width="460" height="200">
+      <g>
+        <rect x="30" y="105" width="8" height="85" fill="#475569"/><rect x="150" y="105" width="8" height="85" fill="#475569"/>
+        <rect x="30" y="190" width="128" height="8" fill="#475569"/>
+        <rect x="26" y="90" width="136" height="12" rx="3" fill="#dc2626"/>
+        <line x1="90" y1="30" x2="90" y2="86" stroke="#dc2626" stroke-width="3" marker-end="url(#arrR)"/>
+        <text x="94" y="45" font-size="12" fill="#dc2626" font-weight="600">↓</text>
+        <g fill="#b91c1c"><circle cx="60" cy="150" r="6"/><circle cx="95" cy="165" r="6"/><circle cx="125" cy="150" r="6"/><circle cx="75" cy="175" r="6"/><circle cx="110" cy="175" r="6"/></g>
+        <text x="94" y="214" text-anchor="middle" font-size="12" fill="#dc2626" font-weight="600">work on gas 外界对气体</text>
+        <text x="94" y="230" text-anchor="middle" font-size="12" fill="#64748b">W &gt; 0</text>
+      </g>
+      <g transform="translate(232,0)">
+        <rect x="30" y="105" width="8" height="85" fill="#475569"/><rect x="150" y="105" width="8" height="85" fill="#475569"/>
+        <rect x="30" y="190" width="128" height="8" fill="#475569"/>
+        <rect x="26" y="90" width="136" height="12" rx="3" fill="#2563eb"/>
+        <line x1="90" y1="30" x2="90" y2="86" stroke="#2563eb" stroke-width="3" marker-end="url(#arr)"/>
+        <text x="94" y="45" font-size="12" fill="#2563eb" font-weight="600">↑</text>
+        <g fill="#1d4ed8"><circle cx="60" cy="150" r="6"/><circle cx="95" cy="140" r="6"/><circle cx="125" cy="160" r="6"/><circle cx="80" cy="180" r="6"/></g>
+        <text x="94" y="214" text-anchor="middle" font-size="12" fill="#2563eb" font-weight="600">work by gas 气体对外</text>
+        <text x="94" y="230" text-anchor="middle" font-size="12" fill="#64748b">W &lt; 0</text>
+      </g>
+    </svg>
+    <div class="cap">compression W&gt;0 · expansion W&lt;0</div>
+  </div>
+  <div class="formula">ΔU = Q − W'&nbsp;&nbsp;<span class="cn">（W' = work by gas 气体对外做功）</span></div>
+  <div class="sym">W' work done by gas 气体对外做功</div>
+</div>
+
+<!-- 6 热容与潜热 -->
+<div class="card">
+  <h2>6 · Heat Capacity &amp; Latent Heat <span class="cn">热容与潜热</span></h2>
+  <h3>Heating Curve <span class="cn">加热曲线</span></h3>
+  <div class="fig">
+    <svg viewBox="0 0 470 270" width="470" height="270">
+      <line x1="50" y1="240" x2="445" y2="240" stroke="#334155" stroke-width="2"/>
+      <line x1="50" y1="240" x2="50" y2="40" stroke="#334155" stroke-width="2"/>
+      <text x="450" y="246" font-size="12" fill="#334155">Q</text>
+      <text x="30" y="40" font-size="12" fill="#334155">T</text>
+      <path d="M62,228 L152,148 L232,148 L322,70 L402,70 L436,48" fill="none" stroke="#0284c7" stroke-width="3"/>
+      <line x1="152" y1="148" x2="152" y2="240" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 4"/>
+      <line x1="232" y1="148" x2="232" y2="240" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 4"/>
+      <line x1="322" y1="70" x2="322" y2="240" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 4"/>
+      <line x1="402" y1="70" x2="402" y2="240" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 4"/>
+      <text x="107" y="200" text-anchor="middle" font-size="11" fill="#0369a1">mcΔθ</text>
+      <text x="192" y="136" text-anchor="middle" font-size="11" fill="#d97706" font-weight="600">melting 熔化 mL</text>
+      <text x="277" y="118" text-anchor="middle" font-size="11" fill="#0369a1">mcΔθ</text>
+      <text x="362" y="58" text-anchor="middle" font-size="11" fill="#059669" font-weight="600">boiling 沸腾 mL</text>
+      <text x="107" y="258" text-anchor="middle" font-size="11" fill="#64748b">solid 固</text>
+      <text x="192" y="258" text-anchor="middle" font-size="11" fill="#64748b">s+l 固+液</text>
+      <text x="277" y="258" text-anchor="middle" font-size="11" fill="#64748b">liquid 液</text>
+      <text x="362" y="258" text-anchor="middle" font-size="11" fill="#64748b">l+g 液+气</text>
+      <text x="422" y="258" text-anchor="middle" font-size="11" fill="#64748b">gas 气</text>
+    </svg>
+    <div class="cap">Heating curve 加热曲线</div>
+  </div>
+  <div class="formula">Specific heat capacity 比热容: E = mcΔθ</div>
+  <div class="sym">E energy 能量 · m mass 质量 · c specific heat capacity 比热容 · Δθ temperature change 温度变化</div>
+  <div class="formula">Specific latent heat 比潜热: E = mL</div>
+  <div class="sym">E energy 能量 · m mass 质量 · L specific latent heat 比潜热</div>
+  <h3>Gas Heat Capacity <span class="cn">气体热容</span></h3>
+  <div class="formula">Constant volume 定容: Q = nC<sub>V</sub>ΔT&nbsp;&nbsp;·&nbsp;&nbsp;Constant pressure 定压: Q = nC<sub>P</sub>ΔT</div>
+  <div class="sym">Q heat 热量 · n amount 物质的量 · C<sub>V</sub>, C<sub>P</sub> molar heat capacity 摩尔热容 · ΔT temperature change 温度变化</div>
+  <div class="formula">C<sub>P</sub> = C<sub>V</sub> + R&nbsp;&nbsp;·&nbsp;&nbsp;γ = <span class="frac"><span class="num">C<sub>P</sub></span><span class="den">C<sub>V</sub></span></span></div>
+  <div class="sym">γ ratio of heat capacities 热容比 · R gas constant 气体常数</div>
+  <div class="fig">
+    <svg viewBox="0 0 460 180" width="460" height="180">
+      <rect x="40" y="60" width="120" height="90" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+      <g fill="#94a3b8"><circle cx="70" cy="100" r="6"/><circle cx="105" cy="120" r="6"/><circle cx="130" cy="95" r="6"/></g>
+      <line x1="60" y1="40" x2="100" y2="55" stroke="#2563eb" stroke-width="2" marker-end="url(#arr)"/>
+      <text x="30" y="32" font-size="11" fill="#2563eb">Q</text>
+      <text x="100" y="170" text-anchor="middle" font-size="12" fill="#334155" font-weight="600">C<sub>V</sub> 定容</text>
+      <g transform="translate(200,0)">
+        <rect x="40" y="60" width="120" height="90" rx="6" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+        <rect x="34" y="52" width="132" height="10" rx="3" fill="#dc2626"/>
+        <line x1="96" y1="18" x2="96" y2="50" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+        <g fill="#94a3b8"><circle cx="70" cy="100" r="6"/><circle cx="105" cy="115" r="6"/><circle cx="130" cy="95" r="6"/></g>
+        <line x1="60" y1="40" x2="100" y2="48" stroke="#2563eb" stroke-width="2" marker-end="url(#arr)"/>
+        <text x="30" y="32" font-size="11" fill="#2563eb">Q</text>
+        <text x="100" y="170" text-anchor="middle" font-size="12" fill="#334155" font-weight="600">C<sub>P</sub> 定压</text>
+      </g>
+    </svg>
+    <div class="cap">C<sub>P</sub> &gt; C<sub>V</sub></div>
+  </div>
+  <table>
+    <tr><th>Gas <span class="cn">气体</span></th><th class="c">C<sub>V</sub></th><th class="c">C<sub>P</sub></th><th class="c">γ</th></tr>
+    <tr><td>Monatomic 单原子</td><td class="c"><span class="frac"><span class="num">3</span><span class="den">2</span></span> R</td><td class="c"><span class="frac"><span class="num">5</span><span class="den">2</span></span> R</td><td class="c"><span class="frac"><span class="num">5</span><span class="den">3</span></span></td></tr>
+    <tr><td>Diatomic 双原子</td><td class="c"><span class="frac"><span class="num">5</span><span class="den">2</span></span> R</td><td class="c"><span class="frac"><span class="num">7</span><span class="den">2</span></span> R</td><td class="c"><span class="frac"><span class="num">7</span><span class="den">5</span></span></td></tr>
+  </table>
+</div>
+
+<!-- 7 四种过程 -->
+<div class="card">
+  <h2>7 · Four Processes <span class="cn">四种过程</span></h2>
+  <div class="fig">
+    <svg viewBox="0 0 620 360" width="620" height="360">
+      <line x1="70" y1="310" x2="590" y2="310" stroke="#334155" stroke-width="2"/>
+      <line x1="70" y1="310" x2="70" y2="40" stroke="#334155" stroke-width="2"/>
+      <text x="598" y="314" font-size="14" fill="#334155">V</text>
+      <text x="48" y="44" font-size="14" fill="#334155">P</text>
+      <line x1="150" y1="80" x2="150" y2="290" stroke="#2563eb" stroke-width="2.5"/>
+      <text x="158" y="70" font-size="12" fill="#2563eb">isochoric 等容</text>
+      <line x1="180" y1="110" x2="520" y2="110" stroke="#059669" stroke-width="2.5"/>
+      <text x="430" y="102" font-size="12" fill="#059669">isobaric 等压</text>
+      <path d="M210,60 C240,120 300,180 430,225 C475,242 515,252 550,257" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
+      <text x="290" y="172" font-size="12" fill="#7c3aed">isothermal 等温</text>
+      <path d="M225,85 C245,145 268,195 305,232 C330,255 355,266 385,272" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="6 4"/>
+      <text x="250" y="248" font-size="12" fill="#dc2626">adiabatic 绝热</text>
+    </svg>
+    <div class="cap">P-V diagram <span class="cn">P-V 图</span></div>
+  </div>
+  <table>
+    <tr><th>Process <span class="cn">过程</span></th><th>Condition <span class="cn">条件</span></th><th class="c">Q</th><th class="c">W (on gas)</th><th class="c">ΔU</th><th>Constant <span class="cn">常量</span></th></tr>
+    <tr><td>Isochoric 等容</td><td>ΔV = 0</td><td class="c">nC<sub>V</sub>ΔT</td><td class="c">0</td><td class="c">Q</td><td><span class="frac"><span class="num">P</span><span class="den">T</span></span></td></tr>
+    <tr><td>Isobaric 等压</td><td>ΔP = 0</td><td class="c">nC<sub>P</sub>ΔT</td><td class="c">−PΔV</td><td class="c">nC<sub>V</sub>ΔT</td><td><span class="frac"><span class="num">V</span><span class="den">T</span></span></td></tr>
+    <tr><td>Isothermal 等温</td><td>ΔT = 0</td><td class="c">nRT ln(<span class="frac"><span class="num">V₂</span><span class="den">V₁</span></span>)</td><td class="c">−nRT ln(<span class="frac"><span class="num">V₂</span><span class="den">V₁</span></span>)</td><td class="c">0</td><td>PV</td></tr>
+    <tr><td>Adiabatic 绝热</td><td>Q = 0</td><td class="c">0</td><td class="c">ΔU</td><td class="c">W</td><td>PV<sup>γ</sup></td></tr>
+  </table>
+  <h3>Piston <span class="cn">活塞</span></h3>
+  <div class="grid4">
+    <div class="fig" style="margin:0">
+      <svg viewBox="0 0 150 120" width="150" height="120">
+        <rect x="35" y="40" width="80" height="75" rx="4" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+        <rect x="30" y="32" width="90" height="9" rx="3" fill="#475569"/>
+        <g fill="#1d4ed8"><circle cx="60" cy="70" r="6"/><circle cx="90" cy="85" r="6"/><circle cx="75" cy="100" r="6"/></g>
+        <text x="75" y="18" text-anchor="middle" font-size="12" fill="#2563eb" font-weight="700">isochoric 等容</text>
+      </svg>
+      <div class="cap">W = 0</div>
+    </div>
+    <div class="fig" style="margin:0">
+      <svg viewBox="0 0 150 120" width="150" height="120">
+        <rect x="35" y="40" width="80" height="75" rx="4" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+        <rect x="30" y="32" width="90" height="9" rx="3" fill="#475569"/>
+        <rect x="50" y="24" width="50" height="9" rx="2" fill="#d97706"/>
+        <g fill="#1d4ed8"><circle cx="60" cy="72" r="6"/><circle cx="90" cy="85" r="6"/><circle cx="75" cy="100" r="6"/></g>
+        <text x="75" y="18" text-anchor="middle" font-size="12" fill="#059669" font-weight="700">isobaric 等压</text>
+      </svg>
+      <div class="cap">W = −PΔV</div>
+    </div>
+    <div class="fig" style="margin:0">
+      <svg viewBox="0 0 150 120" width="150" height="120">
+        <rect x="35" y="40" width="80" height="75" rx="4" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+        <rect x="30" y="32" width="90" height="9" rx="3" fill="#475569"/>
+        <g fill="#1d4ed8"><circle cx="60" cy="72" r="6"/><circle cx="90" cy="85" r="6"/><circle cx="75" cy="100" r="6"/></g>
+        <path d="M40,116 h70 l-4,8 h-62 Z" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+        <text x="75" y="130" text-anchor="middle" font-size="10.5" fill="#059669">heat bath 恒温热源</text>
+        <text x="75" y="18" text-anchor="middle" font-size="12" fill="#7c3aed" font-weight="700">isothermal 等温</text>
+      </svg>
+      <div class="cap">ΔU = 0</div>
+    </div>
+    <div class="fig" style="margin:0">
+      <svg viewBox="0 0 150 120" width="150" height="120">
+        <rect x="35" y="40" width="80" height="75" rx="4" fill="#f8fafc" stroke="#334155" stroke-width="2"/>
+        <rect x="30" y="32" width="90" height="9" rx="3" fill="#475569"/>
+        <g fill="#1d4ed8"><circle cx="60" cy="72" r="6"/><circle cx="90" cy="85" r="6"/><circle cx="75" cy="100" r="6"/></g>
+        <path d="M28,36 h12 v8 h-12 Z M110,36 h12 v8 h-12 Z M28,50 h8 M142,50 h8 M28,120 h8 M142,120 h8" fill="#fff7ed" stroke="#d97706" stroke-width="2"/>
+        <text x="75" y="18" text-anchor="middle" font-size="12" fill="#dc2626" font-weight="700">adiabatic 绝热</text>
+      </svg>
+      <div class="cap">Q = 0</div>
+    </div>
+  </div>
+  <div class="formula" style="margin-top:12px">W = ∫P dV = area under P-V curve <span class="cn">曲线下面积</span></div>
+  <div class="sym">W work 功 · ∫ integral 积分 · P pressure 压强 · V volume 体积</div>
+  <div class="fig">
+    <svg viewBox="0 0 460 240" width="460" height="240">
+      <line x1="60" y1="200" x2="430" y2="200" stroke="#334155" stroke-width="2"/>
+      <line x1="60" y1="200" x2="60" y2="40" stroke="#334155" stroke-width="2"/>
+      <text x="436" y="206" font-size="13" fill="#334155">V</text><text x="40" y="40" font-size="13" fill="#334155">P</text>
+      <circle cx="140" cy="140" r="4" fill="#dc2626"/><text x="120" y="158" font-size="11" fill="#dc2626">1</text>
+      <circle cx="360" cy="70" r="4" fill="#dc2626"/><text x="368" y="66" font-size="11" fill="#dc2626">2</text>
+      <path d="140,140 C200,120 280,90 360,70" fill="none" stroke="#dc2626" stroke-width="3"/>
+      <path d="140,140 C200,120 280,90 360,70 L360,200 L140,200 Z" fill="#fee2e2" opacity=".55"/>
+      <line x1="140" y1="140" x2="140" y2="200" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 4"/>
+      <line x1="360" y1="70" x2="360" y2="200" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 4"/>
+      <text x="250" y="185" text-anchor="middle" font-size="12" fill="#b91c1c" font-weight="600">W</text>
+    </svg>
+    <div class="cap">W = area under curve <span class="cn">曲线下面积</span></div>
+  </div>
+  <div class="formula">Isothermal 等温: W = nRT ln(<span class="frac"><span class="num">V₂</span><span class="den">V₁</span></span>)</div>
+  <div class="sym">n amount 物质的量 · R gas constant 气体常数 · T temperature 温度 · ln natural logarithm 自然对数 · V₂, V₁ final &amp; initial volume 末态、初态体积</div>
+  <div class="formula">Adiabatic 绝热: PV<sup>γ</sup> = const ；TV<sup>γ−1</sup> = const ；P<sup>1−γ</sup>T<sup>γ</sup> = const</div>
+  <div class="sym">γ heat capacity ratio 热容比 · const constant 常数</div>
+</div>
+
+<!-- 8 热机 -->
+<div class="card">
+  <h2>8 · Heat Engine <span class="cn">热机</span></h2>
+  <div class="fig">
+    <svg viewBox="0 0 460 300" width="460" height="300">
+      <rect x="60" y="30" width="150" height="50" rx="10" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+      <text x="135" y="58" text-anchor="middle" font-size="14" fill="#991b1b" font-weight="600">Hot reservoir 高温热源 T<sub>h</sub></text>
+      <rect x="180" y="120" width="140" height="80" rx="14" fill="#eef4ff" stroke="#2563eb" stroke-width="2"/>
+      <text x="250" y="165" text-anchor="middle" font-size="16" fill="#1e3a8a" font-weight="700">Engine 热机</text>
+      <line x1="135" y1="82" x2="215" y2="118" stroke="#dc2626" stroke-width="2.5" marker-end="url(#arrR)"/>
+      <text x="155" y="105" font-size="12" fill="#dc2626">Q<sub>h</sub></text>
+      <line x1="322" y1="160" x2="430" y2="160" stroke="#2563eb" stroke-width="2.5" marker-end="url(#arr)"/>
+      <text x="352" y="148" font-size="12" fill="#2563eb">W</text>
+      <line x1="250" y1="200" x2="250" y2="248" stroke="#059669" stroke-width="2.5" marker-end="url(#arrG)"/>
+      <text x="260" y="228" font-size="12" fill="#059669">Q<sub>c</sub></text>
+      <rect x="180" y="250" width="140" height="40" rx="10" fill="#dcfce7" stroke="#059669" stroke-width="1.5"/>
+      <text x="250" y="274" text-anchor="middle" font-size="14" fill="#065f46" font-weight="600">Cold reservoir 低温热源 T<sub>c</sub></text>
+    </svg>
+    <div class="cap">Q<sub>h</sub> → W + Q<sub>c</sub></div>
+  </div>
+  <div class="formula">η = <span class="frac"><span class="num">W</span><span class="den">Q<sub>h</sub></span></span> = <span class="frac"><span class="num">Q<sub>h</sub> − Q<sub>c</sub></span><span class="den">Q<sub>h</sub></span></span> = 1 − <span class="frac"><span class="num">Q<sub>c</sub></span><span class="den">Q<sub>h</sub></span></span></div>
+  <div class="sym">η efficiency 效率 · W work output 输出功 · Q<sub>h</sub> heat from hot reservoir 高温热源吸热 · Q<sub>c</sub> heat to cold reservoir 低温热源放热</div>
+  <div class="formula">Carnot 卡诺: η ≤ <span class="frac"><span class="num">T<sub>h</sub> − T<sub>c</sub></span><span class="den">T<sub>h</sub></span></span>&nbsp;&nbsp;<span class="cn">（T in K）</span></div>
+  <div class="sym">T<sub>h</sub> hot reservoir temperature 高温热源温度 · T<sub>c</sub> cold reservoir temperature 低温热源温度</div>
+</div>
+
+<!-- 页码对照 -->
+<div class="card">
+  <h2>Page Index <span class="cn">原始笔记页码对照</span></h2>
+  <table>
+    <tr><th>Page <span class="cn">页码</span></th><th>Image <span class="cn">图片</span></th><th>Content <span class="cn">内容</span></th></tr>
+    <tr><td>1</td><td>IMG_2712</td><td>First law 第一定律；Equation of state 状态方程；Internal energy &amp; heat capacity 内能与热容</td></tr>
+    <tr><td>2</td><td>IMG_2713</td><td>Four processes 四种过程: isochoric / isobaric / isothermal / adiabatic</td></tr>
+    <tr><td>3</td><td>IMG_2714</td><td>Work integral 做功积分；W, Q, ΔU of each process</td></tr>
+    <tr><td>4</td><td>IMG_2715</td><td>Adiabatic relations 绝热关系: P-V, T-V, P-T</td></tr>
+    <tr><td>5</td><td>IMG_2716</td><td>Heat engine 热机；Carnot efficiency 卡诺效率；decibel 分贝</td></tr>
+    <tr><td>scan 截图</td><td>iPad notes</td><td>Basics: equilibrium, scales, states, Brownian motion, internal energy, heat capacity, latent heat, sign conventions</td></tr>
+  </table>
+</div>
+
+<!-- 速记卡 -->
+<div class="card">
+  <h2>Quick Recall <span class="cn">速记卡</span></h2>
+  <div class="formula">T(K) = θ(°C) + 273</div>
+  <div class="formula">½mv<sub>rms</sub><sup>2</sup> = <span class="frac"><span class="num">3</span><span class="den">2</span></span>k<sub>B</sub>T</div>
+  <div class="formula">U = ΣK.E. + ΣP.E. ；ideal gas 理想气体 U ∝ T</div>
+  <div class="formula">PV = nRT = Nk<sub>B</sub>T</div>
+  <div class="formula">ΔU = Q + W（W = work on gas 外界对气体）</div>
+  <div class="formula">E = mcΔθ ；E = mL ；C<sub>P</sub> = C<sub>V</sub> + R</div>
+  <div class="formula">isochoric 等容 W=0 · isobaric 等压 W=−PΔV · isothermal 等温 ΔU=0 · adiabatic 绝热 Q=0, PV<sup>γ</sup>=const</div>
+  <div class="formula">η = <span class="frac"><span class="num">W</span><span class="den">Q<sub>h</sub></span></span> ≤ <span class="frac"><span class="num">T<sub>h</sub> − T<sub>c</sub></span><span class="den">T<sub>h</sub></span></span></div>
+  <div class="formula">decibel 分贝: dB = 10 lg(<span class="frac"><span class="num">P₁</span><span class="den">P₂</span></span>)</div>
+  <div class="sym">dB decibel 分贝 · lg log₁₀ 常用对数 · P power 功率</div>
+</div>
+
+<div class="footer">Thermodynamics 热力学 · Quick Reference</div>
+</div>
+</body>
+</html>

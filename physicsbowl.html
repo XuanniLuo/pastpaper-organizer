@@ -128,6 +128,9 @@ body.dark .answer-letter { background: #94a5af; color: #24221e; }
 /* === 公式按钮 + 弹窗 === */
 .formula-btn { font-size: 12px; font-weight: 700; padding: 4px 12px; border-radius: 6px; border: 1px solid #d5e0e4; background: #e8edf0; color: #5c7a8a; cursor: pointer; flex-shrink: 0; transition: background 0.12s, border-color 0.12s; }
 .formula-btn:hover { background: #dde6ea; border-color: #8497a8; }
+.guide-btn { display: inline-block; font-size: 12px; font-weight: 700; padding: 4px 12px; border-radius: 6px; border: 1px solid #2e6fd8; background: #2e6fd8; color: #fff; cursor: pointer; flex-shrink: 0; text-decoration: none; transition: background 0.12s, border-color 0.12s; }
+.guide-btn:hover { background: #1c4fa8; border-color: #1c4fa8; color: #fff; }
+body.dark .guide-btn { background: #2e6fd8; border-color: #2e6fd8; color: #fff; }
 .formula-modal { display: none; position: fixed; inset: 0; background: rgba(42,38,33,0.55); z-index: 3000; padding: 28px 14px; overflow-y: auto; }
 .formula-modal.show { display: block; }
 .formula-modal-box { max-width: 780px; margin: 0 auto; background: #f7f5f1; border-radius: 14px; padding: 18px 22px 24px; box-shadow: 0 12px 40px rgba(0,0,0,0.28); }
@@ -4554,7 +4557,7 @@ body.dark .nofrm { color: #8d877b; }
     </div>
   </div>
 </div></div></div></div>
-<div class="topic-card"><div class="topic-header"><div class="topic-num" style="background:#c89a6d">14</div><div class="topic-info"><div class="topic-name">14. Thermodynamics &amp; Heat · 热力学与热</div><div class="topic-count"><span class="q-count">28</span> 题 · <span class="q-count">28</span> questions</div></div><button type="button" class="formula-btn" data-topic="14">公式</button><div class="chevron">&#9660;</div></div><div class="sub-list"><div class="q-viewer"></div><div class="q-grid"><button type="button" class="q-chip" data-qid="2019-Q13" data-div="d1 d2"><span class="chip-year">2019</span><span class="chip-q">Q13</span><span class="chip-div d1">D1</span><span class="chip-div d2">D2</span></button>
+<div class="topic-card"><div class="topic-header"><div class="topic-num" style="background:#c89a6d">14</div><div class="topic-info"><div class="topic-name">14. Thermodynamics &amp; Heat · 热力学与热</div><div class="topic-count"><span class="q-count">28</span> 题 · <span class="q-count">28</span> questions</div></div><button type="button" class="formula-btn" data-topic="14">公式</button><a class="guide-btn" href="physicsbowl-thermaldynamics.html" target="_blank" onclick="event.stopPropagation()">general guide</a><div class="chevron">&#9660;</div></div><div class="sub-list"><div class="q-viewer"></div><div class="q-grid"><button type="button" class="q-chip" data-qid="2019-Q13" data-div="d1 d2"><span class="chip-year">2019</span><span class="chip-q">Q13</span><span class="chip-div d1">D1</span><span class="chip-div d2">D2</span></button>
 <button type="button" class="q-chip" data-qid="2019-Q35" data-div="d1 d2"><span class="chip-year">2019</span><span class="chip-q">Q35</span><span class="chip-div d1">D1</span><span class="chip-div d2">D2</span></button>
 <button type="button" class="q-chip" data-qid="2019-Q40" data-div="d1 d2"><span class="chip-year">2019</span><span class="chip-q">Q40</span><span class="chip-div d1">D1</span><span class="chip-div d2">D2</span></button>
 <button type="button" class="q-chip" data-qid="2019-Q42" data-div="d2"><span class="chip-year">2019</span><span class="chip-q">Q42</span><span class="chip-div d2">D2</span></button>

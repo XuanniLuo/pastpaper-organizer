@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>热力学 · 清晰版讲解</title>
+<style>
+  :root{
+    --bg:#f8fafc; --card:#ffffff; --ink:#1e293b; --muted:#64748b;
+    --accent:#0284c7; --accent2:#059669; --line:#e2e8f0; --warn:#d97706;
+    --idea:#f0f9ff; --idealine:#0ea5e9;
+    --note:#f0fdf4; --noteline:#10b981;
+    --warnbg:#fffbeb; --warnline:#f59e0b;
+    --formula:#f8fafc; --formulaline:#94a3b8;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;padding:28px 14px 40px;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;line-height:1.8}
+  .wrap{max-width:920px;margin:0 auto}
+
+  header{text-align:center;padding:8px 0 4px}
+  h1{font-size:30px;margin:0 0 6px;letter-spacing:.5px}
+  .sub{color:var(--muted);font-size:13.5px;margin:0 0 26px}
+
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;
+    padding:22px 26px;margin:18px 0;box-shadow:0 1px 2px rgba(15,23,42,.04)}
+  h2{font-size:20px;margin:0 0 14px;padding-left:12px;border-left:4px solid var(--accent);
+    display:flex;align-items:center;gap:10px}
+  h2 .en{font-size:12px;color:var(--muted);font-weight:400;letter-spacing:.4px}
+  h3{font-size:15px;margin:16px 0 6px;color:var(--accent)}
+  p{margin:6px 0}
+
+  .lead{color:#334155;font-size:15px}
+  .one{font-weight:600;color:var(--accent)}
+
+  .formula{background:var(--formula);border:1px solid var(--line);border-left:4px solid var(--formulaline);
+    border-radius:10px;padding:10px 14px;margin:10px 0;font-family:Georgia,"Times New Roman",serif;
+    font-size:16.5px;overflow-x:auto;letter-spacing:.2px}
+  .formula .fmain{color:var(--ink)}
+
+  .idea{background:var(--idea);border-left:4px solid var(--idealine);border-radius:10px;
+    padding:10px 14px;margin:10px 0;font-size:14px;color:#075985}
+  .idea b{color:#0369a1}
+  .note{background:var(--note);border-left:4px solid var(--noteline);border-radius:10px;
+    padding:10px 14px;margin:10px 0;font-size:13.5px;color:#065f46}
+  .warn{background:var(--warnbg);border-left:4px solid var(--warnline);border-radius:10px;
+    padding:10px 14px;margin:10px 0;font-size:13.5px;color:#92400e}
+  .warn b{color:#b45309}
+
+  table{width:100%;border-collapse:collapse;margin:12px 0;font-size:13.5px}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+  th{background:#f1f5f9;font-weight:600}
+  tr:nth-child(even) td{background:#fafbfc}
+  .c{text-align:center}
+
+  .fig{background:#fbfdff;border:1px solid var(--line);border-radius:12px;padding:12px;margin:12px 0;text-align:center}
+  .fig svg{max-width:100%;height:auto}
+  .cap{font-size:12px;color:var(--muted);margin-top:6px}
+
+  /* 逻辑主线 flow */
+  .flow{display:flex;align-items:stretch;flex-wrap:wrap;gap:8px;margin:8px 0 4px}
+  .step{flex:1 1 140px;background:linear-gradient(180deg,#f0f9ff,#ffffff);border:1px solid var(--line);
+    border-radius:12px;padding:12px 10px;text-align:center;min-width:120px}
+  .step .k{font-weight:700;font-size:13.5px;color:var(--accent)}
+  .step .v{font-size:11.5px;color:var(--muted);margin-top:3px}
+  .arrow{align-self:center;color:#94a3b8;font-size:20px;flex:0 0 auto}
+
+  .chip{display:inline-block;background:#e0f2fe;color:#0369a1;border-radius:999px;
+    padding:1px 9px;font-size:11px;margin:2px 4px 0 0}
+  sub,sup{font-size:.72em;line-height:0}
+  .footer{color:var(--muted);font-size:12px;text-align:center;margin-top:26px}
+
+  @media print{
+    body{background:#fff;padding:0}
+    .card{box-shadow:none;break-inside:avoid}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <h1>热力学 · 清晰版讲解</h1>
+  <p class="sub">从「温度是什么」讲到「热机效率」— 每条公式都配一句直觉 · 单文件可打印</p>
+</header>
+
+<!-- 逻辑主线 -->
+<div class="card">
+  <h2>一张图看懂 <span class="en">the big picture</span></h2>
+  <p class="lead">热力学其实是一条因果链，顺着读就通了：</p>
+  <div class="flow">
+    <div class="step"><div class="k">温度 T</div><div class="v">分子平均动能的量度</div></div>
+    <div class="arrow">→</div>
+    <div class="step"><div class="k">内能 U</div><div class="v">Σ动能 + Σ势能</div></div>
+    <div class="arrow">→</div>
+    <div class="step"><div class="k">状态方程</div><div class="v">PV = nRT</div></div>
+    <div class="arrow">→</div>
+    <div class="step"><div class="k">第一定律</div><div class="v">ΔU = Q + W</div></div>
+    <div class="arrow">→</div>
+    <div class="step"><div class="k">四种过程</div><div class="v">等容·等压·等温·绝热</div></div>
+    <div class="arrow">→</div>
+    <div class="step"><div class="k">热机效率</div><div class="v">η = W/Q<sub>h</sub></div></div>
+  </div>
+  <div class="idea"><b>一句话贯穿全文：</b>热量与做功都能改变内能，而「内能→温度」这条纽带把微观和宏观连在了一起。</div>
+</div>
+
+<!-- 1 温度 -->
+<div class="card">
+  <h2>1 · 温度与温标 <span class="en">temperature</span></h2>
+  <p class="lead"><span class="one">温度</span>是「冷热程度」的宏观标尺；微观上，它就是分子<b>平均动能</b>的量度。</p>
+  <h3>① 热平衡 Thermal Equilibrium</h3>
+  <div class="note">两物体接触时，能量自发从<b>高温流向低温</b>，直到两者温度相等——这就是热平衡（热力学第零定律）。</div>
+  <h3>② 开尔文温标</h3>
+  <div class="formula"><span class="fmain">T(K) = θ(°C) + 273</span></div>
+  <div class="warn"><b>关键：</b>凡是公式里出现温度<b>比值</b>的地方（热机效率、卡诺效率），T 必须用<b>开尔文 K</b>，不能用摄氏度。</div>
+</div>
+
+<!-- 2 分子动理论 -->
+<div class="card">
+  <h2>2 · 分子动理论 <span class="en">kinetic theory</span></h2>
+  <p class="lead">温度的本质，藏在分子的运动里。</p>
+  <h3>① 平均平动动能</h3>
+  <div class="formula"><span class="fmain">⟨K.E.⟩ = ½m⟨v²⟩ = ½mv<sub>rms</sub><sup>2</sup> = (3/2)k<sub>B</sub>T</span></div>
+  <div class="formula"><span class="fmain">v<sub>rms</sub> = √(3k<sub>B</sub>T/m) = √(3RT/M)</span></div>
+  <div class="idea"><b>直觉：</b>温度越高 → 分子平均动能越大 → 分子平均速度越快。温度是分子「平均能量」的温度计。</div>
+  <h3>② 布朗运动 Brownian Motion</h3>
+  <p>悬浮在液体中的微粒（花粉、烟尘）做<b>无规则运动</b>——这是周围液体分子不停、无规则地碰撞它的<b>间接证据</b>。</p>
+  <div class="warn"><b>高频易错：</b>布朗运动是<b>微粒</b>（看得见的花粉/烟尘）在动，<b>不是分子本身</b>在动——分子太小看不见；它只是<b>间接</b>证明分子在做无规则运动。</div>
+</div>
+
+<!-- 3 三态与内能 -->
+<div class="card">
+  <h2>3 · 三态与内能 <span class="en">states &amp; internal energy</span></h2>
+  <h3>① 物质三态</h3>
+  <table>
+    <tr><th>性质</th><th class="c">Solid 固</th><th class="c">Liquid 液</th><th class="c">Gas 气</th></tr>
+    <tr><td>排列</td><td class="c">规则有序</td><td class="c">较近无序</td><td class="c">远离无序</td></tr>
+    <tr><td>间距</td><td class="c">小</td><td class="c">较小</td><td class="c">大</td></tr>
+    <tr><td>运动</td><td class="c">原地振动</td><td class="c">滑动</td><td class="c">自由移动</td></tr>
+    <tr><td>分子间引力</td><td class="c">强</td><td class="c">较强</td><td class="c">极弱</td></tr>
+  </table>
+  <h3>② 内能 Internal Energy</h3>
+  <div class="formula"><span class="fmain">U = ΣK.E. + ΣP.E.</span></div>
+  <div class="idea"><b>直觉：</b>内能 = 系统里所有微粒「动能 + 势能」的总账。动能对应温度，势能对应分子间距离（相态）。</div>
+  <h3>③ 理想气体的内能</h3>
+  <div class="formula"><span class="fmain">单原子：U = (3/2)nRT = (3/2)Nk<sub>B</sub>T</span></div>
+  <div class="formula"><span class="fmain">双原子：U = (5/2)nRT</span></div>
+  <div class="formula"><span class="fmain">一般式：U = nC<sub>V</sub>T ，ΔU = nC<sub>V</sub>ΔT</span></div>
+  <div class="note">理想气体分子间无作用力 → 势能为零 → 内能<b>只与温度有关</b>（U ∝ T）。这是后面「等温过程 ΔU=0」的根源。</div>
+</div>
+
+<!-- 4 状态方程 -->
+<div class="card">
+  <h2>4 · 理想气体状态方程 <span class="en">equation of state</span></h2>
+  <div class="formula"><span class="fmain">PV = nRT = Nk<sub>B</sub>T</span></div>
+  <div class="formula"><span class="fmain">R = N<sub>A</sub>k<sub>B</sub> ， N = n·N<sub>A</sub></span></div>
+  <table>
+    <tr><th>符号</th><th>含义</th><th>符号</th><th>含义</th></tr>
+    <tr><td>P</td><td>压强</td><td>V</td><td>体积</td></tr>
+    <tr><td>n</td><td>物质的量(mol)</td><td>T</td><td>温度(K)</td></tr>
+    <tr><td>R</td><td>气体常数 8.31 J·mol⁻¹·K⁻¹</td><td>k<sub>B</sub></td><td>玻尔兹曼常数</td></tr>
+    <tr><td>N</td><td>分子总数</td><td>N<sub>A</sub></td><td>阿伏伽德罗常数</td></tr>
+  </table>
+  <div class="idea"><b>直觉：</b>一个「状态」由 (P, V, T) 三个量锁定，这个方程就是它们的枢纽——任意两个定了，第三个就定了。</div>
+</div>
+
+<!-- 5 第一定律 -->
+<div class="card">
+  <h2>5 · 热力学第一定律 <span class="en">first law</span></h2>
+  <p class="lead">本质是<b>能量守恒</b>：内能的变化，来自吸热和外界做功。</p>
+  <div class="formula"><span class="fmain">ΔU = Q + W</span>&nbsp;&nbsp;<span style="color:var(--muted);font-size:13px">（W 为「外界对气体做的功」）</span></div>
+  <table>
+    <tr><th>量</th><th>+ 正号</th><th>− 负号</th></tr>
+    <tr><td>Q 热量</td><td>吸热</td><td>放热</td></tr>
+    <tr><td>W 功</td><td>外界对气体做功（压缩）</td><td>气体对外做功（膨胀）</td></tr>
+    <tr><td>ΔU 内能</td><td>温度升高</td><td>温度降低</td></tr>
+  </table>
+  <div class="formula"><span class="fmain">另一种写法：ΔU = Q − W'</span>&nbsp;&nbsp;<span style="color:var(--muted);font-size:13px">（W' 为「气体对外做的功」）</span></div>
+  <div class="idea"><b>两套约定怎么记？</b>它们完全等价，只是 W 的方向取反了。做题时先问一句：<b>「这里的 W，是谁对谁做功？」</b>——<b>压缩</b>→外界对气体→W 为正；<b>膨胀</b>→气体对外→W 为负。认准这一条，两套都不会错。</div>
+</div>
+
+<!-- 6 热容与潜热 -->
+<div class="card">
+  <h2>6 · 热容与潜热 <span class="en">heat capacity &amp; latent heat</span></h2>
+  <h3>① 比热容 Specific Heat Capacity</h3>
+  <div class="formula"><span class="fmain">E = mcΔθ</span></div>
+  <div class="note">1 kg 物质升高 1 K 所需的能量。</div>
+  <h3>② 比潜热 Specific Latent Heat</h3>
+  <div class="formula"><span class="fmain">E = mL</span></div>
+  <div class="idea"><b>直觉（为什么相变时温度不变？）：</b>融化/汽化时，吸收的能量被用来<b>扯开分子间的键</b>（改变势能），而不是加快分子运动（动能不变）——动能不变，温度就不变。</div>
+  <h3>③ 气体的热容</h3>
+  <div class="formula"><span class="fmain">定容：Q = nC<sub>V</sub>ΔT&nbsp;&nbsp;·&nbsp;&nbsp;定压：Q = nC<sub>P</sub>ΔT</span></div>
+  <div class="formula"><span class="fmain">C<sub>P</sub> = C<sub>V</sub> + R&nbsp;&nbsp;·&nbsp;&nbsp;γ = C<sub>P</sub>/C<sub>V</sub></span></div>
+  <table>
+    <tr><th>气体</th><th class="c">C<sub>V</sub></th><th class="c">C<sub>P</sub></th><th class="c">γ</th></tr>
+    <tr><td>单原子</td><td class="c">3/2 R</td><td class="c">5/2 R</td><td class="c">5/3</td></tr>
+    <tr><td>双原子</td><td class="c">5/2 R</td><td class="c">7/2 R</td><td class="c">7/5</td></tr>
+  </table>
+  <div class="idea"><b>直觉（为什么 C<sub>P</sub> &gt; C<sub>V</sub>）：</b>定压加热时，气体一边升温一边还要<b>对外膨胀做功</b>，所以升同样的温需要更多热量。</div>
+</div>
+
+<!-- 7 四种过程 -->
+<div class="card">
+  <h2>7 · 四种典型过程 <span class="en">four processes</span>（核心）</h2>
+  <div class="fig">
+    <svg viewBox="0 0 620 360" width="620" height="360">
+      <line x1="70" y1="310" x2="590" y2="310" stroke="#334155" stroke-width="2"/>
+      <line x1="70" y1="310" x2="70" y2="40" stroke="#334155" stroke-width="2"/>
+      <text x="598" y="314" font-size="14" fill="#334155">V</text>
+      <text x="48" y="44" font-size="14" fill="#334155">P</text>
+      <line x1="150" y1="80" x2="150" y2="290" stroke="#2563eb" stroke-width="2.5"/>
+      <text x="158" y="70" font-size="12" fill="#2563eb">等容 isochoric</text>
+      <line x1="180" y1="110" x2="520" y2="110" stroke="#059669" stroke-width="2.5"/>
+      <text x="430" y="102" font-size="12" fill="#059669">等压 isobaric</text>
+      <path d="M210,60 C240,120 300,180 430,225 C475,242 515,252 550,257" fill="none" stroke="#7c3aed" stroke-width="2.5"/>
+      <text x="290" y="172" font-size="12" fill="#7c3aed">等温 isothermal</text>
+      <path d="M225,85 C245,145 268,195 305,232 C330,255 355,266 385,272" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="6 4"/>
+      <text x="250" y="248" font-size="12" fill="#dc2626">绝热（更陡）</text>
+    </svg>
+    <div class="cap">P-V 图：等容为竖直线，等压为水平线，等温为双曲线，绝热线比等温线<b>更陡</b></div>
+  </div>
+  <table>
+    <tr><th>过程</th><th>条件</th><th class="c">Q</th><th class="c">W(对气体)</th><th class="c">ΔU</th><th>常量关系</th></tr>
+    <tr><td>等容</td><td>ΔV = 0</td><td class="c">nC<sub>V</sub>ΔT</td><td class="c">0</td><td class="c">Q</td><td>P/T = 常数</td></tr>
+    <tr><td>等压</td><td>ΔP = 0</td><td class="c">nC<sub>P</sub>ΔT</td><td class="c">−PΔV</td><td class="c">nC<sub>V</sub>ΔT</td><td>V/T = 常数</td></tr>
+    <tr><td>等温</td><td>ΔT = 0</td><td class="c">nRT ln(V₂/V₁)</td><td class="c">−nRT ln(V₂/V₁)</td><td class="c">0</td><td>PV = 常数</td></tr>
+    <tr><td>绝热</td><td>Q = 0</td><td class="c">0</td><td class="c">ΔU</td><td class="c">W</td><td>PV<sup>γ</sup> = 常数</td></tr>
+  </table>
+  <div class="formula"><span class="fmain">气体对外做功 W = ∫P dV = P-V 图曲线下面积</span></div>
+  <div class="formula"><span class="fmain">等温膨胀对外做功：W = nRT ln(V₂/V₁)</span></div>
+  <div class="formula"><span class="fmain">绝热三形式：PV<sup>γ</sup> = 常数 ；TV<sup>γ−1</sup> = 常数 ；P<sup>1−γ</sup>T<sup>γ</sup> = 常数</span></div>
+  <div class="idea">
+    <b>四个过程的一句话直觉：</b><br>
+    · <b>等容</b>——体积钉死，加热只用来升温，不做功。<br>
+    · <b>等压</b>——压强钉死，加热一边升温一边推活塞膨胀。<br>
+    · <b>等温</b>——温度钉死，吸的热<b>全部</b>用来对外做功（ΔU = 0）。<br>
+    · <b>绝热</b>——绝热壁挡着，热量进不来出不去；<b>压缩升温、膨胀降温</b>。
+  </div>
+</div>
+
+<!-- 8 热机 -->
+<div class="card">
+  <h2>8 · 热机与效率 <span class="en">heat engine</span></h2>
+  <p class="lead">热机从高温热源吸热 Q<sub>h</sub>，把一部分转化为功 W，剩下的 Q<sub>c</sub> 排到低温热源。</p>
+  <div class="formula"><span class="fmain">η = W/Q<sub>h</sub> = (Q<sub>h</sub> − Q<sub>c</sub>)/Q<sub>h</sub> = 1 − Q<sub>c</sub>/Q<sub>h</sub></span></div>
+  <div class="formula"><span class="fmain">卡诺上限：η ≤ (T<sub>h</sub> − T<sub>c</sub>)/T<sub>h</sub></span></div>
+  <div class="warn"><b>关键：</b>卡诺公式里 T<sub>h</sub>、T<sub>c</sub> 必须用<b>开尔文 K</b>。</div>
+  <div class="idea"><b>直觉：</b>效率永远到不了 100%，因为总有热量 Q<sub>c</sub> 被「浪费」到低温热源——这是热力学第二定律决定的。</div>
+</div>
+
+<!-- 速记卡 -->
+<div class="card">
+  <h2>速记卡 <span class="en">quick recall</span></h2>
+  <div class="formula">温标：T(K) = θ(°C) + 273</div>
+  <div class="formula">平均动能：½mv<sub>rms</sub><sup>2</sup> = (3/2)k<sub>B</sub>T</div>
+  <div class="formula">内能：U = ΣK.E. + ΣP.E. ；理想气体 U ∝ T</div>
+  <div class="formula">状态方程：PV = nRT = Nk<sub>B</sub>T</div>
+  <div class="formula">第一定律：ΔU = Q + W（W 为外界对气体做功）</div>
+  <div class="formula">比热 E = mcΔθ ；潜热 E = mL ；C<sub>P</sub> = C<sub>V</sub> + R</div>
+  <div class="formula">四过程：等容 W=0 · 等压 W=−PΔV · 等温 ΔU=0 · 绝热 Q=0, PV<sup>γ</sup>=常数</div>
+  <div class="formula">热机：η = W/Q<sub>h</sub> ≤ (T<sub>h</sub> − T<sub>c</sub>)/T<sub>h</sub></div>
+</div>
+
+<div class="footer">热力学 · 清晰版讲解 · 单文件完整版</div>
+</div>
+</body>
+</html>

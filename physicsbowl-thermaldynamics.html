@@ -72,6 +72,13 @@
   .grid4{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
   @media(max-width:600px){.grid4{grid-template-columns:1fr 1fr}}
 
+  /* ---------- glossary cards ---------- */
+  .glossary{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:14px 0}
+  .glossary .card{background:var(--card);border:1px solid var(--border);border-radius:9px;padding:8px 10px;text-align:center;box-shadow:0 1px 4px rgba(38,49,63,.05)}
+  .glossary .card .zh{font-weight:700;color:var(--accent-dk);font-size:14px;line-height:1.4}
+  .glossary .card .en{font-size:12px;color:var(--muted);line-height:1.4;margin-top:2px}
+  @media(max-width:600px){.glossary{grid-template-columns:1fr 1fr}}
+
   /* ---------- 水平分数线 ---------- */
   .frac{display:inline-flex;flex-direction:column;vertical-align:middle;align-items:center;text-align:center;line-height:1.15;margin:0 2px}
   .frac .num{border-bottom:1px solid currentColor;padding:0 4px}
@@ -171,39 +178,38 @@
 
 
 <h2 id="glossary">核心词汇 · Key Vocabulary</h2>
-<table>
-  <tr><th>中文</th><th>English</th></tr>
-  <tr><td>单原子</td><td>monatomic</td></tr>
-  <tr><td>双原子</td><td>diatomic</td></tr>
-  <tr><td>多原子</td><td>polyatomic</td></tr>
-  <tr><td>物质的量</td><td>amount of substance</td></tr>
-  <tr><td>分子质量 / 摩尔质量</td><td>molecular / molar mass</td></tr>
-  <tr><td>定容 / 等容</td><td>isochoric (constant volume)</td></tr>
-  <tr><td>定压 / 等压</td><td>isobaric (constant pressure)</td></tr>
-  <tr><td>等温</td><td>isothermal (constant temperature)</td></tr>
-  <tr><td>绝热</td><td>adiabatic (no heat)</td></tr>
-  <tr><td>自由膨胀</td><td>free expansion</td></tr>
-  <tr><td>可逆 / 不可逆</td><td>reversible / irreversible</td></tr>
-  <tr><td>内能</td><td>internal energy</td></tr>
-  <tr><td>热力学温度</td><td>thermodynamic temperature</td></tr>
-  <tr><td>比热容</td><td>specific heat capacity</td></tr>
-  <tr><td>摩尔热容</td><td>molar heat capacity</td></tr>
-  <tr><td>比潜热</td><td>specific latent heat</td></tr>
-  <tr><td>方均根速率</td><td>rms speed</td></tr>
-  <tr><td>比热比 / 绝热指数</td><td>heat capacity ratio / adiabatic index</td></tr>
-  <tr><td>传导 / 对流 / 辐射</td><td>conduction / convection / radiation</td></tr>
-  <tr><td>热导率</td><td>thermal conductivity</td></tr>
-  <tr><td>发射率</td><td>emissivity</td></tr>
-  <tr><td>黑体</td><td>blackbody</td></tr>
-  <tr><td>玻尔兹曼常数</td><td>Boltzmann constant</td></tr>
-  <tr><td>气体常数</td><td>gas constant</td></tr>
-  <tr><td>斯特藩–玻尔兹曼常数</td><td>Stefan–Boltzmann constant</td></tr>
-  <tr><td>维恩常数</td><td>Wien constant</td></tr>
-  <tr><td>道尔顿分压定律</td><td>Dalton's law of partial pressures</td></tr>
-  <tr><td>迈耶关系</td><td>Mayer's relation</td></tr>
-  <tr><td>卡诺循环 / 热机</td><td>Carnot cycle / heat engine</td></tr>
-  <tr><td>熵</td><td>entropy</td></tr>
-</table>
+<div class="glossary">
+  <div class="card"><div class="zh">单原子</div><div class="en">monatomic</div></div>
+  <div class="card"><div class="zh">双原子</div><div class="en">diatomic</div></div>
+  <div class="card"><div class="zh">多原子</div><div class="en">polyatomic</div></div>
+  <div class="card"><div class="zh">物质的量</div><div class="en">amount of substance</div></div>
+  <div class="card"><div class="zh">分子质量 / 摩尔质量</div><div class="en">molecular / molar mass</div></div>
+  <div class="card"><div class="zh">定容 / 等容</div><div class="en">isochoric (constant volume)</div></div>
+  <div class="card"><div class="zh">定压 / 等压</div><div class="en">isobaric (constant pressure)</div></div>
+  <div class="card"><div class="zh">等温</div><div class="en">isothermal (constant temperature)</div></div>
+  <div class="card"><div class="zh">绝热</div><div class="en">adiabatic (no heat)</div></div>
+  <div class="card"><div class="zh">自由膨胀</div><div class="en">free expansion</div></div>
+  <div class="card"><div class="zh">可逆 / 不可逆</div><div class="en">reversible / irreversible</div></div>
+  <div class="card"><div class="zh">内能</div><div class="en">internal energy</div></div>
+  <div class="card"><div class="zh">热力学温度</div><div class="en">thermodynamic temperature</div></div>
+  <div class="card"><div class="zh">比热容</div><div class="en">specific heat capacity</div></div>
+  <div class="card"><div class="zh">摩尔热容</div><div class="en">molar heat capacity</div></div>
+  <div class="card"><div class="zh">比潜热</div><div class="en">specific latent heat</div></div>
+  <div class="card"><div class="zh">方均根速率</div><div class="en">rms speed</div></div>
+  <div class="card"><div class="zh">比热比 / 绝热指数</div><div class="en">heat capacity ratio / adiabatic index</div></div>
+  <div class="card"><div class="zh">传导 / 对流 / 辐射</div><div class="en">conduction / convection / radiation</div></div>
+  <div class="card"><div class="zh">热导率</div><div class="en">thermal conductivity</div></div>
+  <div class="card"><div class="zh">发射率</div><div class="en">emissivity</div></div>
+  <div class="card"><div class="zh">黑体</div><div class="en">blackbody</div></div>
+  <div class="card"><div class="zh">玻尔兹曼常数</div><div class="en">Boltzmann constant</div></div>
+  <div class="card"><div class="zh">气体常数</div><div class="en">gas constant</div></div>
+  <div class="card"><div class="zh">斯特藩–玻尔兹曼常数</div><div class="en">Stefan–Boltzmann constant</div></div>
+  <div class="card"><div class="zh">维恩常数</div><div class="en">Wien constant</div></div>
+  <div class="card"><div class="zh">道尔顿分压定律</div><div class="en">Dalton's law of partial pressures</div></div>
+  <div class="card"><div class="zh">迈耶关系</div><div class="en">Mayer's relation</div></div>
+  <div class="card"><div class="zh">卡诺循环 / 热机</div><div class="en">Carnot cycle / heat engine</div></div>
+  <div class="card"><div class="zh">熵</div><div class="en">entropy</div></div>
+</div>
 
 <h3 class="section" id="sec-1"><span class="n">1.</span>温度与热（Temperature &amp; Heat）</h3>
 <div class="concept">

@@ -147,6 +147,7 @@
 <body>
 <nav class="side-nav">
   <div class="nav-title">Thermodynamics</div>
+  <a href="#map">知识网络 · Map</a>
   <a href="#glossary">词汇 · Glossary</a>
   <a href="#sec-1">1 · Temperature &amp; Heat</a>
   <a href="#sec-2">2 · Thermal Expansion</a>
@@ -174,6 +175,83 @@
 
 <div class="wrap">
 
+
+<h2 id="map">知识网络 · Knowledge Map</h2>
+<div class="fig">
+<svg viewBox="0 0 940 560" role="img" aria-label="热力学知识网络图：分子动理论经理想气体到第一定律，再由四种过程组成卡诺循环；比热容、潜热、热传递提供热量Q；热膨胀与黑体辐射由温度驱动">
+  <defs>
+    <marker id="m-blue" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" fill="#2f6690"/></marker>
+    <marker id="m-warm" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" fill="#a06a1f"/></marker>
+    <marker id="m-teal" markerWidth="9" markerHeight="9" refX="7" refY="3.5" orient="auto"><path d="M0,0 L7,3.5 L0,7 Z" fill="#8497a8"/></marker>
+  </defs>
+
+  <!-- 主线节点 -->
+  <rect x="10" y="70" width="140" height="96" rx="10" fill="#eef4ff" stroke="#2f6690" stroke-width="1.5"/>
+  <text x="80" y="112" text-anchor="middle" font-size="13" font-weight="700" fill="#24506f">分子动理论</text>
+  <text x="80" y="134" text-anchor="middle" font-size="11" fill="#5b6d84">微观 · KE ∝ T</text>
+
+  <rect x="205" y="70" width="140" height="96" rx="10" fill="#eef4ff" stroke="#2f6690" stroke-width="1.5"/>
+  <text x="275" y="112" text-anchor="middle" font-size="13" font-weight="700" fill="#24506f">理想气体</text>
+  <text x="275" y="134" text-anchor="middle" font-size="11" fill="#5b6d84">PV = nRT</text>
+
+  <rect x="400" y="70" width="140" height="96" rx="10" fill="#eef4ff" stroke="#2f6690" stroke-width="1.5"/>
+  <text x="470" y="112" text-anchor="middle" font-size="13" font-weight="700" fill="#24506f">第一定律</text>
+  <text x="470" y="134" text-anchor="middle" font-size="11" fill="#5b6d84">ΔU = Q − W</text>
+
+  <rect x="595" y="70" width="140" height="96" rx="10" fill="#eef4ff" stroke="#2f6690" stroke-width="1.5"/>
+  <text x="665" y="112" text-anchor="middle" font-size="13" font-weight="700" fill="#24506f">热力学过程</text>
+  <text x="665" y="134" text-anchor="middle" font-size="11" fill="#5b6d84">等容·等压·等温·绝热</text>
+
+  <rect x="790" y="70" width="140" height="96" rx="10" fill="#eef4ff" stroke="#2f6690" stroke-width="1.5"/>
+  <text x="860" y="112" text-anchor="middle" font-size="13" font-weight="700" fill="#24506f">卡诺热机</text>
+  <text x="860" y="134" text-anchor="middle" font-size="11" fill="#5b6d84">η = 1 − T_L/T_H</text>
+
+  <!-- 主线箭头 -->
+  <line x1="152" y1="118" x2="201" y2="118" stroke="#2f6690" stroke-width="2" marker-end="url(#m-blue)"/>
+  <text x="177" y="108" text-anchor="middle" font-size="10" fill="#2f6690">微观解释</text>
+  <line x1="347" y1="118" x2="396" y2="118" stroke="#2f6690" stroke-width="2" marker-end="url(#m-blue)"/>
+  <text x="372" y="108" text-anchor="middle" font-size="10" fill="#2f6690">状态方程</text>
+  <line x1="542" y1="118" x2="591" y2="118" stroke="#2f6690" stroke-width="2" marker-end="url(#m-blue)"/>
+  <text x="567" y="108" text-anchor="middle" font-size="10" fill="#2f6690">四种特例</text>
+  <line x1="737" y1="118" x2="786" y2="118" stroke="#2f6690" stroke-width="2" marker-end="url(#m-blue)"/>
+  <text x="762" y="108" text-anchor="middle" font-size="10" fill="#2f6690">循环</text>
+
+  <!-- 热 Q 节点 -->
+  <rect x="385" y="320" width="170" height="88" rx="10" fill="#fbf6ee" stroke="#a06a1f" stroke-width="1.5"/>
+  <text x="470" y="358" text-anchor="middle" font-size="13" font-weight="700" fill="#8a5a15">比热容 · 潜热</text>
+  <text x="470" y="380" text-anchor="middle" font-size="11" fill="#8a6d4b">Q = mcΔT · Q = mL</text>
+
+  <rect x="580" y="320" width="170" height="88" rx="10" fill="#fbf6ee" stroke="#a06a1f" stroke-width="1.5"/>
+  <text x="665" y="358" text-anchor="middle" font-size="13" font-weight="700" fill="#8a5a15">热传递</text>
+  <text x="665" y="380" text-anchor="middle" font-size="11" fill="#8a6d4b">传导 · 对流 · 辐射</text>
+
+  <!-- 热 Q 箭头 -->
+  <line x1="470" y1="318" x2="665" y2="318" stroke="#a06a1f" stroke-width="1.5"/>
+  <line x1="470" y1="318" x2="470" y2="170" stroke="#a06a1f" stroke-width="2" marker-end="url(#m-warm)"/>
+  <text x="482" y="250" font-size="10" fill="#a06a1f">Q 吸热</text>
+
+  <!-- 温度驱动现象 -->
+  <rect x="0" y="320" width="160" height="88" rx="10" fill="#f1f5f7" stroke="#8497a8" stroke-width="1.5"/>
+  <text x="80" y="358" text-anchor="middle" font-size="13" font-weight="700" fill="#445a6b">热膨胀</text>
+  <text x="80" y="380" text-anchor="middle" font-size="11" fill="#7c8d97">ΔL = αLΔT</text>
+
+  <rect x="195" y="320" width="160" height="88" rx="10" fill="#f1f5f7" stroke="#8497a8" stroke-width="1.5"/>
+  <text x="275" y="358" text-anchor="middle" font-size="13" font-weight="700" fill="#445a6b">黑体辐射</text>
+  <text x="275" y="380" text-anchor="middle" font-size="11" fill="#7c8d97">P = eσAT⁴</text>
+
+  <!-- 温度驱动虚线 -->
+  <line x1="80" y1="168" x2="80" y2="316" stroke="#8497a8" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#m-teal)"/>
+  <text x="92" y="245" font-size="10" fill="#8497a8">温度 ΔT</text>
+  <line x1="275" y1="168" x2="275" y2="316" stroke="#8497a8" stroke-width="1.5" stroke-dasharray="5 4" marker-end="url(#m-teal)"/>
+  <text x="287" y="245" font-size="10" fill="#8497a8">温度 T⁴</text>
+</svg>
+<div class="cap">温度 T 是核心：微观（分子动理论）通向宏观（理想气体），Q 与 W 经第一定律联系，四种过程组成卡诺循环；热膨胀与黑体辐射由温度直接驱动。</div>
+<div style="font-size:12px;color:var(--muted);margin-top:8px;text-align:center">
+  <span style="color:#2f6690;font-weight:700">■ 主线（气体）</span>
+  <span style="color:#a06a1f;font-weight:700">■ 热 Q</span>
+  <span style="color:#8497a8;font-weight:700">■ 温度驱动（虚线）</span>
+</div>
+</div>
 
 <h2 id="glossary">核心词汇 · Key Vocabulary</h2>
 <div class="glossary">
